@@ -668,4 +668,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Okładka to współczesna ilustracja wykonana z pomocą AI. Inspiracją były staw i mleczarnia na mapie z 1935 roku. Wygląd budynków, postać i wóz są wyobrażone. W czytelni pokazano skany dokumentów, w tym późniejsze wydania dawnych tekstów.
+**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Okładka to współczesna ilustracja wykonana z pomocą AI. Inspiracją były staw i mleczarnia na mapie z 1935 roku. Wygląd budynków, postać i wóz są wyobrażone. W czytelni pokazano skany dokumentów, w tym późniejsze wydania dawnych tekstów. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
