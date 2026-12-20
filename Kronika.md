@@ -429,7 +429,7 @@ Przy skraju lasu nazwa jest przełamana na dwie linie. W 1948 roku wykazano tut
 
 Rozciągnięta wzdłuż drogi wieś. W 1954 roku tu wyznaczono siedzibę rady gromadzkiej również dla Sokola. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/)
+**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/)
 
 ## Droga wokół stawu
 
