@@ -1,0 +1,671 @@
+# Sokole. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## 1363–1499 · Gdy Czarne należało do parafii w Sokolu
+
+Droga rozstępuje się przed stawem. Na dawnej mapie widać, jak omija go z obu stron, zbiera po drodze zagrody i znów się schodzi. Trudniej dziś odgadnąć, że wieś miała kiedyś rangę, o którą mogłoby się upomnieć sąsiednie miasto. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+
+### Przed pierwszym zapisem
+
+W gminnej ewidencji archeologicznej pod numerem 26-28/28 zapisano dwa ślady bardzo odległych od siebie czasów. Pierwszy to osada neolityczna, drugi to cmentarzysko kurhanowe kultury łużyckiej. Kolejne cmentarzysko widnieje pod numerem 26-28/29. Te znaleziska dotyczą obszaru Sokola. Nie wiemy, czy ludzie mieszkali tu bez przerwy aż do średniowiecza. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+
+![Osada i dwa cmentarzyska](assets/plan49.jpg)
+
+Ewidencja gminna, s. 49, pozycje 24 i 25. Dwie różne funkcje przypisane jednemu stanowisku. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+
+### Osiemdziesiąt włók dla Johannesa
+
+W Człuchowie 21 marca 1363 roku, w dzień świętego Benedykta, komtur Henryk von Thaba wystawił przywilej dla Johannesa, sołtysa w *Valkenwalde*. Powierzył mu zagospodarowanie osiemdziesięciu włók. Gmina wspomina też o karczowaniu lasu w XVI wieku. Daty tej nie można przyjąć za początek wsi, skoro zachował się tekst o blisko dwa stulecia wcześniejszy. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [5](https://dlibra.bibliotekaelblaska.pl/Content/49831/Heft66.pdf#page=60) [1](https://czarne.pl/solectwo-sokole.html)
+
+![Johannes i osiemdziesiąt włók](assets/p113.jpg)
+
+Paul Panske, wydanie z 1921 roku, s. 95. Dokument nr 82 zaczyna się w połowie strony. Przy nazwie Valkenwalde stoi liczba LXXX. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+Sołtys i jego spadkobiercy mieli zatrzymać osiem włók wolnych od czynszu. Plebanowi przypisano cztery. Łacińskie zdanie o płacących czynsz mówi o pozostałych 61 włókach. Osiem, cztery i sześćdziesiąt jeden dają 73. W tym wydaniu przywileju brakuje objaśnienia, co stało się z siedmioma. Z każdej obciążonej włóki należały się czternaście skojców i dwa kurczęta na święto Oczyszczenia Najświętszej Maryi Panny. Wymieniono też dzień pracy przy sianie. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+### Po czym poznać zamiar założenia miasta?
+
+Sołtys miał dostawać trzecią część wpływów sądowych oraz opłat z karczem i ław handlowych. Piekarze, szewcy i rzeźnicy podsunęli wydawcy dokumentu, Paulowi Panskemu, myśl, że zakon rozważał tu założenie miasta. To jego interpretacja. Zapis o podziale czynszów nie mówi, ile takich ław rzeczywiście powstało. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+![Tu kończy się dokument](assets/p114.jpg)
+
+S. 96. Po formule o pieczęci zmienia się język. Po niemiecku wydawca komentuje możliwe plany wobec wsi. Niżej zaczyna się przywilej dla innej miejscowości. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+Prawa miejskie dostało w 1395 roku Czarne. W przywileju Konrada von Jungingena kościół w Sokolu zachował rangę parafialnego. Kościół w mieście miał być jego filią. Oba obsługiwał ten sam duchowny. W dawnym słowniku geograficznym wydrukowano 1345. Wydanie dokumentów i opracowania historyczne wskazują na 1395 rok. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
+
+Po pokoju toruńskim z 1466 roku Sokole znalazło się w królewszczyznach starostwa hamersztyńskiego. W 1499 roku wśród wsi wydzierżawionych dożywotnio Kasprowi Knutowi były również Domisław i Nadziejewo. Szukając nazwy wsi w zapisie z tego roku, trzeba rozpoznać ją w formie *Valkenewoll*. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37)
+
+## 1565–1664 · Miód do Gdańska, czynsz do zamku
+
+W 1565 roku sołtysi mieli wozić miód do Gdańska. Karczmarzowi przydzielono do uprawy trzy morgi ziemi z folwarku. W opisie lustracji pojawia się piętnaście gospodarstw gburskich. Gbur był gospodarzem rolnym. Liczba gospodarzy nie mówi, ile osób siadało w ich domach do stołu. [1](https://czarne.pl/solectwo-sokole.html)
+
+### Rachunek, który można powtórzyć
+
+W 1570 roku pisarz znów rozliczał osiemdziesiąt łanów. Cztery przypisał plebanowi, dwanaście miastu Hammerstein, dwadzieścia trzy folwarkowi razem z pustkami. Pozostałe czterdzieści jeden było osiadłych. Tym razem podział sumuje się do osiemdziesięciu. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+
+![Sokole i trzy sąsiednie wsie](assets/pobor.jpg)
+
+Rejestr poboru, s. 230. U góry Falckenwalde. Pod nim Hanszweldt, Domiszlaw i Rautenberg, czyli Nadziejewo, Domisław i Wyczechy. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+
+Starosta Feliks Konarski odprowadził z 41 łanów po 20 groszy. Trzej krawcy wnosili po dwa, karczma dwanaście, kowal sześć. Dwóch zagrodników płaciło po dwa, a sześciu po cztery. Razem 872 grosze. Przy trzydziestu groszach za floren wynik to 29 florenów i dwa grosze, dokładnie tyle, ile podano na końcu wpisu. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250) [8](https://repozytorium.uni.lodz.pl/bitstream/handle/11089/38791/8346-Tekst_artykulu-21587-1-10-20200927.pdf?isAllowed=y&sequence=1#page=4)
+
+### Co zostało po wojnach
+
+W lustracji z 1624 roku wieś można odnaleźć pod nazwą *Walkenfelt*. Czterdzieści lat później lustratorzy zobaczyli zniszczony folwark i pola leżące odłogiem. Według gminnego omówienia pozostała jedna rodzina chłopska i jeden sołtys. Drugie gospodarstwo sołeckie otrzymał Maciej Okiński, związany też z Nadziejewem. Opis stanu z 1664 roku nie pozwala ustalić daty zniszczenia każdej zagrody. [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [1](https://czarne.pl/solectwo-sokole.html)
+
+## 1617–1824 · Co drugą niedzielę z Czarnego
+
+Na obrazie w ołtarzu po bokach ukrzyżowanego Chrystusa stali Matka Boska Bolesna i święty Jan. Pod ścianą znajdowała się stara chrzcielnica. Takie szczegóły drewnianego kościoła świętego Mikołaja zachowały się w opisie księdza Jakuba Fankidejskiego, przytoczonym przez Łukasza Sikorrę. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
+
+### Cztery funty wosku na Trzech Króli
+
+Do świadczeń miasta należały trzy guldeny i cztery funty wosku rocznie. W 1617 roku arcybiskup Wawrzyniec Gembicki podporządkował kościół w Sokolu parafii w Czarnem. Duchowny z miasta odprawiał tu nabożeństwo zwykle co drugą niedzielę. Odwróciła się zależność opisana w przywileju miejskim. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde)
+
+Opis sołectwa mówi o drewnianym zborze ewangelickim z 1754 roku, który spłonął w 1824 roku. Fankidejski podaje rok 1824 w historii katolickiego kościoła świętego Mikołaja, a w 1836 roku odnotowuje kościelną decyzję o włączeniu wspólnoty do Czarnego. Bez akt wizytacyjnych lub dokumentów pożaru nie sposób ustalić, czy oba opisy odnoszą się do tego samego budynku. Równie ostrożnie trzeba traktować gminną informację o braku kościoła już w drugiej połowie XVI wieku. [1](https://czarne.pl/solectwo-sokole.html) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
+
+### Dziewiętnaście wpisów z lat 1772–1773
+
+Najlepszym hasłem do szukania w indeksie pruskiego katastru jest *Falckenwalde*, z dodatkowym c. Po wskazaniu okręgu Hammerstein i powiatu Schlochau zostaje dziewiętnaście pozycji z tą samą końcówką numeru mikrofilmu i oznaczeniami 6041, 46, 21. W serii 6039 pojawia się też skrót *Falckenwal*. Dopisanie drugiej serii jako nowych rodzin prowadziłoby do powtórzeń. [14](https://www.odessa3.org/collections/land/wprussia/) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
+
+Pierwszą część listy tworzą Christ. Adam, wdowa Bartelsche, Daniel Franck, Johan Franck i Christ. Greger. Przy nazwisku Heller imię zastępuje znak zapytania. Następni są Johan Ingwer i Mich. Jacob. [15](https://www.odessa3.org/collections/land/wprussia/link/kk-a.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) [17](https://www.odessa3.org/collections/land/wprussia/link/kk-e.txt) [18](https://www.odessa3.org/collections/land/wprussia/link/kk-g.txt) [19](https://www.odessa3.org/collections/land/wprussia/link/kk-h.txt)
+
+Dalej zapisano Johana Ketzella, Martina Koniga, Ludwiga Krausego, Johana Putzwaldta, wdowę Richterin, Johana Ruskj i Johana Rutza. W przypisach zachowano oryginalną kolejność nazwiska i imienia. [20](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) [21](https://www.odessa3.org/collections/land/wprussia/link/kk-k2.txt) [22](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
+
+Listę zamykają Paul Schultz, Ludwig Utke, Christ. Wentzlaff i Mich. Werner. Indeks wymienia głowy gospodarstw. W odpisach, które posłużyły do jego sporządzenia, można także szukać liczb dzieci i zatrudnionych pracowników. Dziewiętnaście wpisów nie oznacza dziewiętnastu mieszkańców. [24](https://www.odessa3.org/collections/land/wprussia/link/kk-s1.txt) [25](https://www.odessa3.org/collections/land/wprussia/link/kk-t.txt) [26](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [14](https://www.odessa3.org/collections/land/wprussia/)
+
+## 1868–1939 · Ile domów było w Sokolu?
+
+W drugiej połowie XIX wieku można było odpowiedzieć dwiema liczbami. Informator z 1868 roku podaje 78 budynków, a wśród nich 32 mieszkalne. W tej samej tabeli widać, że Sokole stanowiło osobny obwód szkolny. Obie strony łączy numer 72. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+
+![Początek wiersza 72](assets/jacob212.jpg)
+
+E. Jacobson, s. 130. Po nazwie Falkenwalde określenie Dorf, czyli wieś. Dalej urząd i parafie. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+
+![Pozostałe 46 budynków](assets/jacob213.jpg)
+
+S. 131. Po powierzchni w morgach widać kolejno 78, 32 i 271. Pierwsze dwie liczby dotyczą budynków, trzecia mieszkańców. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+
+### Po 182 osoby
+
+1 grudnia 1885 roku spisano dokładnie tyle samo kobiet co mężczyzn. W 42 domach mieszkalnych żyły 364 osoby. W rubrykach wyznaniowych odnotowano 360 ewangelików i czterech katolików. Dla obu wyznań jako siedzibę parafii podano Hammerstein. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+![Numer 25, okręg Krummensee](assets/s167.jpg)
+
+Gemeindelexikon, s. 158. W pierwszej kolumnie za nazwą widnieją 1934 hektary. Na prawej krawędzi widać początek nazwy Hammerstein. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+![Kobiety i mężczyźni po równo](assets/s168.jpg)
+
+S. 159. Odszukaj 25 na końcu wiersza i przeczytaj liczby od lewej. Obok siebie stoją 42 domy, 66 gospodarstw domowych i 364 mieszkańców. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+### Od słomianej strzechy do dwóch klas
+
+Według gminy już w 1750 roku dzieci uczyły się w chacie pod strzechą. W drukowanym spisie z 1887 roku spotykamy nauczyciela Karla Gehrkego, urodzonego 6 września 1856 roku. Do jednoklasowej szkoły ewangelickiej uczęszczało 64 dzieci. [1](https://czarne.pl/solectwo-sokole.html) [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
+
+![Nauczyciel Karl Gehrke](assets/pom132.jpg)
+
+B. Pompecki, s. 124, pozycja 17. Po nazwie wsi typ szkoły, liczba nauczycieli i uczniów. W ostatnich dwóch liniach dane nauczyciela. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
+
+Na początku XX wieku wieś miała także majątek ziemski. Według przytoczonej przez Sikorrę księgi adresowej z 1903 roku należał do Carla Retzlaffa i obejmował 172 ha. Dwa lata później w całej gminie wiejskiej spisano 417 osób. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html)
+
+W 1910 roku na 408 mieszkańców przypadało 207 mężczyzn i 201 kobiet. Niemiecki jako język ojczysty zapisano przy 386 osobach, polski przy 22. Wśród tych ostatnich był jeden ewangelik i 21 katolików. Rubryka języka ojczystego nie wystarczy do ustalenia narodowości. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+![Język zapisany w spisie](assets/l62.jpg)
+
+S. 52. Raz jeszcze numer 25. Na końcu tej strony przy języku polskim widnieje ogólna liczba 22 i pierwsza z rubryk wyznaniowych. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+![Druga część tabeli](assets/l63.jpg)
+
+S. 53. Liczba 21 blisko lewego brzegu dopełnia rachunek z poprzedniej strony. Przy parafiach i urzędzie stanu cywilnego widnieje Hammerstein. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+![Kalendarz szkolny za markę](assets/t21.jpg)
+
+Okładka siódmego rocznika almanachu wydawanego w Gdańsku. Na dole reklama pracowni lutniczej. [31](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
+
+![Kto uczył w pojedynkę](assets/t289.jpg)
+
+S. 91. W części Kreis Schlochau wieś Falkenwalde występuje w pierwszej grupie, szkół z jednym nauczycielem. [31](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
+
+W 1927 roku uczyły już dwie osoby. Klasy były dwie, uczniów 69. Obok położonej w powiecie Schlochau szkoły wydrukowano szkołę o identycznej nazwie w powiecie Schwerin. Łatwo w ten sposób odjąć wsi dwadzieścioro dwoje dzieci. Nowy budynek szkolny gmina datuje na 1929 rok. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up) [1](https://czarne.pl/solectwo-sokole.html) [34](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+![Dwa razy Falkenwalde](assets/klasa.jpg)
+
+S. 71, wiersze 97 i 98. Wybierz pierwszy z nich. Liczby 29 i 40 dotyczą odpowiednio chłopców i dziewcząt. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+
+### Marienhof i Mockernitz
+
+W 1925 roku w gminie wiejskiej Falkenwalde mieszkało 440 osób. Wydany pięć lat później leksykon podaje 48 domów mieszkalnych, 80 gospodarstw domowych i trzy skupiska zabudowy. Pod tabelą dopisano nazwy dwóch pozostałych miejscowości. Dziś pierwszą z nich znamy jako Kijno. Druga w powojennym wykazie występuje jako Mokrzenica. [32](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [43](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [44](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
+
+![Trzy miejscowości w jednym wierszu](assets/lex.jpg)
+
+S. 18. Pierwszy wycinek pokazuje gminę nr 25, drugi objaśnienie u dołu strony. Powierzchnia 1941,4 ha dotyczy 1930 r. [32](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+### Droga do mleczarni
+
+Na arkuszu Hammerstein tuż pod środkowym stawem widnieje skrót *Molk.* To mleczarnia, po niemiecku *Molkerei*. Położenie potwierdza gminna dokumentacja zabytków. Na południe od niej widać kolejne zbiorniki. Za polami leżał Marienhof, dalej Breitenfelde, dzisiejsze Sierpowo. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+
+![Sokole wokół stawu](assets/mapa.webp)
+
+Meßtischblatt 2367, skala oryginału 1∶25 000. Pomiar terenowy z 1926 roku, wydanie z 1928, poprawki z 1935 roku. Na dole strony jest też mapa z punktami. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
+
+![Owalnica, oczko wodne, mleczarnia](assets/plan34.jpg)
+
+Program opieki nad zabytkami, s. 34. Punkt 7 opisuje zachowaną formę wsi i nieczynną już wówczas mleczarnię. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+
+W zestawieniu dla 1933 roku widnieje 419 mieszkańców, a dla 1939 roku 376. Przed końcem wojny gmina Falkenwalde należała do okręgu urzędowego Krummensee, czyli Krzemieniewo. Siedzibą sądu było Czarne. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [37](https://www.territorial.de/pommern/schlocha/gem1945.htm)
+
+## 1939–1989 · Kto mieszkał pod tym adresem?
+
+W latach 1939–1942 w Sokolu pracowała grupa jeńców ze Stalagu II B Hammerstein w Czarnem. Gmina wspomina o komandzie pracy i późniejszej pracy przymusowej. W opisie brakuje nazwisk, narodowości i numeru komanda. Bez kart osobowych nie da się przypisać poszczególnych osób do konkretnych gospodarstw. [1](https://czarne.pl/solectwo-sokole.html) [38](https://czarne.pl/obozy-jenieckie-w-czarnem.html)
+
+### Ślady niemieckich mieszkańców
+
+W wykazie zespołu Ost-Dok 3 pod pozycją 22 dla powiatu Schlochau odnotowano jedną listę mieszkańców Falkenwalde. W kolumnie planów miejscowości nie ma wpisu. Dostępny wykaz informuje o istnieniu listy. Nie zawiera jej treści. [39](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
+
+W niemieckiej księdze gości dawnego powiatu 30 maja 2006 roku ktoś podpisany nazwiskiem Buchholz pytał o rodziców Karla Dumkego, urodzonego według tego wpisu w listopadzie 1885 roku w Falkenwalde. W jednym zdaniu pojawia się też Barkenfelde, dzisiejsze Barkowo. Wpis jest początkiem poszukiwań. Nie rozstrzyga, czy rodzina mieszkała w Sokolu jeszcze w 1945 roku. [40](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
+
+Po wojnie do domów w Sokolu wprowadzały się rodziny z innych części Polski. W publikacji przygotowanej z udziałem miejscowego koła gospodyń opisano, jak w nowym miejscu przetrwały dawne więzi krewnych i sąsiadów. Wśród przybyłych było wiele rodzin ukraińskich. Publikacja nie podaje dróg przyjazdu poszczególnych rodzin. [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56)
+
+### Jedno Falkenwalde, różne powiaty
+
+Przez pewien czas wieś nazywano Sokolą Dąbrową. Gmina datuje używanie nazwy Sokole na 1946 rok. W dokumencie opublikowanym 28 kwietnia 1947 roku można już przeczytać obok siebie polską i niemiecką nazwę. Latem ukazało się rozporządzenie ministrów. Podaje też formę dopełniacza i przymiotnik. Mówimy „z Sokola”, „w Sokolu”, „sokolski”. [1](https://czarne.pl/solectwo-sokole.html) [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [42](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3)
+
+![Numer 21 w powiecie człuchowskim](assets/woj13.jpg)
+
+Szczeciński Dziennik Wojewódzki, s. 251. Wiersz między Olszanowem i Bielicą. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
+
+![Które Falkenwalde?](assets/nazwa3.jpg)
+
+Monitor Polski, s. 3. W tej części wykazu występują obok siebie m.in. Wierzchlas, Sokole i Sokola Dąbrowa. Sprawdź powiat przed odczytaniem nazwy. [42](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3)
+
+Urzędowa Sokola Dąbrowa z tej samej strony leżała w powiecie skwierzyńskim. Zbieżność nazwy przejściowej z urzędową nazwą innej wsi potrafi dziś skierować poszukiwania rodzinne w zupełnie inną część kraju. [42](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3) [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37)
+
+### Cierznie, Sierpowo, Czarne
+
+W 1948 roku gromada nr 7 w gminie Cierznie łączyła wieś Sokole z majątkiem Mokrzenica. Na mapie na południowy zachód od wsi znajdziemy *Mockernitz*. Nazwę sąsiedniego *Marienhof* można sprawdzić w Monitorze Polskim z 1950 roku. [43](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [44](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
+
+![Wieś i majątek](assets/wyk17.jpg)
+
+Szczeciński Dziennik Wojewódzki, s. 181, część II. Cyfra 7 stoi między nazwami dwóch miejscowości jednej gromady. [43](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+
+![Kijno, dawniej Marienhof](assets/kij14.jpg)
+
+Monitor Polski, s. 74. Wśród kilku nazw Marienhof trzeba odszukać odpowiedni powiat i porównać położenie z mapą. [44](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
+
+W 1954 roku Sokole znalazło się wraz z Domisławiem i Krzemieniewem w gromadzie Sierpowo. W 1971 roku uchwalono utworzenie gromady Czarne z dotychczasowych gromad Sierpowo i Wyczechy. Uchwała z grudnia 1972 roku wymienia Sokole wśród sołectw gminy Czarne. [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [48](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [49](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+![Siedziba rady w Sierpowie](assets/gr3.jpg)
+
+Dz. Urz. WRN, s. 97. Punkt 20 podaje również nazwę wcześniejszej gminy Cierznie. [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+![Dwie gromady w jedną](assets/gromada71.webp)
+
+Paragraf 2 pkt 5 uchwały z 29 września. Nazwy poszczególnych wsi nie były tu potrzebne. [48](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+
+![Sokole w gminie Czarne](assets/gmina72.webp)
+
+Uchwała z 9 grudnia. Na końcu listy sołectw między Sierpowem i Wyczechami jest Sokole. [49](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+### Magazynier z mieszkaniem
+
+W 1968 roku Państwowe Gospodarstwo Rolne Sokole I szukało magazyniera. Wymagało ukończenia przynajmniej szkoły podstawowej, dobrej opinii i kilkuletniego doświadczenia. Kandydat mógł liczyć na mieszkanie dla rodziny. W ogłoszeniu podkreślono dostępność szkoły, przedszkola i autobusu PKS. Jako adres do korespondencji wystarczała poczta Czarne. [46](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6)
+
+Według gminy w 1970 roku Sokole liczyło 382 mieszkańców. Dane o gruntach ornych Sokola i Kijna mają wewnętrzną rozbieżność. Podano 1239 ha ogółem, z tego 1171 ha w PGR i 168 ha u rolników indywidualnych. Po dodaniu wychodzi o sto hektarów więcej. Bez pierwotnego zestawienia nie wiadomo, którą wartość poprawić. [1](https://czarne.pl/solectwo-sokole.html)
+
+### Dzieci porządkują wieś
+
+W 1971 roku prasa informowała o zakończonym remoncie szkoły. Dwa lata później szkolna kasa oszczędności w Sokolu wygrała w województwie w grupie szkół czteroklasowych. Uczniowie odłożyli około 48 tysięcy ówczesnych złotych. Przy porządkowaniu szkoły i wsi przepracowali łącznie 1680 godzin. Dzieci dostały 1300 zł premii, opiekun tysiąc. [47](https://bibliotekacyfrowa.eu/Content/71093/PDF/77322-0002.pdf#page=3) [50](https://bibliotekacyfrowa.eu/Content/72717/PDF/78715.pdf#page=3)
+
+W maju 1987 roku miejscowe koło Związku Młodzieży Wiejskiej szykowało letnie przedszkole dla dzieci rolników indywidualnych. Pomagać miała pani Łukaszuk, która organizowała również dziecięcy zespół artystyczny. Gazeta nazywała taką sezonową placówkę dziecińcem. [51](https://bibliotekacyfrowa.eu/Content/6323/Image001.pdf#page=8)
+
+### Jak mierzono szalik
+
+W lipcu 1989 roku Głos Pomorza opisał turniej w Sokolu. Ponad pięćset osób, osiem wsi, dwadzieścia konkurencji. Piłowano drewno, a z klocków układano mozaikę. Traktory z przyczepami pokonywały slalom. W przeciąganiu liny wygrali zawodnicy z Bińcza. Gdy na boisku trwały zawody, reprezentantki wsi robiły szaliki na drutach. O wyniku decydowała liczba rzędów. [52](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
+
+## 1992–2026 · Puchar pojechał do Domisławia
+
+Zapowiedź gminnego Święta Ludowego w Sokolu na 31 maja 1992 roku obiecywała wyścig rowerowy i mecz. Późniejszy numer gazety przyniósł wyniki. Puchar burmistrza zdobył Kazimierz Lorenc z Domisławia. Mecz ludowców z władzami gminy zakończył się remisem 4 do 4. Na scenie wystąpiły między innymi Sokolanki, Pomorzanki i szantowa Krypa. [53](https://bibliotekacyfrowa.eu/Content/12233/5679-0001.pdf#page=15) [54](https://bibliotekacyfrowa.eu/Content/12243/5688-0001.pdf#page=6)
+
+### Drzewa przy wjeździe
+
+30 września tego samego roku H. Grecki sporządził kartę dawnego cmentarza ewangelickiego w rozwidleniu dróg po zachodniej stronie wsi. Według omówienia karty można było rozpoznać fundamenty kamiennego muru o długości 260 metrów. Układ mogił był już zatarty. Wśród drzew wymieniono klony, dęby, lipy, daglezje i kasztanowiec. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [11](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki-693345/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.113528/1)
+
+![Czworobok przy dawnym wjeździe](assets/plan30.jpg)
+
+Gminny opis cmentarza z połowy XIX wieku, s. 30, pkt 20. Dokumentuje stan z czasu opracowania. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+
+### Dwa pokolenia świetlicy
+
+W programie ferii z lutego 2001 roku osobno wymieniono świetlice w Sokolu i Kijnie. Dwa lata później podpis pod zdjęciem z dożynek w Bińczu pozwala rozpoznać sołtyskę Dorotę Gawrońską. Jako pracownica ośrodka kultury podawała dzieciom piłki w sztafecie. Fotograf Piotr Furtak utrwalił też stoisko Sokola z barszczem i pierożkami. [55](https://bibliotekacyfrowa.eu/Content/67572/74028.pdf#page=9) [56](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=6)
+
+Na 14 lipca 2007 roku, na godzinę czternastą, zaproszono mieszkańców do nowo wybudowanej świetlicy i Centrum Integracji Kultury Ukraińskiej. Zarządzenie z 2021 roku wskazuje, że budynek miał 158,37 m² powierzchni użytkowej. Gmina oddała go w użyczenie Czarneńskiemu Centrum Kultury. [57](https://old.cerkiew.net.pl/index.php?glowna=wiadomosci_archiwalne_2007&limit=390) [58](https://bip.czarne.pl/dokumenty/5944)
+
+### Od wspólnej biesiady do Otrębus
+
+W 2014 roku powstało Koło Gospodyń Wiejskich w Sokolu. Pięć lat później uczestniczyło w projekcie „Kultura polsko-ukraińska moją kulturą”. Zakończyła go wspólna biesiada. Podczas Hulanki dzieci i dorośli poznawali sztukę robienia motanek i wyplatania z brzozowych witek. Dołączyli też nowi mieszkańcy, którzy przyjechali z powodu wojny w Ukrainie. [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56) [61](https://cckczarne.pl/hulanka-polsko-ukrainska-inicjatywa-kgw-sokole%2C698%2Cpl) [62](https://czluchowinfo.pl/pl/760_czarne/2663_11-sierpnia-hulanka-polsko-ukrainska-2024-spotkanie-kultury-muzyki-i-jedzenia-od-gospodyn.html)
+
+W lipcu 2023 roku w Otrębusach koło przedstawiło prace polowe od siewu do żniw. O zwycięstwie w ogólnopolskim konkursie o Nagrodę Małżonki Prezydenta RP mieszkańcy dowiedzieli się podczas dożynek w Warszawie. 3 lipca 2024 roku Agata Kornhauser-Duda odwiedziła ich w Sokolu. [60](https://weekendfm.pl/?n=109333&slug=koo-gospodyn-wiejskich-z-sokola-w-gminie-czarne-wygrao-konkurs-o-nagrode-mazonki-prezydenta-rp) [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56)
+
+W 2025 roku Sokole zdobyło Grand Prix wojewódzkiego turnieju KGW w Bojanie. Dzięki temu 24 października 2026 roku finał odbył się w Czarnem. Wystąpiło czternaście zespołów. Tym razem wygrały Kaszubskie Białki z Pomieczyna. [65](https://weekendfm.pl/?n=129570&slug=mala-wies-z-wielkimi-sukcesami-sokole-sprawilo-ze-gmina-czarne-bedzie-gospodarzem-turnieju-kgw-wojewodztwa-pomorskiego-reportaz) [66](https://czluchowinfo.pl/pl/760_czarne/11682_14-kol-rywalizowalo-w-czarnem-grand-prix-zdobyly-kaszubskie-bialki.html)
+
+### Ile osób wraca tu ze szkoły?
+
+Na koniec 2025 roku w Sokolu było zameldowanych 127 osób, w Kijnie 105. We wrześniu z Sokola do szkoły im. Danuty Siedzikówny ps. „Inka” w Czarnem gmina dowoziła dziesięcioro dzieci, z Kijna czworo. Wykaz obejmuje tylko uczniów korzystających z tych dowozów. [64](https://bip.czarne.pl/pobierz/13669#page=14)
+
+![Trzy osoby więcej](assets/gmina14.jpg)
+
+S. 12. Początek i koniec roku. Liczba zameldowanych w Sokolu wzrosła ze 124 do 127. [64](https://bip.czarne.pl/pobierz/13669#page=14)
+
+![Droga do szkoły w Czarnem](assets/gmina149.jpg)
+
+S. 147. Porównanie dowozów z 30 września 2024 i 2025 roku. W Sokolu odpowiednio 12 i 10 dzieci. [64](https://bip.czarne.pl/pobierz/13669#page=14)
+
+W planie funduszu sołeckiego po zmianach z 4 grudnia 2026 roku na Sokole przypada 22 226,95 zł. W pięciu zadaniach mieszczą się między innymi wyposażenie, nasadzenia, organizacja Hulanki Polsko-Ukraińskiej i spotkań mieszkańców. Dla Kijna przeznaczono odrębną kwotę. To zapis planu wydatków. [67](https://bip.czarne.pl/pobierz/14108#page=8)
+
+![Pięć zadań sołectwa](assets/bud8.jpg)
+
+Załącznik nr 3, część VIII. Kwoty na jedno zadanie bywają rozpisane na kilka wierszy. Następna część dotyczy Kijna. [67](https://bip.czarne.pl/pobierz/14108#page=8)
+
+### Spacer od świetlicy
+
+Przy świetlicy zaczyna się rodzinna gra terenowa „Z bajkową wizytą w Krainie Dobrej Zabawy”. Autorzy przewidują około 35 minut na przejście 1,4 kilometra. W opisie trasy można pobrać kartę gry. Po drodze warto spojrzeć, w którym miejscu droga przecina widok na staw, i porównać to miejsce z dawną mapą. [63](https://questy.org.pl/quest/z-bajkowa-wizyta-w-krainie-dobrej-zabawy) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**1363** — Johannes otrzymuje przywilej na urządzenie wsi. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**1395** — Kościół w Czarnem filią parafii w Sokolu. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**1499** — Dzierżawa Kaspra Knuta. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+
+**1565** — Piętnaście gospodarstw gburskich i powinność wożenia miodu. [1](https://czarne.pl/solectwo-sokole.html)
+
+**1570** — Pobór od 41 łanów osiadłych i rzemieślników. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+
+**1617** — Kościół w Sokolu podporządkowany parafii w Czarnem. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
+
+**1664** — Lustratorzy odnotowują zniszczony folwark. [1](https://czarne.pl/solectwo-sokole.html)
+
+**1772–1773** — Pruski kataster, dwie pisownie nazwy wsi. [14](https://www.odessa3.org/collections/land/wprussia/) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
+
+**1824** — Pożar świątyni. Dwa różne opisy budynku. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [1](https://czarne.pl/solectwo-sokole.html)
+
+**1887** — Karl Gehrke uczy 64 dzieci. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
+
+**1910** — Spis obejmuje 408 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**1927** — Dwie klasy i 69 uczniów. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+
+**1935** — Na arkuszu z poprawkami widać mleczarnię. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
+
+**1939–1942** — Jeńcy ze Stalagu II B skierowani do pracy. [1](https://czarne.pl/solectwo-sokole.html)
+
+**1947** — Nazwa Sokole w dwóch publikacjach urzędowych. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [42](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3)
+
+**1948** — Sokole i Mokrzenica w jednej gromadzie. [43](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+
+**1954** — Sokole przechodzi do gromady Sierpowo. [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+**1968** — PGR Sokole I daje pracę z mieszkaniem. [46](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6)
+
+**1972** — Uchwała o utworzeniu gminy Czarne. [49](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+**1973** — Nagroda za oszczędzanie i pracę dla wsi. [50](https://bibliotekacyfrowa.eu/Content/72717/PDF/78715.pdf#page=3)
+
+**1987** — Przygotowania do otwarcia dziecińca. [51](https://bibliotekacyfrowa.eu/Content/6323/Image001.pdf#page=8)
+
+**1989** — Osiem wsi rywalizuje w Sokolu. [52](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
+
+**1992** — Powstaje karta cmentarza ewangelickiego. [11](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki-693345/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.113528/1) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
+
+**2007** — Zaproszenie do nowej świetlicy. [57](https://old.cerkiew.net.pl/index.php?glowna=wiadomosci_archiwalne_2007&limit=390)
+
+**2014** — Powstaje koło gospodyń. [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56)
+
+**2023** — Zwycięstwo w konkursie ogólnopolskim. [60](https://weekendfm.pl/?n=109333&slug=koo-gospodyn-wiejskich-z-sokola-w-gminie-czarne-wygrao-konkurs-o-nagrode-mazonki-prezydenta-rp)
+
+**2025** — 127 osób zameldowanych w Sokolu. [64](https://bip.czarne.pl/pobierz/13669#page=14)
+
+**2026** — Po zwycięstwie Sokola wojewódzki finał odbywa się w Czarnem. [66](https://czluchowinfo.pl/pl/760_czarne/11682_14-kol-rywalizowalo-w-czarnem-grand-prix-zdobyly-kaszubskie-bialki.html)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Sokolu?
+
+*Poszczególne wykazy obejmują różne obszary i kategorie mieszkańców.*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1868 | 271 | Rok wydania informatora. Wieś, 32 budynki mieszkalne. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
+| 1885 | 364 | Spis 1 grudnia, 42 budynki mieszkalne, 1934 ha. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
+| 1905 | 417 | Według omówienia leksykonu gmin, w tym 411 ewangelików. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html) |
+| 1910 | 408 | Spis 1 grudnia. Obszar 1941,3 ha. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1925 | 440 | Gmina wiejska z Marienhof i Mockernitz. [32](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) |
+| 1933 | 419 | Zestawienie dla gminy wiejskiej. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 376 | Zestawienie dla gminy wiejskiej. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1970 | 382 | Opis sołectwa. Brakuje ścisłej definicji granic spisu. [1](https://czarne.pl/solectwo-sokole.html) |
+| 1 I 2025 | 124 | Osoby zameldowane we wsi. Kijno liczone oddzielnie. [64](https://bip.czarne.pl/pobierz/13669#page=14) |
+| 31 XII 2025 | 127 | Meldunki stałe i czasowe w Sokolu. [64](https://bip.czarne.pl/pobierz/13669#page=14) |
+
+### Imiona i nazwiska
+
+**Johannes** — Sołtys · 1363
+
+**Henryk von Thaba** — Komtur · 1363
+
+**Konrad von Jungingen** — Przywilej Czarnego · 1395
+
+**Kasper Knut** — Dzierżawca · 1499
+
+**Feliks Konarski** — Starosta · 1570
+
+**Wawrzyniec Gembicki** — Arcybiskup · 1617
+
+**Maciej Okiński** — Gospodarstwo sołeckie
+
+**Bartelsche i Richterin** — Wdowy w katastrze · 1772–1773
+
+**Daniel i Johan Franck** — Kataster · 1772–1773
+
+**Ludwig Krause** — Kataster · 1772–1773
+
+**Jakub Fankidejski** — Dawny kościół · 1880
+
+**Karl Dumke** — Poszukiwania rodzinne · 1885
+
+**Karl Gehrke** — Nauczyciel · 1887
+
+**Carl Retzlaff** — Majątek · 1903
+
+**Paul Panske** — Wydawca dokumentów · 1921
+
+**Pani Łukaszuk** — Dzieciniec · 1987
+
+**Kazimierz Lorenc** — Wyścig kolarski · 1992
+
+**H. Grecki** — Karta cmentarza · 1992
+
+**Dorota Gawrońska** — Sołtyska, przewodnicząca KGW
+
+**Piotr Furtak** — Fotografie · 2003
+
+### Gdzie szukać śladów rodziny?
+
+W katalogach zacznij od *Falkenwalde, Kreis Schlochau*. Sprawdź też *Falckenwalde* i *Valkenwalde*. Nazwa Hammerstein prowadzi do Czarnego, a Krummensee do okręgu w Krzemieniewie. Według spisu z 1910 roku obie parafie i urząd stanu cywilnego mieściły się w Czarnem. [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [37](https://www.territorial.de/pommern/schlocha/gem1945.htm)
+
+W wykazie ksiąg katolickich w Koszalinie są serie od 1715 roku. Historyczny wykaz ewangelicki z 1908 roku odnotowuje śluby i pogrzeby od 1755 roku, chrzty od 1756 roku i duplikaty z lat 1826–1873. Przed wyjazdem do archiwum sprawdź zachowane roczniki. [13](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=639) [12](https://poewangelicku.pl/przewodnik/de/kirchspiele/czarne-hammerstein.html)
+
+### Akta szkolne w Pile
+
+Archiwum Państwowe w Poznaniu, Oddział w Pile. Zespół 55/907/0, seria 2.1.2.5. Numer 5485 obejmuje budynki szkolne w latach 1876–1930, 5486 dokumentację budowlaną z lat 1929–1941, 5487 sprawy szkolne z lat 1883–1941. Pod numerem 5488 opisano m.in. uposażenie szkoły i dochody nauczyciela w latach 1859–1922. W katalogu sprawdzono opisy czterech teczek. [34](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+### Co może kryć domowy album?
+
+Przydałoby się zdjęcie mleczarni od strony stawu, klasy z nauczycielem, dziecińca z lat osiemdziesiątych albo szalików z turnieju w 1989 roku. Oprócz fotografii warto zeskanować odwrotną stronę i zanotować, kto rozpoznał miejsce i osoby.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z historią Sokola. Możesz przełączać polskie i niemieckie podpisy.
+
+### Sokole (Falkenwalde)
+
+Droga do zabudowań odchodzi w bok od szosy prowadzącej na południe. Mały staw w centrum widać dokładniej na powiększeniu niżej. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
+
+### Czarne (Hammerstein)
+
+Miasto przy przeprawie przez Czernicę. Z Sokolem wiązały je najpierw parafia, a później także poczta i urząd stanu cywilnego. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+
+### Kijno (Marienhof)
+
+Przy drodze biegnącej w stronę Sierpowa widać budynki majątku. Dawny dwór został rozebrany. Gmina opisuje późniejszą zabudowę z czasów PGR. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [44](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
+
+### Mokrzenica (Mockernitz)
+
+Przy skraju lasu nazwa jest przełamana na dwie linie. W 1948 roku wykazano tutaj majątek należący do tej samej gromady co Sokole. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [43](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+
+### Sierpowo (Breitenfelde)
+
+Rozciągnięta wzdłuż drogi wieś. W 1954 roku tu wyznaczono siedzibę rady gromadzkiej również dla Sokola. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/)
+
+## Droga wokół stawu
+
+Wybierz numer lub rozwiń opis. Punkty wskazują okolice znaków na historycznej mapie. Północ jest u góry.
+
+### Wjazd od szosy (Zufahrt)
+
+Po zachodniej stronie stawu zbiegają się drogi do wsi. Przy jednym z rozwidleń opisano dawny cmentarz ewangelicki. Punkt oznacza wjazd, a nie granicę cmentarza. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
+
+### Staw pośrodku (Dorfteich)
+
+Jasnoniebieski kształt w centrum. Drogi tworzą wokół niego wydłużony plac, który dał wsi układ owalnicowy. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+
+### Mleczarnia (Molkerei)
+
+Tuż na południe od stawu widnieje skrót Molk. Dobrze widać go po ukryciu numerów. Sam znak nie podaje nazwiska mleczarza. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+
+### Oczka wodne na południu (Teiche)
+
+Dalej leży kolejny zbiornik, większy od środkowego. Przy rozpoznawaniu dawnych zdjęć warto sprawdzić, czy wokół wody biegną dwie drogi i stoją domy. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
+
+## Falkenwalde im Kreis Schlochau
+
+Das heutige Sokole liegt südöstlich von Czarne, dem früheren Hammerstein. Am 21. März 1363 übertrug der Schlochauer Komtur Heinrich von Thaba dem Schulzen Johannes die Besiedlung von 80 Hufen. Paul Panske deutete die Erwähnung der Brot-, Schuh- und Fleischbänke als Hinweis auf eine mögliche Stadtgründung. 1395 blieb die Kirche von Falkenwalde Pfarrkirche, die Stadtkirche von Hammerstein war zunächst ihre Filiale. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+
+Im westpreußischen Kataster von 1772/73 findet man den Ort unter Falckenwalde. Für Familienforscher sind auch die Kirchenbücher und das Standesamt von Hammerstein wichtig. Im Verzeichnis der Gemeindeseelenlisten ist unter der Nummer 22 des Kreises Schlochau eine Liste vermerkt. [14](https://www.odessa3.org/collections/land/wprussia/) [12](https://poewangelicku.pl/przewodnik/de/kirchspiele/czarne-hammerstein.html) [13](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=639) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [39](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
+
+1887 unterrichtete Karl Gehrke an der evangelischen Schule 64 Kinder. 1927 gab es zwei Klassen mit insgesamt 69 Kindern. Die Karte von 1935 zeigt südlich des Dorfteichs eine Molkerei. Zur Landgemeinde zählten auch Marienhof und Mockernitz. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132) [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [32](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+Die Gemeinde Czarne berichtet vom Arbeitseinsatz von Kriegsgefangenen aus dem Stalag II B Hammerstein in den Jahren 1939 bis 1942. Nach Krieg und Vertreibung kamen neue Familien ins Dorf, darunter viele ukrainische Familien. Seit 1947 ist der Name Sokole in den hier gezeigten amtlichen Verzeichnissen belegt. Die heutige Dorfgemeinschaft pflegt polnische und ukrainische Traditionen. [1](https://czarne.pl/solectwo-sokole.html) [41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [42](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3) [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56) [61](https://cckczarne.pl/hulanka-polsko-ukrainska-inicjatywa-kgw-sokole%2C698%2Cpl)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Gmina Czarne, Sołectwo Sokole](https://czarne.pl/solectwo-sokole.html) · PL  
+   Lustracje z 1565 i 1664 r., zbór, szkoła, praca przymusowa, PGR. Opis łączy dwie daty początku wsi. Liczby dotyczące areału w 1970 r. wymagają kontroli. — Opracowanie gminne · XII 2026
+
+2. [Program opieki nad zabytkami miasta i gminy Czarne na lata 2015–2018](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) · PL  
+   Uchwała z 29 XII 2015, Dz. Urz. Woj. Pomorskiego 2016, poz. 317. S. 17 i 19 o starostwie i świątyni, s. 30 o cmentarzu, s. 32–34 o zabudowie i mleczarni, s. 49 i 51 o archeologii. — Program gminny · XII 2026
+
+3. [Nazwy miejscowe Polski. Historia, pochodzenie, zmiany, t. XV](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) · PL  
+   Hasło Sokole (2), gm. Czarne, s. 37–38. Formy od XIV w., identyfikacja dokumentów i przejściowa nazwa Sokola Dąbrowa. — Słownik nazw · XII 2026
+
+4. [Paul Panske (wyd.), Handfesten der Komturei Schlochau](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) · DE  
+   Gdańsk 1921, nr 82, s. 95–96, obrazy 113–114. Łacińska treść przywileju z 21 III 1363 i odrębny komentarz wydawcy z odesłaniem do dokumentu nr 152. — Odczyt obu stron · XII 2026
+
+5. [Friedrich Lorentz, Die Bevölkerung der Kaschubei zur Ordenszeit](https://dlibra.bibliotekaelblaska.pl/Content/49831/Heft66.pdf#page=60) · DE  
+   S. 58, hasło Falkenwalde. Wskazuje Johannesa jako lokatora. Odwołuje się do wydania Panskego. — Opracowanie historyczne · XII 2026
+
+6. [Słownik geograficzny Królestwa Polskiego, t. II, s. 370–371](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde) · PL  
+   Warszawa 1881. Drugie hasło Falkenwalde. Opis położenia i cytat z przywileju Czarnego. W tekście omyłkowe 1345 zamiast 1395. — Tekst cyfrowy · XII 2026
+
+7. [Ignacy Tadeusz Baranowski (wyd.), Prusy Królewskie, cz. I](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250) · PL  
+   Źródła dziejowe, t. XXIII, s. 230, obraz 250. Łaciński rejestr poboru z 1570 r. Pierwsza pozycja na stronie, Falckenwalde. — Odczyt ze skanu · XII 2026
+
+8. [Biuletyn Szadkowski, opracowanie o dochodach i czynszach](https://repozytorium.uni.lodz.pl/bitstream/handle/11089/38791/8346-Tekst_artykulu-21587-1-10-20200927.pdf?isAllowed=y&sequence=1#page=4) · PL  
+   Przypis 6 na obrazie 4. Przeliczenie florena na trzydzieści groszy w nowożytnym polskim systemie pieniężnym. — Przelicznik · XII 2026
+
+9. [Łukasz Sikorra, Sokole — cmentarz ewangelicki](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) · PL  
+   Atlas dziedzictwa, Poewangelicku.pl. Historia dawnego kościoła według Jakuba Fankidejskiego, Utracone kościoły i kaplice…, Pelplin 1880, s. 335. Omówienie karty cmentarza z 1992 r. — Opracowanie i wykaz źródeł · XII 2026
+
+10. [Łukasz Sikorra, Falkenwalde (Sokole) – evangelischer Friedhof](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html) · DE  
+   Wersja niemiecka atlasu. Majątek według księgi adresowej z 1903 r., liczby ze spisu 1905 r. i almanachu parafialnego z 1913 r. oraz widok miejsca na mapie. To druga wersja tego samego opracowania. — Opracowanie · XII 2026
+
+11. [H. Grecki, karta cmentarza w Sokolu, 30 IX 1992](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki-693345/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.113528/1) · AKTA  
+   Narodowy Instytut Dziedzictwa. Adres karty według atlasu Łukasza Sikorry. Opis i pomiar muru przytoczono za jego omówieniem. — Adres dokumentu · XII 2026
+
+12. [Evangelisches Kirchspiel Hammerstein (Czarne) – Kirchenbücher und Orte](https://poewangelicku.pl/przewodnik/de/kirchspiele/czarne-hammerstein.html) · DE  
+   Atlas Poewangelicku.pl. Opis ksiąg według zestawienia z 1908 r. Stan historyczny, bez ustalenia dzisiejszego miejsca przechowywania. — Księgi ewangelickie · XII 2026
+
+13. [Westpreussen.de, parafia katolicka Hammerstein, karta 639](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=639) · AKTA  
+   Katalog ksiąg parafii Czarne. W części Diözesanarchiv Köslin opisano serie od 1715 r. Daty graniczne nie przesądzają o kompletności. — Księgi katolickie · XII 2026
+
+14. [Reuben R. Drefs, West Prussian Land Register 1772/73](https://www.odessa3.org/collections/land/wprussia/) · DE  
+   Odessa Digital Library. Indeks katastru na podstawie wcześniejszych odpisów, objaśnienia po angielsku. Szukaj Falckenwalde, Hammerstein, Schlochau, 18113045, 6041, 46, 21. Pisownia nazwisk według indeksu. — Indeks niemieckich zapisów · XII 2026
+
+15. [Kataster zachodniopruski, plik A](https://www.odessa3.org/collections/land/wprussia/link/kk-a.txt) · DE  
+   Falckenwalde w okręgu Hammerstein. Adam, Christ. — Nazwiska · XII 2026
+
+16. [Kataster zachodniopruski, plik B](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) · DE  
+   Falckenwalde w okręgu Hammerstein. Bartelsche, Witwe — Nazwiska · XII 2026
+
+17. [Kataster zachodniopruski, plik E](https://www.odessa3.org/collections/land/wprussia/link/kk-e.txt) · DE  
+   Falckenwalde w okręgu Hammerstein. Franck, Daniel · Franck, Johan — Nazwiska · XII 2026
+
+18. [Kataster zachodniopruski, plik G](https://www.odessa3.org/collections/land/wprussia/link/kk-g.txt) · DE  
+   Falckenwalde w okręgu Hammerstein. Greger, Christ. — Nazwiska · XII 2026
+
+19. [Kataster zachodniopruski, plik H](https://www.odessa3.org/collections/land/wprussia/link/kk-h.txt) · DE  
+   Falckenwalde w okręgu Hammerstein. Heller, ? · Ingwer, Johan · Jacob, Mich. — Nazwiska · XII 2026
+
+20. [Kataster zachodniopruski, plik K1](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) · DE  
+   Falckenwalde w okręgu Hammerstein. Ketzell, Johan — Nazwiska · XII 2026
+
+21. [Kataster zachodniopruski, plik K2](https://www.odessa3.org/collections/land/wprussia/link/kk-k2.txt) · DE  
+   Falckenwalde w okręgu Hammerstein. Konig, Martin · Krause, Ludwig — Nazwiska · XII 2026
+
+22. [Kataster zachodniopruski, plik P](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt) · DE  
+   Falckenwalde w okręgu Hammerstein. Putzwaldt, Johan — Nazwiska · XII 2026
+
+23. [Kataster zachodniopruski, plik R](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt) · DE  
+   Falckenwalde w okręgu Hammerstein. Richterin, Witwe · Ruskj, Johan · Rutz, Johan — Nazwiska · XII 2026
+
+24. [Kataster zachodniopruski, plik S1](https://www.odessa3.org/collections/land/wprussia/link/kk-s1.txt) · DE  
+   Falckenwalde w okręgu Hammerstein. Schultz, Paul — Nazwiska · XII 2026
+
+25. [Kataster zachodniopruski, plik T](https://www.odessa3.org/collections/land/wprussia/link/kk-t.txt) · DE  
+   Falckenwalde w okręgu Hammerstein. Utke, Ludwig — Nazwiska · XII 2026
+
+26. [Kataster zachodniopruski, plik W](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) · DE  
+   Falckenwalde w okręgu Hammerstein. Wentzlaff, Christ. · Werner, Mich. — Nazwiska · XII 2026
+
+27. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) · DE  
+   Gdańsk 1868, powiat Schlochau, s. 130–131, nr 72. Tabele na dwóch sąsiednich stronach. Rok wydania nie jest datą spisu. — Odczyt obu stron · XII 2026
+
+28. [Gemeindelexikon für die Provinz Westpreussen](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) · DE  
+   Spis 1 XII 1885, Kreis Schlochau, s. 158–159, nr 25. Pomorska Biblioteka Cyfrowa. — Odczyt obu stron · XII 2026
+
+29. [B. Pompecki, Schul-Schematismus der Provinz Westpreußen](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132) · DE  
+   Gdańsk 1887, s. 124, poz. 17. Szkoła ewangelicka, Karl Gehrke, 64 uczniów. Biblioteka Elbląska. — Odczyt ze skanu · XII 2026
+
+30. [Gemeindelexikon, zeszyt 3, Regierungsbezirk Marienwerder](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) · DE  
+   Spis 1 XII 1910, s. 52–53, nr 25. Język ojczysty, parafie i urząd stanu cywilnego. Kopia w Internet Archive. — Odczyt obu stron · XII 2026
+
+31. [P. Gehrke, Danziger Schulalmanach für Westpreussen, 1911](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89) · DE  
+   Rocznik VII, okładka i s. 91, obraz 89. Szkoły powiatu Schlochau według liczby nauczycieli. Pomorska Biblioteka Cyfrowa. — Odczyt ze skanu · XII 2026
+
+32. [Gemeindelexikon für den Freistaat Preußen, t. V, Grenzmark Posen-Westpreußen](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) · DE  
+   Berlin 1930, s. 18. Wiersz 25 oraz wykaz Wohnplätze u dołu. Nagłówek rozróżnia powierzchnię z 1930 r. i ludność z 1925 r. — Odczyt ze skanu · XII 2026
+
+33. [Die öffentlichen Volksschulen in Preußen, stan 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up) · DE  
+   Cz. 2, s. 71, obraz n78, poz. 97. Bezpośrednio pod nią druga miejscowość o tej nazwie w powiecie Schwerin. — Odczyt ze skanu · XII 2026
+
+34. [Archiwum Państwowe w Poznaniu, Oddział w Pile, zespół 55/907/0](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Seria 2.1.2.5. Szukaj numerów 5485–5488. Opisy jednostek 1859–1941, bez skanów w przeglądanym katalogu. Zawartość teczek wymaga sprawdzenia. — Inwentarz archiwalny · XII 2026
+
+35. [Michael Rademacher, Deutsche Verwaltungsgeschichte, Kreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Poz. 22. Falkenwalde w latach 1925, 1933 i 1939. Dane z zestawienia wtórnego. — Zestawienie · XII 2026
+
+36. [Reichsamt für Landesaufnahme, Meßtischblatt 2367, Hammerstein](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) · DE  
+   Skala 1∶25 000. Pomiar 1926, wydanie 1928, poprawki 1935. Archiwum Map WIG, AMPG. W kronice dwa wycinki, drugi zmniejszony. Pełny arkusz w formacie JPG. — Odczyt mapy · XII 2026
+
+37. [Rolf Jehke, Gemeindeverzeichnis Landkreis Schlochau](https://www.territorial.de/pommern/schlocha/gem1945.htm) · DE  
+   Stan na 1 I 1945, poz. 26. Falkenwalde, Amtsbezirk Krummensee i sąd w Hammerstein. — Wykaz gmin · XII 2026
+
+38. [Gmina Czarne, Obozy jenieckie w Czarnem](https://czarne.pl/obozy-jenieckie-w-czarnem.html) · PL  
+   Stalag II B Hammerstein i praca jeńców w regionie. Informacja o samym Sokolu pochodzi z opisu sołectwa. — Kontekst regionalny · XII 2026
+
+39. [Ost-Dok 3, Gemeindeseelenlisten und Ortspläne](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) · AKTA  
+   Pommerscher Greif, K.-D. Kreplin, s. 49, Kreis Schlochau, poz. 22. Jedna lista, brak zaznaczonego planu. Odczytano wykaz, nie imienny dokument. — Inwentarz · XII 2026
+
+40. [Heimatkreis Schlochau, Altes Gästebuch](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) · DE  
+   Wpis z 30 V 2006 podpisany Buchholz, pytanie o rodziców Karla Dumkego z Falkenwalde. Data urodzenia wymaga sprawdzenia w metryce. — Pytanie rodzinne · XII 2026
+
+41. [Szczeciński Dziennik Wojewódzki, nr 7, poz. 41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) · PL  
+   28 IV 1947, ogłoszenie z 6 III. S. 251, nr 21, Sokole i Falkenwalde. — Odczyt ze skanu · XII 2026
+
+42. [Monitor Polski z 22 VIII 1947, nr 111, poz. 719](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3) · PL  
+   Rozporządzenie Ministrów Administracji Publicznej i Ziem Odzyskanych z 1 VII 1947, s. 3, prawa kolumna. Kilka miejscowości o tej samej nazwie niemieckiej. — Odczyt ze skanu · XII 2026
+
+43. [Szczeciński Dziennik Wojewódzki, 5 VIII 1948, nr 13, poz. 103](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) · PL  
+   Obwieszczenie wojewody z 1 VII. S. 181, gmina wiejska Cierznie, gromada 7. Sokole i Mokrzenica. — Odczyt ze skanu · XII 2026
+
+44. [Monitor Polski 1950, nr A-8, poz. 76](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14) · PL  
+   S. 74, lewa kolumna. Nazwa Kijno przy niemieckiej nazwie Marienhof w powiecie człuchowskim. — Odczyt ze skanu · XII 2026
+
+45. [Uchwała nr 43/54 WRN w Koszalinie](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) · PL  
+   Dz. Urz. WRN 1954, nr 17, poz. 72, s. 97, pkt 20. Obszar nowej gromady Sierpowo. — Odczyt ze skanu · XII 2026
+
+46. [PGR Sokole I, ogłoszenie K-2215, 1968](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6) · PL  
+   Głos, nr 169 (4889), s. 6. Oferta zatrudnienia magazyniera. Bałtycka Biblioteka Cyfrowa. — Treść ogłoszenia · XII 2026
+
+47. [Głos, nr 217 (5973), 1971](https://bibliotekacyfrowa.eu/Content/71093/PDF/77322-0002.pdf#page=3) · PL  
+   S. 3, część Człuchów. Zestawienie zakończonych i trwających remontów przed rozpoczęciem zajęć. — Prasa regionalna · XII 2026
+
+48. [Uchwała WRN w Koszalinie nr XIII/39/71 z 29 IX 1971](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) · PL  
+   Dz. Urz. WRN nr 9, poz. 82, § 2 pkt 5. Zniesienie gromad Sierpowo i Wyczechy oraz utworzenie gromady Czarne. — Odczyt ze skanu · XII 2026
+
+49. [Uchwała WRN w Koszalinie nr XXIII/77/72 z 9 XII 1972](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430) · PL  
+   Dz. Urz. WRN nr 13, poz. 76, § 3 pkt 2. Sołectwa tworzące gminę Czarne. — Odczyt ze skanu · XII 2026
+
+50. [Głos Słupski, 7 VI 1973, nr 158 (6645)](https://bibliotekacyfrowa.eu/Content/72717/PDF/78715.pdf#page=3) · PL  
+   S. 3, eliminacje wojewódzkie szkolnych kas oszczędności. Grupa szkół czteroklasowych, wyniki Sokola. — Prasa regionalna · XII 2026
+
+51. [Głos Pomorza, 7 V 1987](https://bibliotekacyfrowa.eu/Content/6323/Image001.pdf#page=8) · PL  
+   S. 8, wiadomość z Sokola. Plany zorganizowania dziecińca przez ZMW i panią Łukaszuk. — Zapowiedź · XII 2026
+
+52. [Głos Pomorza, 31 VII 1989](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7) · PL  
+   S. 7, informacja z Sokola w gminie Czarne. Osiem reprezentacji i dwadzieścia konkurencji. — Relacja prasowa · XII 2026
+
+53. [W Sokolu — na ludowo, Głos Pomorza, 30–31 V 1992](https://bibliotekacyfrowa.eu/Content/12233/5679-0001.pdf#page=15) · PL  
+   Obraz 15, rubryka W skrócie. Zapowiedź gminnych obchodów Święta Ludowego. — Zapowiedź · XII 2026
+
+54. [Udane święto, Głos Pomorza, 1992](https://bibliotekacyfrowa.eu/Content/12243/5688-0001.pdf#page=6) · PL  
+   S. 6. Relacja z obchodów w Sokolu, zwycięzca wyścigu i wynik meczu. — Relacja prasowa · XII 2026
+
+55. [Dziennik Człuchowski, 9 II 2001](https://bibliotekacyfrowa.eu/Content/67572/74028.pdf#page=9) · PL  
+   Obraz 9, program zajęć w świetlicach wiejskich, w tym w Sokolu i Kijnie. — Program ferii · XII 2026
+
+56. [Dziennik Człuchowski, 19 IX 2003, nr 38/255](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=6) · PL  
+   S. 6, fotoreportaż z dożynek w Bińczu. Podpisy pod zdjęciami Piotra Furtaka. — Podpisy pod fotografiami · XII 2026
+
+57. [Zaproszenie na otwarcie Centrum Integracji Kultury Ukraińskiej w Sokolu](https://old.cerkiew.net.pl/index.php?glowna=wiadomosci_archiwalne_2007&limit=390) · PL  
+   Archiwum eparchii wrocławsko-gdańskiej, wpis z 11 VII 2007. Zaproszenie na 14 VII. W archiwum mogą występować problemy z polskimi znakami. — Zapowiedź · XII 2026
+
+58. [Burmistrz Czarnego, zarządzenie nr 0050.21.2021 z 9 II 2021](https://bip.czarne.pl/dokumenty/5944) · PL  
+   Paragraf 1. Świetlica, powierzchnia i użyczenie na rzecz Czarneńskiego Centrum Kultury. — BIP · XII 2026
+
+59. [Kancelaria Prezydenta RP, III edycja konkursu dla kół gospodyń wiejskich](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56) · PL  
+   S. 110–115, 158–165. Prezentacja koła z Sokola, polskie i ukraińskie rodziny, projekt z 2019 r., inscenizacja, nagrody i wizyta. — Publikacja konkursowa · XII 2026
+
+60. [Weekend FM, Koło Gospodyń Wiejskich z Sokola wygrało konkurs, 26 IX 2023](https://weekendfm.pl/?n=109333&slug=koo-gospodyn-wiejskich-z-sokola-w-gminie-czarne-wygrao-konkurs-o-nagrode-mazonki-prezydenta-rp) · PL  
+   Głos Doroty Gawrońskiej po finale w Otrębusach i ogłoszeniu wyników w Warszawie. — Wypowiedź · XII 2026
+
+61. [Czarneńskie Centrum Kultury, Hulanka polsko-ukraińska](https://cckczarne.pl/hulanka-polsko-ukrainska-inicjatywa-kgw-sokole%2C698%2Cpl) · PL  
+   Opis działań KGW w Sokolu. Warsztaty, występy i udział nowych sąsiadów z Ukrainy. — Relacja organizatorów · XII 2026
+
+62. [Wojciech Wieczorek, zapowiedź Hulanki w Sokolu, 9 VIII 2024](https://czluchowinfo.pl/pl/760_czarne/2663_11-sierpnia-hulanka-polsko-ukrainska-2024-spotkanie-kultury-muzyki-i-jedzenia-od-gospodyn.html) · PL  
+   Człuchów Info. Program na 11 VIII, warsztaty i potrawy zapowiedziane przez organizatorki. — Program wydarzenia · XII 2026
+
+63. [Z bajkową wizytą w Krainie Dobrej Zabawy](https://questy.org.pl/quest/z-bajkowa-wizyta-w-krainie-dobrej-zabawy) · PL  
+   Questy – Wyprawy Odkrywców. Rodzinna trasa po wsi ze startem przy świetlicy, karta do pobrania i aplikacja. — Opis spaceru · XII 2026
+
+64. [Raport o stanie Gminy Czarne za 2025 rok](https://bip.czarne.pl/pobierz/13669#page=14) · PL  
+   S. 12 i 147, obrazy 14 i 149. Liczba osób zameldowanych i dzieci dowożonych do szkół. Kijno ma oddzielny wiersz. — Odczyt tabel · XII 2026
+
+65. [Wojciech Piepiorka, Mała wieś z wielkimi sukcesami, Weekend FM, 22 X 2026](https://weekendfm.pl/?n=129570&slug=mala-wies-z-wielkimi-sukcesami-sokole-sprawilo-ze-gmina-czarne-bedzie-gospodarzem-turnieju-kgw-wojewodztwa-pomorskiego-reportaz) · PL  
+   Reportaż z udziałem Doroty Gawrońskiej. Grand Prix w Bojanie i przygotowania do finału wojewódzkiego w Czarnem. Nagranie na stronie radia. — Reportaż · XII 2026
+
+66. [Ewelina Wieczorek, Rok temu wygrało Sokole, teraz Grand Prix jedzie do Pomieczyna](https://czluchowinfo.pl/pl/760_czarne/11682_14-kol-rywalizowalo-w-czarnem-grand-prix-zdobyly-kaszubskie-bialki.html) · PL  
+   Człuchów Info, 25 X 2026. Relacja z XXI Turnieju KGW Województwa Pomorskiego w Czarnem. — Wyniki · XII 2026
+
+67. [Burmistrz Gminy Czarne, zarządzenie nr 0050.141.2026 z 4 XII 2026](https://bip.czarne.pl/pobierz/14108#page=8) · PL  
+   Załącznik nr 3, Fundusz Sołecki 2026, część VIII, obraz 8. Plan po zmianach, bez informacji o wykonaniu wydatków. — Odczyt tabeli · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Okładka to współczesna ilustracja wykonana z pomocą AI. Inspiracją były staw i mleczarnia na mapie z 1935 roku. Wygląd budynków, postać i wóz są wyobrażone. W czytelni pokazano skany dokumentów, w tym późniejsze wydania dawnych tekstów.
