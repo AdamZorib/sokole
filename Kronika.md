@@ -6,6 +6,8 @@ Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `na
 
 Droga rozstępuje się przed stawem. Na dawnej mapie widać, jak omija go z obu stron, zbiera po drodze zagrody i znów się schodzi. Trudniej dziś odgadnąć, że wieś miała kiedyś rangę, o którą mogłoby się upomnieć sąsiednie miasto. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
 
+> **W tej kronice**Klementyna Dominas i szkoła w 1946 rokuCo chłopcy znaleźli w pokrzywachSpotkanie nauczycielki z dawnym uczniemSokole i Sokole II w wykazie dróg
+
 ### Przed pierwszym zapisem
 
 W gminnej ewidencji archeologicznej pod numerem 26-28/28 zapisano dwa ślady bardzo odległych od siebie czasów. Pierwszy to osada neolityczna, drugi to cmentarzysko kurhanowe kultury łużyckiej. Kolejne cmentarzysko widnieje pod numerem 26-28/29. Te znaleziska dotyczą obszaru Sokola. Nie wiemy, czy ludzie mieszkali tu bez przerwy aż do średniowiecza. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
@@ -180,6 +182,62 @@ Monitor Polski, s. 3. W tej części wykazu występują obok siebie m.in. Wierz
 
 Urzędowa Sokola Dąbrowa z tej samej strony leżała w powiecie skwierzyńskim. Zbieżność nazwy przejściowej z urzędową nazwą innej wsi potrafi dziś skierować poszukiwania rodzinne w zupełnie inną część kraju. [42](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3) [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37)
 
+### Cztery kilometry od Czarnego
+
+Latem 1946 roku Klementyna Dominas wybierała szkołę, patrząc na mapę w inspektoracie w Człuchowie. Zależało jej, żeby w razie potrzeby mogła dotrzeć do brata. Był leśnikiem i mieszkał w Czarnem. Przyjechała do niego 10 lipca. Kiedy przyszło wskazać wieś, wybrała Sokolą Dąbrowę, w jej rachubie oddaloną od miasta o jakieś cztery kilometry. [68](https://bibliotekacyfrowa.eu/Content/80/PDF/Gryf%201988%2003%200001.pdf#page=26)
+
+Gdzie właściwie miała uczyć? W słowniku nazw miejscowych pod hasłem *Sokole (2)* znalazła się właśnie ta przejściowa nazwa. Zgadza się powiat, odległość od Czarnego i droga przez wieś. Pamiętnik pozwala teraz dopisać do skrótu *Molk.* na niemieckiej mapie szczegół z pierwszego powojennego lata, które autorka tu spędziła. Według jej wspomnienia w mleczarni kwaterowali wtedy żołnierze radzieccy. [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [69](https://bibliotekacyfrowa.eu/Content/81/PDF/gryf8804_001.pdf#page=28)
+
+Jej wspomnienia ukazały się w słupskim „Gryfie” w 1988 roku. Dominas wyjaśniła pod koniec opowieści, że wrześniową uroczystość opisywała w jej czterdziestą rocznicę. Rozmowy z mieszkańcami znamy więc tak, jak utrwaliły się w pamięci nauczycielki po czterech dekadach. [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+### Od kuźni do szkolnych drzwi
+
+Z Czarnego przyszła pieszo. Po zejściu z szosy minęła mały cmentarz. Wzdłuż brukowanej drogi stały rozsunięte murowane domy. Zastała wieś w czasie żniw. Najpierw zauważyły ją dzieci. Potem przy kuźni zatrzymał ją człowiek, który już słyszał o przyjeździe nauczycielki. Odłożył młot i obiecał pomoc. Za kilka dni przypadnie mu praca przy szkolnych zamkach. [69](https://bibliotekacyfrowa.eu/Content/81/PDF/gryf8804_001.pdf#page=28) [70](https://bibliotekacyfrowa.eu/Content/82/PDF/gryf8805_001.pdf#page=28)
+
+Zwróciła uwagę na pusty dwór. W jego ogrodzie pasły się krowy i owce. Zanim doszła do szkoły, zdążyła w myślach urządzić tu świetlicę albo szkołę rolniczą. Wspomina o tym na tej samej stronie, na której opisuje sadzawkę z domowym ptactwem. Warto prześledzić tę drogę na arkuszu Hammerstein. Można odnaleźć staw i mleczarnię. Z położenia samego znaku na mapie nie sposób odtworzyć, gdzie dokładnie stał kowal. [69](https://bibliotekacyfrowa.eu/Content/81/PDF/gryf8804_001.pdf#page=28) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
+
+W szkole brakowało połowy drzwi. Kto chciał wejść, przeciskał się między deskami przybitymi na krzyż. Na dole były dwie klasy. Dominas wybrała mniejszą, bo miała lepiej zachowaną tablicę i ławki. W większej widziała miejsce na gimnastykę. Na piętrze znalazła dwa trzypokojowe mieszkania, w jednym wielką szafę gdańską. Do kuchni nie dało się wejść. W drzwiach utknęła przenośna kuchnia. [69](https://bibliotekacyfrowa.eu/Content/81/PDF/gryf8804_001.pdf#page=28)
+
+Skąd w szkolnym korytarzu zapach środków opatrunkowych? Sołtys tłumaczył, że pod koniec wojny w budynku urządzono lazaret. Gdy przybył do wsi, miał widzieć wyjazd ostatnich rannych. Sama nauczycielka widziała później w piwnicy zużyte bandaże i opatrunki. To dwa różne świadectwa o tym samym budynku. Jednostki, która prowadziła lazaret, pamiętnik nie wymienia. [69](https://bibliotekacyfrowa.eu/Content/81/PDF/gryf8804_001.pdf#page=28) [71](https://bibliotekacyfrowa.eu/Content/83/PDF/gryf8806_001.pdf#page=25)
+
+### Dwadzieścia jeden gospodarstw
+
+Na pierwsze zebranie przywiózł ją brat. Gospodarze zebrali się na werandzie sołtysa. W domu czekało zsiadłe mleko. Zanim rozpoczęła się narada, gospodarz opowiedział, z jakim trudem dowożono dzieci do Czarnego. Gdy wiosną i jesienią konie były potrzebne w polu, trudno było jeszcze znaleźć zaprzęg do szkoły. Już w poprzednim roku wieś starała się o nauczyciela. [70](https://bibliotekacyfrowa.eu/Content/82/PDF/gryf8805_001.pdf#page=28)
+
+Według zapamiętanej przez Dominas odpowiedzi sołtysa w Sokolej Dąbrowie było 21 gospodarstw. Większość rodzin pochodziła z Kielecczyzny, kilka zza Buga. Osobno mówił o majątku, gdzie ciągle przyjmowano ludzi do pracy. We wsi mieszkały jeszcze rodziny niemieckie oczekujące na wyjazd. [70](https://bibliotekacyfrowa.eu/Content/82/PDF/gryf8805_001.pdf#page=28)
+
+Liczba 21 dotyczy gospodarstw, o których mówił sołtys. Późniejsze wspomnienia zebrane w środowisku koła gospodyń obejmują dłuższy okres i inne rodzinne drogi do Sokola. Oba świadectwa razem pokazują, jak wiele zależy od chwili, w której pytamy, skąd przybyli sąsiedzi. [70](https://bibliotekacyfrowa.eu/Content/82/PDF/gryf8805_001.pdf#page=28) [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56)
+
+### Co znaleźli chłopcy w pokrzywach
+
+Brakujące skrzydło drzwi znalazł chłopiec. Zebrał kolegów i razem z dorosłymi wyciągnęli je z zarośli. Drewno napęczniało, okucia zardzewiały, ale kowal uznał, że po wysuszeniu zabierze się do naprawy. Chłopcy szukali dalej. Przynosili gwoździe, części ławek i uszkodzone krzesła. Z trawy wydobywali siatkę do ogrodzenia. Niektórzy mieli już dwanaście czy czternaście lat, a za sobą ledwie dwie albo trzy klasy. [71](https://bibliotekacyfrowa.eu/Content/83/PDF/gryf8806_001.pdf#page=25)
+
+Na zebraniu ustalono, że po najpilniejszych pracach polowych przyjadą także gospodarze bez dzieci w wieku szkolnym. Po tygodniu zajechało około piętnastu furmanek. Wcześniej do usuwania odpadów po lazarecie sołtys skierował pozostających jeszcze we wsi Niemców. Nauczycielka pamiętała własne zakłopotanie, gdy przyszło jej nakazać im pracę w piwnicy. Przywitała ich po niemiecku. Ich nazwisk ani ich własnej relacji nie znamy. [70](https://bibliotekacyfrowa.eu/Content/82/PDF/gryf8805_001.pdf#page=28) [71](https://bibliotekacyfrowa.eu/Content/83/PDF/gryf8806_001.pdf#page=25)
+
+Kierownik majątku odstąpił część przydziału szkła. Z pomocą brata Dominas odszukała w Czarnem starszego Niemca, który oszklił klasy i mieszkanie. Do piwnic szyb już zabrakło. Przy zabudowaniach gospodarczych zostało miejsce po silniku pompy. W zimie wodę trzeba było przynosić od sąsiadów, a do ogrzewania służył mały kaflowy piec. [71](https://bibliotekacyfrowa.eu/Content/83/PDF/gryf8806_001.pdf#page=25)
+
+### Osiemnaścioro dzieci, cztery klasy
+
+Około 20 sierpnia przyszło jedenaścioro dzieci ze wsi i siedmioro z majątku. Dominas miała je uczyć w czterech klasach. Z wiekiem szkolnym zgadzały się przydziały sześciorga do pierwszej i dwojga do drugiej. Przy pozostałej dziesiątce zabrakło metryk i świadectw. Na początek zapisała starsze dzieci do trzeciej klasy. Chciała najpierw sprawdzić, co każde z nich potrafi, i dopiero wtedy zdecydować, kto poradzi sobie w czwartej. [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+*Zapisy w sierpniu 1946 r. według Klementyny Dominas*
+
+| Skąd przyszły dzieci | Liczba |
+|---|---|
+| Wieś | 11 |
+| Majątek | 7 |
+| Razem | 18 |
+
+W opublikowanej relacji nauczycielka miejscami nazywa majątek PGR-em. Bezpieczniej pozostać przy określeniu „majątek”. W powojennych wykazach okolicy spotykamy Mokrzenicę i Kijno. Brak imiennego dziennika z adresami dzieci nie pozwala rozdzielić tej siódemki między oba miejsca. [70](https://bibliotekacyfrowa.eu/Content/82/PDF/gryf8805_001.pdf#page=28) [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27) [43](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [44](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
+
+Szkoła podlegała placówce w Czarnem jako jej filia. Pod koniec sierpnia na konferencji nauczycieli okazało się, że kierownik ma jeden egzemplarz programu. Dominas przepisywała go do późna. Nazajutrz o pięć minut spóźniła się na pociąg do Człuchowa. Z Czarnego dojechała na naradę powiatową rowerem. Na miejscu wypłacono jej pierwszą pensję. Miała z niej między innymi zapłacić za szklenie i uregulować dług za farby. [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+### Rodzice zasiedli w ławkach
+
+Pierwszego września 1946 roku na drzwiach wisiało powitanie. Dzieci pomagały wcześniej ustroić salę kwiatami i chorągiewkami. Na uroczystości stanęły przy swojej nauczycielce. W ławkach zasiedli dorośli, którzy jeszcze niedawno zbierali się na werandzie, żeby ustalić, kto naprawi drzwi, a kto zorganizuje transport. [70](https://bibliotekacyfrowa.eu/Content/82/PDF/gryf8805_001.pdf#page=28) [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+Po podziękowaniach Dominas przypomniała rocznicę wybuchu wojny. Zaczęto śpiewać „Rotę”. Jedna z kobiet wyszła z płaczem. Ktoś z obecnych wyjaśnił, że Niemcy zabili jej dziecko. Nauczycielka nie podała imienia matki. Na tej scenie urwała opowieść o uroczystości. [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
 ### Cierznie, Sierpowo, Czarne
 
 W 1948 roku gromada nr 7 w gminie Cierznie łączyła wieś Sokole z majątkiem Mokrzenica. Na mapie na południowy zachód od wsi znajdziemy *Mockernitz*. Nazwę sąsiedniego *Marienhof* można sprawdzić w Monitorze Polskim z 1950 roku. [43](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [44](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
@@ -206,6 +264,20 @@ Paragraf 2 pkt 5 uchwały z 29 września. Nazwy poszczególnych wsi nie były t
 
 Uchwała z 9 grudnia. Na końcu listy sołectw między Sierpowem i Wyczechami jest Sokole. [49](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
+### Czego szukać w aktach Sierpowa
+
+Przez kilkanaście lat wiejskie sprawy Sokola trafiały do urzędu, którego nazwa nie zawierała słowa Sokole. Dokumentacja Prezydium Gromadzkiej Rady Narodowej w Sierpowie zachowała się w słupskim oddziale Archiwum Państwowego w Koszalinie. Zespół 27/769/0 obejmuje 115 jednostek z lat 1955–1972. Tam warto szukać śladów remontu szkoły, o którym w 1971 roku pisała prasa. Na razie znamy opis zespołu. Same dokumenty wymagają odczytania. [76](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [47](https://bibliotekacyfrowa.eu/Content/71093/PDF/77322-0002.pdf#page=3) [77](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=3)
+
+### Druga karta, obręb 53
+
+W sierpniu 1953 roku nazwa Sokole wystąpiła w rozporządzeniu zmieniającym granice powiatów. Dwa sąsiednie punkty łatwo połączyć. Jeden dotyczy gruntów wydzielanych z miasta Czarne, wśród nich Sokola Leśnego. W następnym mowa już o gminie Cierznie i obrębach Sokole, Sierpowo oraz Krzemieniewo. Przy Sokolu widnieje numer 53. [73](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
+
+Do gminy Szczecinek przechodził wskazany w rozporządzeniu południowo-zachodni fragment karty 2. Rok później w wykazie gromady Sierpowo nadal występuje wieś Sokole. Oba dokumenty dają się czytać razem, jeśli zachowa się rozróżnienie między fragmentem gruntów a wsią. [73](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2) [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+![Sokole i Sokole Leśne w sąsiednich punktach](assets/granica53.jpg)
+
+Dziennik Ustaw, 1953 r., s. 312. Porównaj punkty 3 i 4 po lewej stronie. [73](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
+
 ### Magazynier z mieszkaniem
 
 W 1968 roku Państwowe Gospodarstwo Rolne Sokole I szukało magazyniera. Wymagało ukończenia przynajmniej szkoły podstawowej, dobrej opinii i kilkuletniego doświadczenia. Kandydat mógł liczyć na mieszkanie dla rodziny. W ogłoszeniu podkreślono dostępność szkoły, przedszkola i autobusu PKS. Jako adres do korespondencji wystarczała poczta Czarne. [46](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6)
@@ -217,6 +289,20 @@ Według gminy w 1970 roku Sokole liczyło 382 mieszkańców. Dane o gruntach o
 W 1971 roku prasa informowała o zakończonym remoncie szkoły. Dwa lata później szkolna kasa oszczędności w Sokolu wygrała w województwie w grupie szkół czteroklasowych. Uczniowie odłożyli około 48 tysięcy ówczesnych złotych. Przy porządkowaniu szkoły i wsi przepracowali łącznie 1680 godzin. Dzieci dostały 1300 zł premii, opiekun tysiąc. [47](https://bibliotekacyfrowa.eu/Content/71093/PDF/77322-0002.pdf#page=3) [50](https://bibliotekacyfrowa.eu/Content/72717/PDF/78715.pdf#page=3)
 
 W maju 1987 roku miejscowe koło Związku Młodzieży Wiejskiej szykowało letnie przedszkole dla dzieci rolników indywidualnych. Pomagać miała pani Łukaszuk, która organizowała również dziecięcy zespół artystyczny. Gazeta nazywała taką sezonową placówkę dziecińcem. [51](https://bibliotekacyfrowa.eu/Content/6323/Image001.pdf#page=8)
+
+### Kto przynosił wodę
+
+Kiedy po latach Klementyna Dominas wróciła pod szkołę, rozpoznał ją dawny uczeń. Przedstawił się jako Staś. Przypomniał, że rąbał jej drewno i przynosił wodę. Dzięki temu spotkaniu można połączyć dwa końce pamiętnika. Na początku jest rozebrana pompa w podwórzu. Na końcu człowiek, który jako chłopiec chodził z wodą. [71](https://bibliotekacyfrowa.eu/Content/83/PDF/gryf8806_001.pdf#page=25) [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+W dawnym budynku mieszkali już ludzie. Dzieci dojeżdżały na zajęcia. Staś wyliczał, czego jeszcze zabrakło po zamknięciu szkoły. Wspominał wspólne czytanie, przygotowywanie przedstawień i zabawy. Znamy z prasy sukces szkolnej kasy w 1973 roku, a ze wspomnienia obraz budynku po ustaniu nauki. Dokładnej daty ostatniej lekcji trzeba szukać w dokumentach szkoły w Czarnem. [50](https://bibliotekacyfrowa.eu/Content/72717/PDF/78715.pdf#page=3) [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+### Trzy drogi, trzy różne adresy
+
+W lipcu 1988 roku w wykazie dróg gminy Czarne umieszczono kolejno trasę z Nadziejewa do Sokola, dojazd do Zakładu Rolnego Kijno i drogę z Sokola do Sokola II. Na tej samej stronie ewidencji da się więc znaleźć i Kijno, i Sokole II. Przy odczytywaniu dawnych adresów pomaga numer drogi. Dla ostatniej trasy był to 39 06 121 Z. [74](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
+![Sokole, Kijno i Sokole II](assets/rozdroze.jpg)
+
+Wykaz dróg, pozycje 23–25. Nazw zakładów z ogłoszeń o pracy nie da się ustalić wyłącznie z tej tabeli. [74](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
 ### Jak mierzono szalik
 
@@ -239,6 +325,10 @@ Gminny opis cmentarza z połowy XIX wieku, s. 30, pkt 20. Dokumentuje stan z c
 W programie ferii z lutego 2001 roku osobno wymieniono świetlice w Sokolu i Kijnie. Dwa lata później podpis pod zdjęciem z dożynek w Bińczu pozwala rozpoznać sołtyskę Dorotę Gawrońską. Jako pracownica ośrodka kultury podawała dzieciom piłki w sztafecie. Fotograf Piotr Furtak utrwalił też stoisko Sokola z barszczem i pierożkami. [55](https://bibliotekacyfrowa.eu/Content/67572/74028.pdf#page=9) [56](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=6)
 
 Na 14 lipca 2007 roku, na godzinę czternastą, zaproszono mieszkańców do nowo wybudowanej świetlicy i Centrum Integracji Kultury Ukraińskiej. Zarządzenie z 2021 roku wskazuje, że budynek miał 158,37 m² powierzchni użytkowej. Gmina oddała go w użyczenie Czarneńskiemu Centrum Kultury. [57](https://old.cerkiew.net.pl/index.php?glowna=wiadomosci_archiwalne_2007&limit=390) [58](https://bip.czarne.pl/dokumenty/5944)
+
+### Dwie godziny w środku wakacji
+
+Latem 2001 roku dzieci w Sokolu i Sierpowie miały podobny tydzień. W środę, czwartek i piątek świetlice zapraszały od drugiej do czwartej po południu. W Wyczechach zabawy zaczynały się o godzinę wcześniej. Ośrodek w Czarnem proponował także wtorkowe spotkania w mieście. Ten krótki rozkład z gazety pokazuje, że już sześć lat przed zaproszeniem do nowego budynku planowano w Sokolu zajęcia na wakacje. [75](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8) [57](https://old.cerkiew.net.pl/index.php?glowna=wiadomosci_archiwalne_2007&limit=390)
 
 ### Od wspólnej biesiady do Otrębus
 
@@ -302,13 +392,27 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1939–1942** — Jeńcy ze Stalagu II B skierowani do pracy. [1](https://czarne.pl/solectwo-sokole.html)
 
+**10 VII 1946** — Klementyna Dominas przyjeżdża do Czarnego. Wkrótce wybiera Sokolą Dąbrowę. [68](https://bibliotekacyfrowa.eu/Content/80/PDF/Gryf%201988%2003%200001.pdf#page=26)
+
+**Lato 1946** — Gospodarze dzielą między siebie prace przy szkole. [70](https://bibliotekacyfrowa.eu/Content/82/PDF/gryf8805_001.pdf#page=28)
+
+**ok. 20 VIII 1946** — Zapisy osiemnaściorga dzieci ze wsi i majątku. [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+**1 IX 1946** — Uroczystość rozpoczęcia roku szkolnego 1946/47. [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
 **1947** — Nazwa Sokole w dwóch publikacjach urzędowych. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [42](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3)
 
 **1948** — Sokole i Mokrzenica w jednej gromadzie. [43](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
+**22 VIII 1953** — Rozporządzenie dotyczące części gruntów obrębu nr 53. [73](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
+
 **1954** — Sokole przechodzi do gromady Sierpowo. [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 **1968** — PGR Sokole I daje pracę z mieszkaniem. [46](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6)
+
+**1970** — W opisie gminy 382 mieszkańców Sokola. [1](https://czarne.pl/solectwo-sokole.html)
+
+**1971** — Prasa odnotowuje zakończenie remontu szkoły. [47](https://bibliotekacyfrowa.eu/Content/71093/PDF/77322-0002.pdf#page=3)
 
 **1972** — Uchwała o utworzeniu gminy Czarne. [49](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
@@ -316,9 +420,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1987** — Przygotowania do otwarcia dziecińca. [51](https://bibliotekacyfrowa.eu/Content/6323/Image001.pdf#page=8)
 
+**III–VII 1988** — „Gryf” publikuje wspomnienia o organizowaniu szkoły. [68](https://bibliotekacyfrowa.eu/Content/80/PDF/Gryf%201988%2003%200001.pdf#page=26) [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+**11 VII 1988** — W wykazie osobne drogi do Kijna i Sokola II. [74](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
 **1989** — Osiem wsi rywalizuje w Sokolu. [52](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
 
 **1992** — Powstaje karta cmentarza ewangelickiego. [11](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki-693345/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.113528/1) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
+
+**10 VIII 2001** — Wakacyjny program w trzech wiejskich świetlicach. [75](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
 
 **2007** — Zaproszenie do nowej świetlicy. [57](https://old.cerkiew.net.pl/index.php?glowna=wiadomosci_archiwalne_2007&limit=390)
 
@@ -391,6 +501,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Piotr Furtak** — Fotografie · 2003
 
+**Klementyna Dominas** — Nauczycielka · rok szkolny 1946/47
+
+**Staś** — Uczeń rozpoznaje nauczycielkę po latach
+
 ### Gdzie szukać śladów rodziny?
 
 W katalogach zacznij od *Falkenwalde, Kreis Schlochau*. Sprawdź też *Falckenwalde* i *Valkenwalde*. Nazwa Hammerstein prowadzi do Czarnego, a Krummensee do okręgu w Krzemieniewie. Według spisu z 1910 roku obie parafie i urząd stanu cywilnego mieściły się w Czarnem. [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [37](https://www.territorial.de/pommern/schlocha/gem1945.htm)
@@ -460,6 +574,8 @@ Im westpreußischen Kataster von 1772/73 findet man den Ort unter Falckenwalde. 
 1887 unterrichtete Karl Gehrke an der evangelischen Schule 64 Kinder. 1927 gab es zwei Klassen mit insgesamt 69 Kindern. Die Karte von 1935 zeigt südlich des Dorfteichs eine Molkerei. Zur Landgemeinde zählten auch Marienhof und Mockernitz. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132) [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [32](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 Die Gemeinde Czarne berichtet vom Arbeitseinsatz von Kriegsgefangenen aus dem Stalag II B Hammerstein in den Jahren 1939 bis 1942. Nach Krieg und Vertreibung kamen neue Familien ins Dorf, darunter viele ukrainische Familien. Seit 1947 ist der Name Sokole in den hier gezeigten amtlichen Verzeichnissen belegt. Die heutige Dorfgemeinschaft pflegt polnische und ukrainische Traditionen. [1](https://czarne.pl/solectwo-sokole.html) [41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [42](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3) [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56) [61](https://cckczarne.pl/hulanka-polsko-ukrainska-inicjatywa-kgw-sokole%2C698%2Cpl)
+
+Die Lehrerin Klementyna Dominas erinnerte sich an den Schulbeginn im September 1946. In ihren Aufzeichnungen heißt das Dorf noch Sokola Dąbrowa. Elf Kinder aus dem Dorf und sieben vom Gut wurden angemeldet. Auch die Arbeit der damals noch im Ort lebenden Deutschen bei der Instandsetzung der Schule beschrieb sie. Ihre Erinnerungen erschienen 1988 in der Zeitschrift „Gryf“. [69](https://bibliotekacyfrowa.eu/Content/81/PDF/gryf8804_001.pdf#page=28) [71](https://bibliotekacyfrowa.eu/Content/83/PDF/gryf8806_001.pdf#page=25) [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
 ## Źródła i opracowania
 
@@ -666,6 +782,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 67. [Burmistrz Gminy Czarne, zarządzenie nr 0050.141.2026 z 4 XII 2026](https://bip.czarne.pl/pobierz/14108#page=8) · PL  
    Załącznik nr 3, Fundusz Sołecki 2026, część VIII, obraz 8. Plan po zmianach, bez informacji o wykonaniu wydatków. — Odczyt tabeli · XII 2026
 
+68. [Klementyna Dominas, Czy warto było… (2), „Gryf” nr 3/1988](https://bibliotekacyfrowa.eu/Content/80/PDF/Gryf%201988%2003%200001.pdf#page=26) · PL  
+   Pamiętnik nauczycielki. PDF s. 26–27. Przyjazd 10 lipca do Czarnego, wizyta w Człuchowie, wybór Sokolej Dąbrowy. — Odczyt ze skanu · XII 2026
+
+69. [Klementyna Dominas, Czy warto było… (3), „Gryf” nr 4/1988](https://bibliotekacyfrowa.eu/Content/81/PDF/gryf8804_001.pdf#page=28) · PL  
+   Pamiętnik nauczycielki. PDF s. 28–29. Droga od szosy do szkoły, kuźnia, mleczarnia, wnętrze budynku i pierwsza rozmowa z sołtysem. — Odczyt ze skanu · XII 2026
+
+70. [Klementyna Dominas, Czy warto było… (4), „Gryf” nr 5/1988](https://bibliotekacyfrowa.eu/Content/82/PDF/gryf8805_001.pdf#page=28) · PL  
+   Pamiętnik nauczycielki. PDF s. 28–29. Zebranie na werandzie. Pochodzenie rodzin i liczba gospodarstw według relacji sołtysa zapamiętanej przez autorkę. — Odczyt ze skanu · XII 2026
+
+71. [Klementyna Dominas, Czy warto było… (5), „Gryf” nr 6/1988](https://bibliotekacyfrowa.eu/Content/83/PDF/gryf8806_001.pdf#page=25) · PL  
+   Pamiętnik nauczycielki. PDF s. 25–26. Drzwi w pokrzywach, sprzątanie piwnic, woda, ogrzewanie i naprawa okien. — Odczyt ze skanu · XII 2026
+
+72. [Klementyna Dominas, Czy warto było… (6), „Gryf” nr 7/1988](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27) · PL  
+   Pamiętnik nauczycielki. PDF s. 27–29. Zapisy, filia szkoły w Czarnem, konferencja, pierwszy września i powrót po latach. — Odczyt ze skanu · XII 2026
+
+73. [Rozporządzenie Rady Ministrów z 22 VIII 1953 r., Dz.U. nr 41, poz. 194](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2) · PL  
+   S. 311–312, § 1 pkt 3 i 4. Sokole Leśne w pkt 3. W pkt 4 część karty 2 obrębów Sokole, Sierpowo i Krzemieniewo. — Odczyt ze skanu · XII 2026
+
+74. [Dziennik Urzędowy Województwa Słupskiego, 11 VII 1988 r.](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) · PL  
+   Wykaz dróg w gminie Czarne, obraz 11. Poz. 23–25 oraz 43. Nazwy używane w ewidencji dróg. — Odczyt ze skanu · XII 2026
+
+75. [Na nudę, „Dziennik Człuchowski”, 10 VIII 2001 r.](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8) · PL  
+   Nr 32 (145), s. 8. Plan zajęć w świetlicach Sokola, Sierpowa i Wyczech. — Odczyt tekstu cyfrowego · XII 2026
+
+76. [Prezydium Gromadzkiej Rady Narodowej w Sierpowie, 27/769/0](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. Lata 1955–1972, 115 jednostek. W wyszukiwarce archiwum szukaj sygnatury 27/769/0. Dostępny wykaz zespołów, bez skanów akt. — Opis zespołu · XII 2026
+
+77. [Stefan Żurawski, „Słupskie Studia Historyczne” 2, 1993, s. 155–162](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=3) · PL  
+   S. 156–162. Zmiany terytorialne powiatu człuchowskiego. Dla granic rozstrzygające są brzmienia aktów z 1953 i 1954 r. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Okładka to współczesna ilustracja wykonana z pomocą AI. Inspiracją były staw i mleczarnia na mapie z 1935 roku. Wygląd budynków, postać i wóz są wyobrażone. W czytelni pokazano skany dokumentów, w tym późniejsze wydania dawnych tekstów. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie drugie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Okładka to współczesna ilustracja wykonana z pomocą AI. Inspiracją były staw i mleczarnia na mapie z 1935 roku. Wygląd budynków, postać i wóz są wyobrażone. W czytelni pokazano skany dokumentów, w tym późniejsze wydania dawnych tekstów. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
