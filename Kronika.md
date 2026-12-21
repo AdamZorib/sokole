@@ -184,7 +184,9 @@ Znak na mapie nie podaje nazwiska mleczarza, ale podaje je pismo branżowe. Na p
 
 „Molkerei-Zeitung”, nr 11 z 1914 r. Podpisał H. Kuntz, właściciel parowej mleczarni w Falkenwalde. [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up)
 
-We wrześniu 1915 roku to samo pismo wymieniło Hugona Kuntza, właściciela mleczarni, wśród odznaczonych Krzyżem Żelaznym. Służył jako zastępca oficera. Na przełomie 1923 i 1924 roku mleczarnia pozbywała się urządzeń do sera harceńskiego, więc w międzyczasie musiała do serów wrócić. W styczniu 1929 roku pracy szukał jej maślarz. [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up) [89](https://archive.org/details/molkereizeitung372unse/page/n731/mode/1up) [90](https://archive.org/details/molkereizeitung431unse/page/n61/mode/1up)
+We wrześniu 1915 roku to samo pismo wymieniło Hugona Kuntza, właściciela mleczarni, wśród odznaczonych Krzyżem Żelaznym. Służył jako zastępca oficera. Na przełomie 1923 i 1924 roku mleczarnia pozbywała się urządzeń do sera harceńskiego. W styczniu 1929 roku pracy szukał jej maślarz. [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up) [89](https://archive.org/details/molkereizeitung372unse/page/n731/mode/1up) [90](https://archive.org/details/molkereizeitung431unse/page/n61/mode/1up)
+
+Kuntz wrócił z wojny do mleczarstwa, a z czasem także do serów. W sierpniu 1921 roku miał co tydzień do sprzedania kilka cetnarów pełnotłustego sera limburskiego. Skrzynie musiał przysłać kupujący. W grudniu szukał pomocnika do każdej pracy. Kandydat miał też zajmować się koniem, a najlepiej, żeby znał się na wyrobie sera harceńskiego. [106](https://archive.org/details/molkereizeitung352unse/page/n313/mode/1up) [107](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up)
 
 Z ogłoszeń o pracę widać, jak zmieniał się wyrób. Latem 1911 roku młodemu pomocnikowi proponowano 30 marek miesięcznie i utrzymanie. W 1919 roku zakład nazywał się już mleczarnią i serowarnią serów miękkich. Szukał samodzielnego fachowca od sera harceńskiego i obiecywał wysoką płacę. Wiosną 1927 roku można się tu było uczyć wyrobu miękkich serów algowskich, a latem 1929 roku potrzebny był maślarz, który potrafi zrobić masło najlepszej jakości. [100](https://archive.org/details/molkereizeitung252unse/page/n98/mode/1up) [101](https://archive.org/details/molkereizeitung332unse/page/n58/mode/1up) [102](https://archive.org/details/molkereizeitung411unse/page/n953/mode/1up) [103](https://archive.org/details/molkereizeitung432unse/page/n125/mode/1up)
 
@@ -195,6 +197,10 @@ We wrześniu 1914 roku kanonier Emil Schalow znalazł się w wykazie strat jako
 ### Coraz mniej mieszkańców
 
 W zestawieniu dla 1933 roku widnieje 419 mieszkańców, a dla 1939 roku 376. Przed końcem wojny gmina Falkenwalde należała do okręgu urzędowego Krummensee, czyli Krzemieniewo. Siedzibą sądu było Czarne. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [37](https://www.territorial.de/pommern/schlocha/gem1945.htm)
+
+### Siedem telefonów w Falkenwalde
+
+W książce telefonicznej z 1942 roku Falkenwalde ma siedem numerów w sieci Czarnego. Telefon mieli rolnicy Friedrich Buchholz, Otto Klettke i Herbert Wiese oraz gospodarz szynku Ewald Tetzlaff. Przy Ernście Pukallu i Schützu nie podano zawodu. Siódmy numer, 236, należał do mleczarni i serowarni. W Mokrzenicy pod numerem 239 był rolnik Gustav Wernick, a nie znany z 1915 roku Zühlsdorff. [105](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
 
 ## 1939–1989 · Kto mieszkał pod tym adresem?
 
@@ -456,6 +462,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1915** — Prasa donosi o Krzyżu Żelaznym dla Kuntza. [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up)
 
+**1921** — Kuntz sprzedaje ser limburski i szuka pomocnika. [106](https://archive.org/details/molkereizeitung352unse/page/n313/mode/1up) [107](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up)
+
 **1927** — Dwie klasy i 69 uczniów. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 **1935** — Na arkuszu z poprawkami widać mleczarnię. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
@@ -469,6 +477,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **ok. 20 VIII 1946** — Zapisy osiemnaściorga dzieci ze wsi i majątku. [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
 **1 IX 1946** — Uroczystość rozpoczęcia roku szkolnego 1946/47. [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+**1942** — Siedem telefonów we wsi, jeden w mleczarni. [105](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
 
 **1947** — Nazwa Sokole w dwóch publikacjach urzędowych. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [42](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3)
 
@@ -574,7 +584,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Molkenthin** — Parobek w Mockernitz · 1902
 
-**Hugo Kuntz** — Właściciel mleczarni · 1914–1915
+**Hugo Kuntz** — Właściciel mleczarni · 1914–1921
 
 **Emil Schalow** — Kanonier, ranny · 1914
 
@@ -650,7 +660,7 @@ Jasnoniebieski kształt w centrum. Drogi tworzą wokół niego wydłużony plac
 
 ### Mleczarnia (Molkerei)
 
-Tuż na południe od stawu widnieje skrót Molk. Dobrze widać go po ukryciu numerów. Sam znak nie podaje nazwiska mleczarza. W latach 1914–1915 był nim Hugo Kuntz. [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up) [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+Tuż na południe od stawu widnieje skrót Molk. Dobrze widać go po ukryciu numerów. Sam znak nie podaje nazwiska mleczarza. Co najmniej od 1914 do 1921 roku był nim Hugo Kuntz. [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up) [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [107](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up)
 
 ### Oczka wodne na południu (Teiche)
 
@@ -983,6 +993,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 104. [Rolf Walther, Die Danziger Bürgerschaft im 18. Jahrhundert, Zeitschrift des Westpreußischen Geschichtsvereins 73, 1937 r.](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up) · DE  
    S. 128, poz. 39. Martin George Dittmar z Falkenwalde koło Hammerstein, 1727 r. — Odczyt ze skanu · XII 2026
+
+105. [Reichstelefonbuch, t. III, 1942, sieć Hammerstein](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up) · DE  
+   S. 1043–1044. Abonenci w Falkenwalde i Mockernitz. — Odczyt ze skanu · XII 2026
+
+106. [„Molkerei-Zeitung”, Hildesheim, t. 35, nr 49, sierpień 1921 r.](https://archive.org/details/molkereizeitung352unse/page/n313/mode/1up) · DE  
+   S. 1246. H. Kuntz oferuje pełnotłusty ser limburski. — Odczyt ze skanu · XII 2026
+
+107. [„Molkerei-Zeitung”, Hildesheim, t. 35, nr 82, grudzień 1921 r.](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up) · DE  
+   S. 1983a. H. Kuntz szuka pomocnika. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
