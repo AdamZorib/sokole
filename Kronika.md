@@ -48,7 +48,7 @@ W 1570 roku pisarz znów rozliczał osiemdziesiąt łanów. Cztery przypisał p
 
 ![Sokole i trzy sąsiednie wsie](assets/pobor.jpg)
 
-Rejestr poboru, s. 230. U góry Falckenwalde. Pod nim Hanszweldt, Domiszlaw i Rautenberg, czyli Nadziejewo, Domisław i Wyczechy. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+Rejestr poboru, s. 230. U góry Falckenwalde. Pod nim Hanszweldt, Domiszlaw i Rautenberg, czyli Nadziejewo, Domisław i Raciniewo. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
 Starosta Feliks Konarski odprowadził z 41 łanów po 20 groszy. Trzej krawcy wnosili po dwa, karczma dwanaście, kowal sześć. Dwóch zagrodników płaciło po dwa, a sześciu po cztery. Razem 872 grosze. Przy trzydziestu groszach za floren wynik to 29 florenów i dwa grosze, dokładnie tyle, ile podano na końcu wpisu. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250) [8](https://repozytorium.uni.lodz.pl/bitstream/handle/11089/38791/8346-Tekst_artykulu-21587-1-10-20200927.pdf?isAllowed=y&sequence=1#page=4)
 
