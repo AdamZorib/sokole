@@ -66,6 +66,10 @@ Do świadczeń miasta należały trzy guldeny i cztery funty wosku rocznie. W 
 
 Opis sołectwa mówi o drewnianym zborze ewangelickim z 1754 roku, który spłonął w 1824 roku. Fankidejski podaje rok 1824 w historii katolickiego kościoła świętego Mikołaja, a w 1836 roku odnotowuje kościelną decyzję o włączeniu wspólnoty do Czarnego. Bez akt wizytacyjnych lub dokumentów pożaru nie sposób ustalić, czy oba opisy odnoszą się do tego samego budynku. Równie ostrożnie trzeba traktować gminną informację o braku kościoła już w drugiej połowie XVI wieku. [1](https://czarne.pl/solectwo-sokole.html) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
 
+### Z Sokola do Gdańska
+
+W 1727 roku prawo miejskie w Gdańsku otrzymał Martin George Dittmar z Falkenwalde koło Czarnego. Przyjęto go jako *Arbeitsmann*, robotnika. W 1746 roku tą samą drogą poszedł Johann Gottfried Dittmer z Domisławia. Podobne nazwiska pozwalają myśleć o rodzinie, ale wykaz pokrewieństwa nie podaje. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up)
+
 ### Dziewiętnaście wpisów z lat 1772–1773
 
 Najlepszym hasłem do szukania w indeksie pruskiego katastru jest *Falckenwalde*, z dodatkowym c. Po wskazaniu okręgu Hammerstein i powiatu Schlochau zostaje dziewiętnaście pozycji z tą samą końcówką numeru mikrofilmu i oznaczeniami 6041, 46, 21. W serii 6039 pojawia się też skrót *Falckenwal*. Dopisanie drugiej serii jako nowych rodzin prowadziłoby do powtórzeń. [14](https://www.odessa3.org/collections/land/wprussia/) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
@@ -88,6 +92,10 @@ E. Jacobson, s. 130. Po nazwie Falkenwalde określenie Dorf, czyli wieś. Dalej 
 
 S. 131. Po powierzchni w morgach widać kolejno 78, 32 i 271. Pierwsze dwie liczby dotyczą budynków, trzecia mieszkańców. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
+Dziesięć lat wcześniej było ich więcej. Księga adresowa z 1858 roku podaje dla Falkenwalde 322 osoby, a dla folwarku Mokernitz 43. Wieś i folwark należały do dóbr Hammerstein. Nie wiadomo, czy ludzi rzeczywiście ubyło. Obie książki mogły inaczej wyznaczać granice wsi. [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
+
+Ewangelicy z Sokola długo chodzili do kościoła w Czarnem jako goście, na podstawie dokumentu z 12 listopada 1816 roku. Dopiero we wrześniu 1877 roku urzędowa gazeta ogłosiła, że wieś na stałe włączono do tamtejszej parafii. Tak samo potraktowano kilkanaście innych miejscowości. [93](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
+
 ### Po 182 osoby
 
 1 grudnia 1885 roku spisano dokładnie tyle samo kobiet co mężczyzn. W 42 domach mieszkalnych żyły 364 osoby. W rubrykach wyznaniowych odnotowano 360 ewangelików i czterech katolików. Dla obu wyznań jako siedzibę parafii podano Hammerstein. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
@@ -102,13 +110,17 @@ S. 159. Odszukaj 25 na końcu wiersza i przeczytaj liczby od lewej. Obok siebie
 
 ### Od słomianej strzechy do dwóch klas
 
-Według gminy już w 1750 roku dzieci uczyły się w chacie pod strzechą. W drukowanym spisie z 1887 roku spotykamy nauczyciela Karla Gehrkego, urodzonego 6 września 1856 roku. Do jednoklasowej szkoły ewangelickiej uczęszczało 64 dzieci. [1](https://czarne.pl/solectwo-sokole.html) [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
+Według gminy już w 1750 roku dzieci uczyły się w chacie pod strzechą. Pierwszym nauczycielem, którego znamy z nazwiska, jest Michael Friedrich Buth. Skończył seminarium i 25 marca 1837 roku dostał w Falkenwalde posadę na trzy lata. [99](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n377/mode/1up) W drukowanym spisie z 1887 roku spotykamy nauczyciela Karla Gehrkego, urodzonego 6 września 1856 roku. Do jednoklasowej szkoły ewangelickiej uczęszczało 64 dzieci. [1](https://czarne.pl/solectwo-sokole.html) [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
 
 ![Nauczyciel Karl Gehrke](assets/pom132.jpg)
 
 B. Pompecki, s. 124, pozycja 17. Po nazwie wsi typ szkoły, liczba nauczycieli i uczniów. W ostatnich dwóch liniach dane nauczyciela. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
 
-Na początku XX wieku wieś miała także majątek ziemski. Według przytoczonej przez Sikorrę księgi adresowej z 1903 roku należał do Carla Retzlaffa i obejmował 172 ha. Dwa lata później w całej gminie wiejskiej spisano 417 osób. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html)
+Na początku XX wieku wieś miała także majątek ziemski. W 1903 roku należał do Carla Retzlaffa i obejmował 172 hektary, prawie same pola. Retzlaff trzymał 8 koni, 40 sztuk bydła, 100 owiec i 20 świń. [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) Dwa lata później w całej gminie wiejskiej spisano 417 osób. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html)
+
+Nazwisko Retzlaff pojawia się we wsi dużo wcześniej. W kwietniu 1885 roku u właściciela ziemskiego Retzlaffa wybuchł pożar. W kilka godzin spłonęły dom, przylegające do niego stajnie i dwie stodoły ze zbożem. Zginęło około stu owiec, krowa, dwie jałówki i konie. Płonąca słoma z dachu podpaliła jeszcze stojący osobno dom robotnika dniówkowego. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331254/page/n1/mode/1up)
+
+Gospodarstwo podniosło się z popiołów. W maju 1893 roku Retzlaff podpisywał w Falkenwalde obwieszczenia jako naczelnik okręgu. W 1900 roku był komisarzem ziemskiego towarzystwa kredytowego i zapraszał jego członków na wybory do hotelu w Człuchowie. Imię Carl podaje dopiero księga z 1903 roku. Nie wiemy, czy za każdym razem chodzi o tę samą osobę. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up) [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_044_260143/page/n3/mode/1up) [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
 W 1910 roku na 408 mieszkańców przypadało 207 mężczyzn i 201 kobiet. Niemiecki jako język ojczysty zapisano przy 386 osobach, polski przy 22. Wśród tych ostatnich był jeden ewangelik i 21 katolików. Rubryka języka ojczystego nie wystarczy do ustalenia narodowości. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -134,6 +146,8 @@ W 1927 roku uczyły już dwie osoby. Klasy były dwie, uczniów 69. Obok poło�
 
 S. 71, wiersze 97 i 98. Wybierz pierwszy z nich. Liczby 29 i 40 dotyczą odpowiednio chłopców i dziewcząt. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
+Kto uczył po Gehrkem? W grudniu 1899 roku posada w Falkenwalde była wolna. Trzy lata później odchodził stąd nauczyciel Zill. Rada miejska Torunia wybrała go do pierwszej szkoły gminnej w mieście. Ani daty jego przyjazdu do Sokola, ani imienia gazeta nie podała. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463401/page/n1/mode/1up) [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357472/page/n1/mode/1up)
+
 ### Marienhof i Mockernitz
 
 W 1925 roku w gminie wiejskiej Falkenwalde mieszkało 440 osób. Wydany pięć lat później leksykon podaje 48 domów mieszkalnych, 80 gospodarstw domowych i trzy skupiska zabudowy. Pod tabelą dopisano nazwy dwóch pozostałych miejscowości. Dziś pierwszą z nich znamy jako Kijno. Druga w powojennym wykazie występuje jako Mokrzenica. [32](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [43](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [44](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
@@ -141,6 +155,14 @@ W 1925 roku w gminie wiejskiej Falkenwalde mieszkało 440 osób. Wydany pięć
 ![Trzy miejscowości w jednym wierszu](assets/lex.jpg)
 
 S. 18. Pierwszy wycinek pokazuje gminę nr 25, drugi objaśnienie u dołu strony. Powierzchnia 1941,4 ha dotyczy 1930 r. [32](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+### Trzy nazwiska z Mokrzenicy
+
+Latem 1888 roku gospodarz Mockernitz zbankrutował. Prasa ukryła go pod literą K. i nie rozstrzygnęła, czy był właścicielem, czy dzierżawcą. W lipcu 1896 roku był tu już Berg. Szukał wychowawczyni z egzaminem, bez wymogu nauki muzyki. W grudniu 1915 roku właścicielem był Zühlsdorff. Potrzebował nieżonatego stangreta i godził się na inwalidę wojennego, byle ten mógł pracować także w polu. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205208/page/n1/mode/1up) [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_164_257727/page/n7/mode/1up) [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.288.16908025/page/n9/mode/1up)
+
+Poligon dawał się we znaki także mieszkańcom Sokola. 15 lipca 1899 roku 36. pułk artylerii polowej strzelał ostrą amunicją między Trabehn, Hammerstein, Falkenwalde a Marienhof. Od szóstej do dziewiątej rano drogi i pola w tej okolicy były zamknięte. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
+
+Latem 1902 roku o Mokrzenicy przeczytano nawet w Ameryce. Niemiecka gazeta ze Scranton w Pensylwanii doniosła o wypadku parobka Molkenthina. Znalazł w miejskim lesie pocisk, który przyleciał z poligonu artylerii. Zabrał go do domu i próbował rozbroić. Wybuch ciężko go poranił. [82](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1902-07-10_1/page/n6/mode/1up)
 
 ### Droga do mleczarni
 
@@ -153,6 +175,24 @@ Meßtischblatt 2367, skala oryginału 1∶25 000. Pomiar terenowy z 1926 roku, 
 ![Owalnica, oczko wodne, mleczarnia](assets/plan34.jpg)
 
 Program opieki nad zabytkami, s. 34. Punkt 7 opisuje zachowaną formę wsi i nieczynną już wówczas mleczarnię. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+
+### Hugo Kuntz i formy do sera
+
+Znak na mapie nie podaje nazwiska mleczarza, ale podaje je pismo branżowe. Na początku 1914 roku H. Kuntz z parowej mleczarni w Falkenwalde zrezygnował z wyrobu sera. Tanio sprzedawał 350 prawie nowych form do małych serków śniadaniowych, razem ze skrzynkami do odwracania i lejkiem. [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up)
+
+![Formy do sera tanio sprzedam](assets/kuntz.webp)
+
+„Molkerei-Zeitung”, nr 11 z 1914 r. Podpisał H. Kuntz, właściciel parowej mleczarni w Falkenwalde. [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up)
+
+We wrześniu 1915 roku to samo pismo wymieniło Hugona Kuntza, właściciela mleczarni, wśród odznaczonych Krzyżem Żelaznym. Służył jako zastępca oficera. Na przełomie 1923 i 1924 roku mleczarnia pozbywała się urządzeń do sera harceńskiego, więc w międzyczasie musiała do serów wrócić. W styczniu 1929 roku pracy szukał jej maślarz. [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up) [89](https://archive.org/details/molkereizeitung372unse/page/n731/mode/1up) [90](https://archive.org/details/molkereizeitung431unse/page/n61/mode/1up)
+
+Z ogłoszeń o pracę widać, jak zmieniał się wyrób. Latem 1911 roku młodemu pomocnikowi proponowano 30 marek miesięcznie i utrzymanie. W 1919 roku zakład nazywał się już mleczarnią i serowarnią serów miękkich. Szukał samodzielnego fachowca od sera harceńskiego i obiecywał wysoką płacę. Wiosną 1927 roku można się tu było uczyć wyrobu miękkich serów algowskich, a latem 1929 roku potrzebny był maślarz, który potrafi zrobić masło najlepszej jakości. [100](https://archive.org/details/molkereizeitung252unse/page/n98/mode/1up) [101](https://archive.org/details/molkereizeitung332unse/page/n58/mode/1up) [102](https://archive.org/details/molkereizeitung411unse/page/n953/mode/1up) [103](https://archive.org/details/molkereizeitung432unse/page/n125/mode/1up)
+
+### Dwaj żołnierze z Falkenwalde
+
+We wrześniu 1914 roku kanonier Emil Schalow znalazł się w wykazie strat jako ranny. Służył w magdeburskim pułku artylerii polowej, w lekkiej kolumnie amunicyjnej. Wiosną 1915 roku wśród odznaczonych Krzyżem Żelaznym drugiej klasy wymieniono gefrajtra Johanna Pahla z 61. pułku piechoty. Jego ojciec, także Johann, był w Falkenwalde robotnikiem. Dalszych losów obu żołnierzy nie ustalono. [85](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069260/page/n5/mode/1up) [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_089_168969/page/n2/mode/1up)
+
+### Coraz mniej mieszkańców
 
 W zestawieniu dla 1933 roku widnieje 419 mieszkańców, a dla 1939 roku 376. Przed końcem wojny gmina Falkenwalde należała do okręgu urzędowego Krummensee, czyli Krzemieniewo. Siedzibą sądu było Czarne. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [37](https://www.territorial.de/pommern/schlocha/gem1945.htm)
 
@@ -264,6 +304,8 @@ Paragraf 2 pkt 5 uchwały z 29 września. Nazwy poszczególnych wsi nie były t
 
 Uchwała z 9 grudnia. Na końcu listy sołectw między Sierpowem i Wyczechami jest Sokole. [49](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
+Do 1995 roku jedno sołectwo obejmowało Sokole i Kijno. Wiosną mieszkańcy Kijna poprosili o własne, a zebranie ogólne sołectwa Sokole ich poparło. 5 lipca gazeta pisała już o podziale. Przy Sokolu wymieniła wtedy jeszcze jedną miejscowość, Domyśl. [78](https://bibliotekacyfrowa.eu/Content/29495/29578-0001.pdf#page=6)
+
 ### Czego szukać w aktach Sierpowa
 
 Przez kilkanaście lat wiejskie sprawy Sokola trafiały do urzędu, którego nazwa nie zawierała słowa Sokole. Dokumentacja Prezydium Gromadzkiej Rady Narodowej w Sierpowie zachowała się w słupskim oddziale Archiwum Państwowego w Koszalinie. Zespół 27/769/0 obejmuje 115 jednostek z lat 1955–1972. Tam warto szukać śladów remontu szkoły, o którym w 1971 roku pisała prasa. Na razie znamy opis zespołu. Same dokumenty wymagają odczytania. [76](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [47](https://bibliotekacyfrowa.eu/Content/71093/PDF/77322-0002.pdf#page=3) [77](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=3)
@@ -295,6 +337,10 @@ W maju 1987 roku miejscowe koło Związku Młodzieży Wiejskiej szykowało letn
 Kiedy po latach Klementyna Dominas wróciła pod szkołę, rozpoznał ją dawny uczeń. Przedstawił się jako Staś. Przypomniał, że rąbał jej drewno i przynosił wodę. Dzięki temu spotkaniu można połączyć dwa końce pamiętnika. Na początku jest rozebrana pompa w podwórzu. Na końcu człowiek, który jako chłopiec chodził z wodą. [71](https://bibliotekacyfrowa.eu/Content/83/PDF/gryf8806_001.pdf#page=25) [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
 W dawnym budynku mieszkali już ludzie. Dzieci dojeżdżały na zajęcia. Staś wyliczał, czego jeszcze zabrakło po zamknięciu szkoły. Wspominał wspólne czytanie, przygotowywanie przedstawień i zabawy. Znamy z prasy sukces szkolnej kasy w 1973 roku, a ze wspomnienia obraz budynku po ustaniu nauki. Dokładnej daty ostatniej lekcji trzeba szukać w dokumentach szkoły w Czarnem. [50](https://bibliotekacyfrowa.eu/Content/72717/PDF/78715.pdf#page=3) [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+
+### Siedem gospodyń przy stole
+
+We wrześniu 1986 roku gazeta opisała gminne dożynki w Bińczu. Koło z Sokola miało na placu własne stoisko. Przy jednym z udekorowanych stołów reporter spotkał siedem gospodyń z tej wsi i wszystkie wymienił z nazwiska. Tego dnia odbyły się też zawody sportowo-zręcznościowe. Najlepsi okazali się zawodnicy z Sokola. [91](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
 ### Trzy drogi, trzy różne adresy
 
@@ -378,13 +424,37 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1664** — Lustratorzy odnotowują zniszczony folwark. [1](https://czarne.pl/solectwo-sokole.html)
 
+**1727** — Martin George Dittmar z Sokola obywatelem Gdańska. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up)
+
 **1772–1773** — Pruski kataster, dwie pisownie nazwy wsi. [14](https://www.odessa3.org/collections/land/wprussia/) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
 
 **1824** — Pożar świątyni. Dwa różne opisy budynku. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [1](https://czarne.pl/solectwo-sokole.html)
 
+**IX 1877** — Wieś na stałe włączona do parafii ewangelickiej w Czarnem. [93](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
+
+**25 III 1837** — Michael Friedrich Buth obejmuje szkołę na trzy lata. [99](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n377/mode/1up)
+
+**IV 1885** — Pożar niszczy gospodarstwo Retzlaffa. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331254/page/n1/mode/1up)
+
 **1887** — Karl Gehrke uczy 64 dzieci. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
 
+**VIII 1888** — Upadłość gospodarza Mockernitz. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205208/page/n1/mode/1up)
+
+**15 VII 1899** — Ostre strzelanie między Falkenwalde a Marienhof. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
+
+**XII 1899** — Posada nauczyciela w Falkenwalde jest wolna. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463401/page/n1/mode/1up)
+
+**1902** — Parobek z Mockernitz ranny przy rozbrajaniu pocisku. [82](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1902-07-10_1/page/n6/mode/1up)
+
+**XII 1902** — Nauczyciel Zill wybrany do szkoły w Toruniu. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357472/page/n1/mode/1up)
+
 **1910** — Spis obejmuje 408 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**1914** — Hugo Kuntz rezygnuje z wyrobu sera. [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up)
+
+**IX 1914** — Emil Schalow w wykazie rannych. [85](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069260/page/n5/mode/1up)
+
+**IX 1915** — Prasa donosi o Krzyżu Żelaznym dla Kuntza. [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up)
 
 **1927** — Dwie klasy i 69 uczniów. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
@@ -418,6 +488,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1973** — Nagroda za oszczędzanie i pracę dla wsi. [50](https://bibliotekacyfrowa.eu/Content/72717/PDF/78715.pdf#page=3)
 
+**IX 1986** — Sokole wygrywa zawody na dożynkach w Bińczu. [91](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
+
 **1987** — Przygotowania do otwarcia dziecińca. [51](https://bibliotekacyfrowa.eu/Content/6323/Image001.pdf#page=8)
 
 **III–VII 1988** — „Gryf” publikuje wspomnienia o organizowaniu szkoły. [68](https://bibliotekacyfrowa.eu/Content/80/PDF/Gryf%201988%2003%200001.pdf#page=26) [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
@@ -427,6 +499,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1989** — Osiem wsi rywalizuje w Sokolu. [52](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
 
 **1992** — Powstaje karta cmentarza ewangelickiego. [11](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki-693345/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.113528/1) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
+
+**VII 1995** — Prasa donosi o podziale sołectwa na Sokole i Kijno. [78](https://bibliotekacyfrowa.eu/Content/29495/29578-0001.pdf#page=6)
 
 **10 VIII 2001** — Wakacyjny program w trzech wiejskich świetlicach. [75](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
 
@@ -448,6 +522,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
+| 1858 | 322 | Rok wydania księgi adresowej. Wieś bez folwarku Mokernitz. [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
 | 1868 | 271 | Rok wydania informatora. Wieś, 32 budynki mieszkalne. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1885 | 364 | Spis 1 grudnia, 42 budynki mieszkalne, 1934 ha. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1905 | 417 | Według omówienia leksykonu gmin, w tym 411 ewangelików. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html) |
@@ -485,9 +560,25 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Karl Dumke** — Poszukiwania rodzinne · 1885
 
+**Michael Friedrich Buth** — Nauczyciel · 1837
+
 **Karl Gehrke** — Nauczyciel · 1887
 
-**Carl Retzlaff** — Majątek · 1903
+**Carl Retzlaff** — Właściciel majątku · 1903
+
+**Zill** — Nauczyciel · do 1902/1903
+
+**Berg** — Właściciel Mockernitz · 1896
+
+**Zühlsdorff** — Właściciel Mockernitz · 1915
+
+**Molkenthin** — Parobek w Mockernitz · 1902
+
+**Hugo Kuntz** — Właściciel mleczarni · 1914–1915
+
+**Emil Schalow** — Kanonier, ranny · 1914
+
+**Johann Pahl, ojciec i syn** — Robotnik i żołnierz · 1915
 
 **Paul Panske** — Wydawca dokumentów · 1921
 
@@ -559,7 +650,7 @@ Jasnoniebieski kształt w centrum. Drogi tworzą wokół niego wydłużony plac
 
 ### Mleczarnia (Molkerei)
 
-Tuż na południe od stawu widnieje skrót Molk. Dobrze widać go po ukryciu numerów. Sam znak nie podaje nazwiska mleczarza. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+Tuż na południe od stawu widnieje skrót Molk. Dobrze widać go po ukryciu numerów. Sam znak nie podaje nazwiska mleczarza. W latach 1914–1915 był nim Hugo Kuntz. [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up) [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
 
 ### Oczka wodne na południu (Teiche)
 
@@ -811,6 +902,87 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 77. [Stefan Żurawski, „Słupskie Studia Historyczne” 2, 1993, s. 155–162](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=3) · PL  
    S. 156–162. Zmiany terytorialne powiatu człuchowskiego. Dla granic rozstrzygające są brzmienia aktów z 1953 i 1954 r. — Odczyt ze skanu · XII 2026
+
+78. [„Głos Czarnego”, 5 VII 1995 r.](https://bibliotekacyfrowa.eu/Content/29495/29578-0001.pdf#page=6) · PL  
+   S. 6, „10 sołectw”. Podział sołectwa Sokole na Sokole i Kijno oraz wykaz sołectw gminy. — Odczyt ze skanu · XII 2026
+
+79. [„Thorner Ostdeutsche Zeitung”, nr 179, 2 VIII 1888 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205208/page/n1/mode/1up) · DE  
+   Obraz 1. Postępowanie upadłościowe w Mockernitz. Gazeta podała tylko inicjał K. — Odczyt ze skanu · XII 2026
+
+80. [„Der Gesellige”, nr 164, 15 VII 1896 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_164_257727/page/n7/mode/1up) · DE  
+   Obraz 7. Berg z Mockernitz szuka wychowawczyni z egzaminem. — Odczyt ze skanu · XII 2026
+
+81. [„Thorner Zeitung”, nr 296, 17 XII 1899 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463401/page/n1/mode/1up) · DE  
+   Obraz 1. Wolna posada nauczyciela w Falkenwalde, powiat Schlochau. — Odczyt ze skanu · XII 2026
+
+82. [„Scranton Wochenblatt”, 10 VII 1902 r.](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1902-07-10_1/page/n6/mode/1up) · DE  
+   Obraz 6. Niemieckojęzyczna gazeta z Pensylwanii. Wypadek parobka z majątku Mockernitz. — Odczyt ze skanu · XII 2026
+
+83. [„Thorner Ostdeutsche Zeitung”, nr 297, 19 XII 1902 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357472/page/n1/mode/1up) · DE  
+   Obraz 1. Rada miejska Torunia wybiera nauczyciela Zilla z Falkenwalde koło Hammerstein. — Odczyt ze skanu · XII 2026
+
+84. [„Molkerei-Zeitung”, nr 11, 1914 r.](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up) · DE  
+   S. 207, obraz 212. H. Kuntz sprzedaje formy do sera. Rok według tomu 28. — Odczyt ze skanu · XII 2026
+
+85. [„Posener Tageblatt”, nr 441, 20 IX 1914 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069260/page/n5/mode/1up) · DE  
+   Obraz 5. Wykaz strat. Emil Schalow z Falkenwalde wśród rannych. — Odczyt ze skanu · XII 2026
+
+86. [„Die Presse”, nr 89, 1915 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_089_168969/page/n2/mode/1up) · DE  
+   Drugi arkusz, obraz 2. Johann Pahl z Falkenwalde wśród odznaczonych. — Odczyt ze skanu · XII 2026
+
+87. [„Molkerei-Zeitung”, nr 72, 1915 r.](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up) · DE  
+   S. 914, obraz 283. Krzyż Żelazny dla właściciela mleczarni Hugona Kuntza. — Odczyt ze skanu · XII 2026
+
+88. [„Der Gesellige”, nr 288, 9 XII 1915 r.](https://archive.org/details/dlibra.bibliotekaelblaska.pl.288.16908025/page/n9/mode/1up) · DE  
+   Obraz 9. Zühlsdorff z Mockernitz szuka stangreta. — Odczyt ze skanu · XII 2026
+
+89. [„Molkerei-Zeitung”, tom 37, koniec 1923 lub początek 1924 r.](https://archive.org/details/molkereizeitung372unse/page/n731/mode/1up) · DE  
+   Obraz 731. Mleczarnia Falkenwalde sprzedaje urządzenia do wyrobu sera harceńskiego. — Odczyt ze skanu · XII 2026
+
+90. [„Molkerei-Zeitung”, tom 43, styczeń 1929 r.](https://archive.org/details/molkereizeitung431unse/page/n61/mode/1up) · DE  
+   Obraz 61. Maślarz z mleczarni w Falkenwalde szuka posady od 15 stycznia 1929 r. — Odczyt ze skanu · XII 2026
+
+91. [„Głos Pomorza”, 5 IX 1986 r.](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) · PL  
+   S. 8. Gminne dożynki w Bińczu, stoisko Sokola i zawody sportowe. — Tekst cyfrowy · XII 2026
+
+92. [Statistisch-topographisches Adreß-Handbuch von Westpreußen, 1858 r.](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) · DE  
+   S. 197. Falkenwalde, wieś, 322 osoby, należy do dóbr Hammerstein. Na s. 199 folwark Mokernitz z 43 osobami. — Odczyt ze skanu · XII 2026
+
+93. [Amtsblatt, Marienwerder, nr 39, 26 IX 1877 r.](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up) · DE  
+   Obraz 1, pkt 10. Dokument o ostatecznym włączeniu Falkenwalde do parafii ewangelickiej w Czarnem. — Odczyt ze skanu · XII 2026
+
+94. [„Der Gesellige”, nr 160, 11 VII 1899 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up) · DE  
+   Obraz 4. Ostre strzelanie 36. pułku artylerii polowej i zamknięcie dróg. — Odczyt ze skanu · XII 2026
+
+95. [Westpreußisches Güter-Adreßbuch, 1903 r.](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) · DE  
+   S. 142–143. Falkenwalde, obszar, inwentarz i właściciel Carl Retzlaff. — Odczyt ze skanu · XII 2026
+
+96. [„Thorner Zeitung”, nr 87, 15 IV 1885 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331254/page/n1/mode/1up) · DE  
+   Obraz 1. Korespondencja z Człuchowa z 12 kwietnia. Pożar gospodarstwa Retzlaffa w Falkenwalde. — Odczyt ze skanu · XII 2026
+
+97. [Amtsblatt, Marienwerder, nr 20, 17 V 1893 r.](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up) · DE  
+   Obraz 5, pkt 21. Obwieszczenie naczelnika okręgu Retzlaffa z Falkenwalde. — Odczyt ze skanu · XII 2026
+
+98. [„Der Gesellige”, nr 44, 22 II 1900 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_044_260143/page/n3/mode/1up) · DE  
+   Obraz 3. Retzlaff zwołuje w Człuchowie członków towarzystwa kredytowego ziemian. — Odczyt ze skanu · XII 2026
+
+99. [Amtsblatt, Marienwerder, 1837 r., s. 150](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n377/mode/1up) · DE  
+   Obwieszczenie z 27 IV 1837 r. Michael Friedrich Buth zatrudniony w Falkenwalde od 25 marca na trzy lata. — Odczyt ze skanu · XII 2026
+
+100. [„Molkerei-Zeitung”, nr 55, 1911 r.](https://archive.org/details/molkereizeitung252unse/page/n98/mode/1up) · DE  
+   S. 1051. Mleczarnia w Falkenwalde szuka młodego pomocnika. — Odczyt ze skanu · XII 2026
+
+101. [„Molkerei-Zeitung”, nr 29, 1919 r.](https://archive.org/details/molkereizeitung332unse/page/n58/mode/1up) · DE  
+   S. 611. Mleczarnia szuka serowara do sera harceńskiego. — Odczyt ze skanu · XII 2026
+
+102. [„Molkerei-Zeitung”, nr 49, 1927 r.](https://archive.org/details/molkereizeitung411unse/page/n953/mode/1up) · DE  
+   S. 912. Serowarnia przyjmie pomocnika i ucznia. — Odczyt ze skanu · XII 2026
+
+103. [„Molkerei-Zeitung”, tom 43, lato 1929 r.](https://archive.org/details/molkereizeitung432unse/page/n125/mode/1up) · DE  
+   Obraz 125. Mleczarnia szuka maślarza od 1 sierpnia. — Odczyt ze skanu · XII 2026
+
+104. [Rolf Walther, Die Danziger Bürgerschaft im 18. Jahrhundert, Zeitschrift des Westpreußischen Geschichtsvereins 73, 1937 r.](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up) · DE  
+   S. 128, poz. 39. Martin George Dittmar z Falkenwalde koło Hammerstein, 1727 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
