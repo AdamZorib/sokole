@@ -538,6 +538,8 @@ Gminny opis cmentarza z połowy XIX wieku, s. 30, pkt 20. Dokumentuje stan z c
 
 W programie ferii z lutego 2001 roku osobno wymieniono świetlice w Sokolu i Kijnie. Dwa lata później podpis pod zdjęciem z dożynek w Bińczu pozwala rozpoznać sołtyskę Dorotę Gawrońską. Jako pracownica ośrodka kultury podawała dzieciom piłki w sztafecie. Fotograf Piotr Furtak utrwalił też stoisko Sokola z barszczem i pierożkami. [55](https://bibliotekacyfrowa.eu/Content/67572/74028.pdf#page=9) [56](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=6)
 
+Strategia gminy z 2005 roku zaliczyła świetlicę w Sokolu do tych, które wymagają kapitalnego remontu. W styczniu odbyła się narada nad tym dokumentem. Jedna z grup wpisała do wizji gminy, że Czarne połączono z sołectwami Nadziejewo i Sokole. Na czym miało polegać to połączenie, nie wyjaśniono. [168](https://bip.czarne.pl/dokumenty/2096)
+
 Na 14 lipca 2007 roku, na godzinę czternastą, zaproszono mieszkańców do nowo wybudowanej świetlicy i Centrum Integracji Kultury Ukraińskiej. Zarządzenie z 2021 roku wskazuje, że budynek miał 158,37 m² powierzchni użytkowej. Gmina oddała go w użyczenie Czarneńskiemu Centrum Kultury. [57](https://old.cerkiew.net.pl/index.php?glowna=wiadomosci_archiwalne_2007&limit=390) [58](https://bip.czarne.pl/dokumenty/5944)
 
 ### Dwie godziny w środku wakacji
@@ -569,6 +571,8 @@ W 2025 roku Sokole zdobyło Grand Prix wojewódzkiego turnieju KGW w Bojanie. 
 23 maja 2025 roku gmina podpisała umowę na urządzenie terenu przy stawie. Kosztowało to 30 tysięcy złotych, z czego 20 tysięcy dało województwo. Mieszkańcy pracowali za darmo. Ogrodzili mały skansen i ustawili w nim maszyny i narzędzia rolnicze, które sami podarowali. Powstała też alejka z ławkami, oświetlenie i tablice o historii rolnictwa. [167](https://bip.czarne.pl/pobierz/13669)
 
 6 października 2025 roku Sokole odebrało nagrodę za trzecie miejsce w konkursie „Piękna Wieś Pomorska”, w kategorii „Wieś”. [167](https://bip.czarne.pl/pobierz/13669)
+
+Teren wokół stawu urządzano już wcześniej, z unijnego programu dla wsi na lata 2007–2013. Tamte prace kosztowały 21 852,65 zł. [169](https://bip.czarne.pl/dokumenty/2813)
 
 ### Ile osób wraca tu ze szkoły?
 
@@ -777,6 +781,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **21 XII 1998** — Powstaje rezerwat „Dolina Gwdy”. [141](https://eli.gov.pl/eli/DU/1998/1086/ogl/pol/pdf)
 
 **10 VIII 2001** — Wakacyjny program w trzech wiejskich świetlicach. [75](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
+
+**19 I 2005** — Na naradzie w gminie pada pomysł połączenia Czarnego z Sokolem. [168](https://bip.czarne.pl/dokumenty/2096)
 
 **2007** — Zaproszenie do nowej świetlicy. [57](https://old.cerkiew.net.pl/index.php?glowna=wiadomosci_archiwalne_2007&limit=390)
 
@@ -1468,6 +1474,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 167. [Raport o stanie Gminy Czarne za 2025 rok](https://bip.czarne.pl/pobierz/13669) · PL  
    S. 65–66, obrazy 67–68, zagospodarowanie terenu przy stawie. S. 61, obraz 63, konkurs „Piękna Wieś Pomorska 2025”. — Odczyt ze skanu · XII 2026
+
+168. [Strategia rozwoju społeczno-gospodarczego miasta i gminy Czarne na lata 2005–2015](https://bip.czarne.pl/dokumenty/2096) · PL  
+   Wrzesień 2005 r. Świetlica w pkt 9.4. „Misja nr 3” z narady 19 I 2005 r. — Tekst cyfrowy · XII 2026
+
+169. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
+   Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. S. 27, projekt zagospodarowania terenu wokół stawu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
