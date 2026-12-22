@@ -184,6 +184,8 @@ Kto uczył po Gehrkem? W grudniu 1899 roku posada w Falkenwalde była wolna. T
 
 Kto gospodarował we wsi na większą skalę? Ogólnoniemiecka książka adresowa z 1906 roku wymienia w Falkenwalde dwóch rolników, Gampa i Henneckego. Imion ani wielkości gospodarstw nie podaje. [121](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
+Nazwisko Gamp pojawia się przy Falkenwalde już dziewięć lat wcześniej. W czerwcu 1897 roku w Toruniu zmarł Erich Neidel, powiatowy inspektor szkolny z Schönsee. Nekrolog podpisała wdowa, Bertha Neidel z domu Gamp. Pogrzeb zapowiedziano na 25 czerwca o siódmej wieczorem „in Hammerstein bezw. Falkenwalde”. Bertha pochodziła więc może z tutejszej rodziny Gampów. Gazeta tego nie mówi. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
+
 ### Marienhof i Mockernitz
 
 W podręczniku Jacobsona z 1868 roku Mockernitz, dzisiejsza Mokrzenica, ma własny wiersz. Pod numerem 198 zapisano majątek o powierzchni 1922,70 morgi, czyli około 491 hektarów. Stało tam czternaście budynków, w tym sześć domów. Mieszkało w nich 49 osób, wszystkie wyznania ewangelickiego. Policyjnie majątek podlegał miastu Czarne, a dzieci należały do obwodu szkolnego w Falkenwalde. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
@@ -551,6 +553,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1887** — Karl Gehrke uczy 64 dzieci. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
 
 **VIII 1888** — Upadłość gospodarza Mockernitz. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205208/page/n1/mode/1up)
+
+**25 VI 1897** — Zapowiedziany pogrzeb inspektora szkolnego Ericha Neidla, w Hammerstein lub Falkenwalde. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
 
 **15 VII 1899** — Ostre strzelanie między Falkenwalde a Marienhof. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
 
@@ -1182,6 +1186,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1841, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) · DE  
    S. 266, poz. 23. „Das Dominium Hammerstein. Livonius”, spór o pastwisko z Demmin. — Odczyt ze skanu · XII 2026
+
+126. [Thorner Presse, nr 144 z 1897 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up) · DE  
+   Nekrolog datowany w Toruniu 23 czerwca, podpisany przez Berthę Neidel z domu Gamp. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
