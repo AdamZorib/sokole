@@ -42,7 +42,7 @@ Po pokoju toruńskim z 1466 roku Sokole znalazło się w królewszczyznach sta
 
 Kto brał wtedy dochody ze wsi? Mówią o tym krótkie wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. W 1484 roku Kazimierz Jagiellończyk zapisał 200 florenów na Czarnem Jerzemu Tworkowskiemu. [130](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
 
-3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić z rąk Tworkowskiego miasto i trzy wsie: Sokole, Domisław i Nadziejewo. 15 czerwca 1502 roku król Aleksander oddał te dobra Kasprowi i jego bratu Piotrowi na całe życie, razem z Białym Borem. Wstawił się za nimi kardynał Fryderyk, brat króla. W opracowaniach gminy dożywocie nosi datę 1499. Według tych wpisów była to dopiero zgoda na wykup. W zapisie z 1502 roku Sokole nazywa się *Walkemwolth*. [130](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [131](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić z rąk Tworkowskiego miasto i trzy wsie: Sokole, Domisław i Nadziejewo. Wykup doszedł do skutku najpóźniej w czerwcu 1501 roku. Kasper zapłacił Tworkowskiemu 200 florenów, a król zapisał mu na mieście tę samą sumę. [130](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) 15 czerwca 1502 roku król Aleksander oddał te dobra Kasprowi i jego bratu Piotrowi na całe życie, razem z Białym Borem. Wstawił się za nimi kardynał Fryderyk, brat króla. W opracowaniach gminy dożywocie nosi datę 1499. Według tych wpisów była to dopiero zgoda na wykup. W zapisie z 1502 roku Sokole nazywa się *Walkemwolth*. [130](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [131](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
 Knutowie mogli te dobra stracić. W lutym 1503 roku zgodę na ich wykupienie dostał Piotr Górski, dzierżawca Człuchowa. Najpewniej jej nie wykorzystał, bo 9 grudnia 1504 roku Kasper nadal trzymał miasto i trzy wsie. Król dopisał mu na nich 100 florenów węgierskich za wierną służbę. [131](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
@@ -548,6 +548,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 V 1499** — Kasper Knut może wykupić wieś od Jerzego Tworkowskiego. [130](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
 
+**5 VI 1501** — Król zapisuje Knutowi 200 florenów na wykupionym Czarnem. [130](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
+
 **15 VI 1502** — Sokole w dożywociu Kaspra i Piotra Knutów. [131](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
 **9 XII 1504** — Król dopisuje Knutowi 100 florenów na mieście i trzech wsiach. [131](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
@@ -592,7 +594,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1845** — Leksykon Huhna: 35 domów i 279 mieszkańców. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up)
 
-**I 1857** — Nauczyciel Orthmann przygotowuje kandydatów do seminarium. [129](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
+**I 1857** — Nauczyciel Orthmann na liście uprawnionych do przygotowywania kandydatów do seminarium. [129](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
 
 **IX 1877** — Wieś na stałe włączona do parafii ewangelickiej w Czarnem. [93](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
 
