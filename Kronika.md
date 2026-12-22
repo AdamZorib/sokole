@@ -24,7 +24,7 @@ W Człuchowie 21 marca 1363 roku, w dzień świętego Benedykta, komtur Henryk
 
 Paul Panske, wydanie z 1921 roku, s. 95. Dokument nr 82 zaczyna się w połowie strony. Przy nazwie Valkenwalde stoi liczba LXXX. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Sołtys i jego spadkobiercy mieli zatrzymać osiem włók wolnych od czynszu. Plebanowi przypisano cztery. Łacińskie zdanie o płacących czynsz mówi o pozostałych 61 włókach. Osiem, cztery i sześćdziesiąt jeden dają 73. W tym wydaniu przywileju brakuje objaśnienia, co stało się z siedmioma. Z każdej obciążonej włóki należały się czternaście skojców i dwa kurczęta na święto Oczyszczenia Najświętszej Maryi Panny. Wymieniono też dzień pracy przy sianie. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Sołtys i jego spadkobiercy mieli zatrzymać osiem włók wolnych od czynszu. Plebanowi przypisano cztery. Łacińskie zdanie o płacących czynsz mówi o pozostałych 61 włókach. Osiem, cztery i sześćdziesiąt jeden dają 73. W tym wydaniu przywileju brakuje objaśnienia, co stało się z siedmioma. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) Siedem włók liczono tu osobno także później. W 1767 roku „siedem włók lemańskich”, czyli trzymanych prawem lennym, miał przejąć Jan Więckowski. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) Siedem łanów w „Falckenwole”, może właśnie w Sokolu, król potwierdził w 1526 roku dwóm szlachcicom. [152](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0096.html) Może to wciąż ta sama ziemia, ale to tylko nasze przypuszczenie. Żaden dokument tego nie mówi. Z każdej obciążonej włóki należały się czternaście skojców i dwa kurczęta na święto Oczyszczenia Najświętszej Maryi Panny. Wymieniono też dzień pracy przy sianie. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ### Po czym poznać zamiar założenia miasta?
 
@@ -92,13 +92,19 @@ W lustracji z 1624 roku wieś można odnaleźć pod nazwą *Walkenfelt*. Potem
 
 3 października 1641 roku król zatwierdził Macieja Waleriana Okieńskiego w posiadaniu czterech włók sołeckich we wsi „Falkenwold”. Włóki były opuszczone, a Okieński kupił je od Sapiehy. Razem z nimi nabył trzy puste włóki w „Mansfeld”, najpewniej w Hansfelde, czyli w Nadziejewie. Te włóki leżały więc puste już czternaście lat przed potopem szwedzkim. [133](https://www.agad.gov.pl/inwentarze/7SumariuszMK185.pdf#page=139)
 
+W 1646 roku, po śmierci Sapiehy, starostwo dostał dożywotnio Michał Karol Radziwiłł. Według streszczenia miał dbać o lasy i granice i nie uciskać poddanych. [135](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141)
+
 W 1664 roku lustratorzy zobaczyli zniszczony folwark i pola leżące odłogiem. Według gminnego omówienia pozostała jedna rodzina chłopska i jeden sołtys. Drugie gospodarstwo sołeckie otrzymał Maciej Okiński, związany też z Nadziejewem. To najpewniej ten sam człowiek co Okieński z 1641 roku. Opis stanu z 1664 roku nie pozwala ustalić daty zniszczenia każdej zagrody. Rękopis tej lustracji opisano w katalogu z 1917 roku, ale sami go nie czytaliśmy. [1](https://czarne.pl/solectwo-sokole.html) [137](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n222/mode/1up)
 
-W 1646 roku, po śmierci Sapiehy, starostwo dostał dożywotnio Michał Karol Radziwiłł. Według streszczenia miał dbać o lasy i granice i nie uciskać poddanych. W rejestrze podatkowym z 1682 roku Ernst Bahr znalazł Falkenwalde obok wsi szlacheckich. Uznał, że wieś była wtedy zapewne nadana komuś z łaski króla. Nazwiska nie podał. [135](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141) [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up)
+W rejestrze podatkowym z 1682 roku Ernst Bahr znalazł Falkenwalde obok wsi szlacheckich. Uznał, że wieś była wtedy zapewne nadana komuś z łaski króla. Nazwiska nie podał. [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up) W 1731 roku kancelaria królewska zapisała jednak Sokole w starostwie hamersztyńskim. [175](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2022/pages/PL_1_4_3-22_0101v.htm)
+
+### Weyherowie na starostwie
+
+W XVIII wieku starostwo hamersztyńskie długo trzymali Weyherowie. W 1714 roku starostą był Franciszek Teodor Weyher. [177](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) W kwietniu 1726 roku zgodę na odstąpienie starostwa dostał Franciszek Weyher, już bez drugiego imienia. [176](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2021/pages/PL_1_4_3-21_0073.htm) Franciszek Weyher był też starostą w 1757, 1758 i 1762 roku. W listopadzie 1762 roku dostał stopień generała lejtnanta wojsk koronnych. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) Czy to wciąż ten sam człowiek, nie wiemy. Po śmierci Weyhera, najpewniej tego ostatniego, 14 grudnia 1764 roku starostwo dostał Kazimierz Raczyński. Na początku 1768 roku król pozwolił mu odstąpić je Aleksandrowi Unruhowi. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [172](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
 
 ### Sołectwo dla Więckowskich
 
-O sołectwie słychać znowu w rejestrach królewskiej kancelarii. 22 grudnia 1731 roku król potwierdził przywilej na sołectwo we wsi „Falkenwalde” w starostwie hamersztyńskim. Potwierdził też umowę, którą spisali między sobą Fryderyk i Jerzy Schulzowie. Pisarz nazwał ich „uczciwymi”. Czego dotyczyła umowa, wpis nie mówi. [175](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2022/pages/PL_1_4_3-22_0101v.htm)
+O sołectwie słychać znowu w rejestrach królewskiej kancelarii. 22 grudnia 1731 roku król potwierdził przywilej na sołectwo, czyli dokument, który dawał sołtysowi ziemię i prawa. Chodziło o wieś „Falkenwalde” w starostwie hamersztyńskim. Potwierdził też umowę, którą spisali między sobą Fryderyk i Jerzy Schulzowie. Pisarz nazwał ich „uczciwymi”. Czego dotyczyła umowa, wpis nie mówi. [175](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2022/pages/PL_1_4_3-22_0101v.htm)
 
 28 października 1758 roku król nadał sołectwo Janowi Schultzowi. Mógł być krewnym tamtych Schulzów, ale nazwisko było częste i dowodu nie mamy. Sołectwo było wolne po śmierci Jana Paszkowskiego i obciążone długami. Pisarz nazwał Schultza „uczciwym”, a tak pisano o ludziach spoza szlachty. Już 14 listopada kancelaria zapisała zgodę na odstąpienie sołectwa. Komu miał je oddać Schultz, wpis nie mówi. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm)
 
@@ -109,8 +115,6 @@ O sołectwie słychać znowu w rejestrach królewskiej kancelarii. 22 grudnia 
 Początek wpisu z 11 października 1767 roku. W drugim wierszu nazwa wsi „Falkienvald”, niżej imiona pierwszej z trzech spadkobierczyń. Sigillata 30, k. 161. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
 
 Oba prawa odstępowały trzy kobiety z rodu Weyherów. Zofia Konstancja była wdową po Krzysztofie Somnitzu, podkomorzym księstwa pomorskiego. Franciszka Albertyna była żoną Franciszka Somnitza, starosty lęborskiego i bytowskiego. Małgorzata Weronika nie miała męża. Pisarz nazwał je spadkobierczyniami zmarłego Weyhera, starosty hamersztyńskiego. Starosta miał więc najpewniej w Sokolu także sołectwo i te siedem włók. Może odstąpił mu je Schultz, ale to tylko domysł. Czy Więckowscy tu zamieszkali, nie wiemy. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
-
-Starostą był wtedy Kazimierz Raczyński. Starostwo nadano mu 14 grudnia 1764 roku, po śmierci Weyhera. Był to najpewniej Franciszek Weyher, zapisany jako starosta w 1757, 1758 i 1762 roku. W 1714 roku starostą był Franciszek Teodor Weyher, [177](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) a w 1726 roku Franciszek Weyher, bez drugiego imienia. Czy to jeden człowiek, nie wiemy. [176](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2021/pages/PL_1_4_3-21_0073.htm) W listopadzie 1762 roku Franciszek Weyher dostał stopień generała lejtnanta wojsk koronnych. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) Raczyński na początku 1768 roku dostał zgodę, żeby odstąpić starostwo Aleksandrowi Unruhowi. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [172](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
 
 ## 1617–1824 · Co drugą niedzielę z Czarnego
 
@@ -158,13 +162,13 @@ W słowniku miejscowości Mützella z 1821 roku *Falkenwalde* jest już wsią sz
 
 Leksykon Niemiec Eugena Huhna, w tomie z 1845 roku, podaje dla Falkenwalde 35 domów i 279 mieszkańców. Wieś należała do parafii w Czarnem. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up)
 
-Co się stało z dobrami po Unruhu? W lipcu 1834 roku miał je w rękach Landschaft, czyli ziemskie towarzystwo kredytowe Prus Zachodnich. Jego dyrekcja w Bydgoszczy ogłosiła, że państwo Hammerstein przysądzono jej i że chce je sprzedać dalej. Najpewniej przejęła je za niespłacony dług. Kto był dłużnikiem, to ogłoszenie nie mówi. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
+Co się stało z dobrami po Unruhu? Najpóźniej na początku 1828 roku miały już kuratora, czyli wyznaczonego zarządcę. Był nim Lesse, landrat, czyli naczelnik powiatu. W styczniu na polecenie ziemskiego towarzystwa kredytowego wystawił na sprzedaż 1080 sążni dębowego drewna opałowego z lasu nad Czernicą. Były to resztki po dębach ściętych na klepki i drewno okrętowe. Do tego doszło około 1400 sztuk okorowanej sosny z wiatrołomów. Licytacja miała się zacząć 26 lutego w leśniczówce Dickhoff. Rzekę opisano jako spławną dla drewna. [178](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
 
-Dłużnika podaje inne ogłoszenie. W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część masy likwidacyjnej landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Już w styczniu 1828 roku dobrami zarządzał kurator Lesse. Kiedy Gerdes je kupił i od kogo, nie wiemy. [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
+W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część majątku zadłużonego landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Kiedy Gerdes je kupił i od kogo, nie wiemy. [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
-Las nad Czernicą sprzedawano na długo przed licytacją. W styczniu 1828 roku Lesse, już jako kurator dóbr, wystawił na polecenie towarzystwa kredytowego 1080 sążni dębowego drewna opałowego. Były to resztki po dębach ściętych na klepki i drewno okrętowe. Do tego doszło około 1400 sztuk okorowanej sosny z wiatrołomów. Licytacja miała się zacząć 26 lutego w leśniczówce Dickhoff. Rzekę opisano jako spławną dla drewna. [178](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
+W lipcu 1834 roku dobra miał już w rękach Landschaft, czyli ziemskie towarzystwo kredytowe Prus Zachodnich. Jego dyrekcja w Bydgoszczy ogłosiła, że dobra Hammerstein przysądzono jej i że chce je sprzedać dalej. Najpewniej przejęła je za niespłacony dług. Dłużnikiem był najpewniej Gerdes. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
-Na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 hektarów. Do tego czynsze ze wsi, 1746 talarów rocznie, i zabudowania zostawione dworowi przy podziale folwarku. Wsi nie wymieniono z nazwy. Sokole najpewniej do nich należało, bo w 1821 roku zapisano je przy dobrach zamkowych. Licytację wyznaczono na 18 października. Kto chciał stanąć do niej, wpłacał 2000 talarów kaucji. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
+W 1834 roku na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 hektarów. Do tego czynsze ze wsi, 1746 talarów rocznie, i zabudowania zostawione dworowi przy podziale folwarku. Wsi nie wymieniono z nazwy. Sokole najpewniej do nich należało, bo w 1821 roku zapisano je przy dobrach zamkowych. Licytację wyznaczono na 18 października 1834 roku. Kto chciał stanąć do niej, wpłacał 2000 talarów kaucji. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
 
 Wyniku nie znamy. Latem 1841 roku w imieniu dworu w Czarnem występował już Livonius. Spierał się z dworem i gminą w sąsiednim Demmin o prawo wypasu w lesie i szukał ludzi, którzy pamiętali czasy sprzed 1800 roku. Obiecywał zwrot kosztów podróży i straconego dnia. W 1858 roku jest już zapisany jako właściciel dóbr. [125](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
@@ -674,15 +678,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1682** — Falkenwalde w rejestrze podatkowym obok wsi szlacheckich. [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up)
 
+**27 XI 1714** — Starostą hamersztyńskim jest Franciszek Teodor Weyher. [177](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm)
+
 **1727** — Martin George Dittmar z Sokola obywatelem Gdańska. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up)
 
 **22 XII 1731** — Król potwierdza przywilej na sołectwo i umowę Schulzów. [175](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2022/pages/PL_1_4_3-22_0101v.htm)
 
 **28 X 1758** — Sołectwo w Sokolu dla Jana Schultza, po Janie Paszkowskim. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm)
 
+**14 XII 1764** — Starostwo hamersztyńskie dostaje Kazimierz Raczyński. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
+
 **18 II 1766** — Król potwierdza przywilej na sołectwo w Falckenwalde. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
 
 **11 X 1767** — Sołectwo i siedem włók mogą przejść na Więckowskich. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
+
+**30 I 1768** — Raczyński może odstąpić starostwo Aleksandrowi Unruhowi. [172](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
 
 **1772–1773** — Pruski kataster, dwie pisownie nazwy wsi. [14](https://www.odessa3.org/collections/land/wprussia/) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
 
@@ -700,7 +710,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 II 1828** — Licytacja drewna z lasów dóbr Hammerstein nad Czernicą. [178](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
 
-**12 VI 1833** — Termin licytacji dóbr Hammerstein z masy landrata Gerdesa. [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
+**12 VI 1833** — Termin licytacji dóbr Hammerstein z majątku zadłużonego landrata Gerdesa. [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
 **18 X 1834** — Termin licytacji dóbr Hammerstein, wystawionych przez towarzystwo kredytowe. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
 
@@ -878,6 +888,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Maciej Okiński** — Gospodarstwo sołeckie
 
+**Franciszek Teodor Weyher** — Starosta · 1714
+
+**Franciszek Weyher** — Starosta · 1726, 1757–1762
+
+**Kazimierz Raczyński** — Starosta · 1764–1768
+
 **Fryderyk i Jerzy Schulzowie** — Umowa o sołectwo · 1731
 
 **Jan Paszkowski** — Sołtys · zm. przed 1758
@@ -892,9 +908,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Livonius** — Dwór w Czarnem · 1841 i 1858
 
-**Bartelsche i Richterin** — Wdowy w katastrze · 1772–1773
+**Bartelsche i Richterin** — Wdowy w katastrze · 1772–1773
 
-**Daniel i Johan Franck** — Kataster · 1772–1773
+**Daniel i Johan Franck** — Kataster · 1772–1773
 
 **Ludwig Krause** — Kataster · 1772–1773
 
