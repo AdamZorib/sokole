@@ -168,7 +168,11 @@ S. 71, wiersze 97 i 98. Wybierz pierwszy z nich. Liczby 29 i 40 dotyczą odpo
 
 Kto uczył po Gehrkem? W grudniu 1899 roku posada w Falkenwalde była wolna. Trzy lata później odchodził stąd nauczyciel Zill. Rada miejska Torunia wybrała go do pierwszej szkoły gminnej w mieście. Ani daty jego przyjazdu do Sokola, ani imienia gazeta nie podała. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463401/page/n1/mode/1up) [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357472/page/n1/mode/1up)
 
+Kto gospodarował we wsi na większą skalę? Ogólnoniemiecka książka adresowa z 1906 roku wymienia w Falkenwalde dwóch rolników, Gampa i Henneckego. Imion ani wielkości gospodarstw nie podaje. [121](https://archive.org/details/Posen)
+
 ### Marienhof i Mockernitz
+
+W podręczniku Jacobsona z 1868 roku Mockernitz, dzisiejsza Mokrzenica, ma własny wiersz. Pod numerem 198 zapisano majątek o powierzchni 1922,70 morgi, czyli około 491 hektarów. Stało tam czternaście budynków, w tym sześć domów. Mieszkało w nich 49 osób, wszystkie wyznania ewangelickiego. Policyjnie majątek podlegał miastu Czarne, a dzieci należały do obwodu szkolnego w Falkenwalde. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
 W 1925 roku w gminie wiejskiej Falkenwalde mieszkało 440 osób. Wydany pięć lat później leksykon podaje 48 domów mieszkalnych, 80 gospodarstw domowych i trzy skupiska zabudowy. Pod tabelą dopisano nazwy dwóch pozostałych miejscowości. Dziś pierwszą z nich znamy jako Kijno. Druga w powojennym wykazie występuje jako Mokrzenica. [32](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [43](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [44](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
@@ -854,7 +858,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Falckenwalde w okręgu Hammerstein. Wentzlaff, Christ. · Werner, Mich. — Nazwiska · XII 2026
 
 27. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) · DE  
-   Gdańsk 1868, powiat Schlochau, s. 130–131, nr 72. Tabele na dwóch sąsiednich stronach. Rok wydania nie jest datą spisu. — Odczyt obu stron · XII 2026
+   Gdańsk 1868, powiat Schlochau, s. 130–131, nr 72, oraz s. 138–139, nr 198 (Mockernitz). Tabele na dwóch sąsiednich stronach. Rok wydania nie jest datą spisu. — Odczyt obu stron · XII 2026
 
 28. [Gemeindelexikon für die Provinz Westpreussen](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) · DE  
    Spis 1 XII 1885, Kreis Schlochau, s. 158–159, nr 25. Pomorska Biblioteka Cyfrowa. — Odczyt obu stron · XII 2026
@@ -1130,10 +1134,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Falkenwalde transformator 10 kW, przy Marienhof 15 kW. — Odczyt ze skanu · XII 2026
 
 119. [Johann Friedrich Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n201/mode/1up) · DE  
-   Marienwerder 1789. Wykaz miejscowości, s. 52, wiersz Falckenwalde. Część opisowa, s. 77, punkt 5, dobra hamersztyńskie: https://archive.org/details/10000859bsb/page/n92/mode/1up — Odczyt ze skanu · XII 2026
+   Marienwerder 1789. Wykaz miejscowości, s. 52, wiersz Falckenwalde. [Część opisowa, s. 77](https://archive.org/details/10000859bsb/page/n92/mode/1up), punkt 5, dobra hamersztyńskie. — Odczyt ze skanu · XII 2026
 
 120. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 1](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up) · DE  
    Halle 1821, s. 360, poz. 136, Falkenwalde w powiecie Schlochau. — Odczyt ze skanu · XII 2026
+
+121. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
+   Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich. S. 614 (obraz 699), wykaz rolników: „Falkenwalde b. Hammerstein. Gamp – Hennecke”. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
