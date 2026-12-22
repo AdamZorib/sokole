@@ -172,7 +172,7 @@ W lipcu 1834 roku dobra miał już w rękach Landschaft, czyli ziemskie towarz
 
 W 1834 roku na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 hektarów. Do tego czynsze ze wsi, 1746 talarów rocznie, i zabudowania zostawione dworowi przy podziale folwarku. Wsi nie wymieniono z nazwy. Sokole najpewniej do nich należało, bo w 1821 roku zapisano je przy dobrach zamkowych. Licytację wyznaczono na 18 października 1834 roku. Kto chciał stanąć do niej, wpłacał 2000 talarów kaucji. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
 
-Wyniku nie znamy. Latem 1841 roku w imieniu dworu w Czarnem występował już Livonius. Spierał się z dworem i gminą w sąsiednim Demmin o prawo wypasu w lesie i szukał ludzi, którzy pamiętali czasy sprzed 1800 roku. Obiecywał zwrot kosztów podróży i straconego dnia. W 1858 roku jest już zapisany jako właściciel dóbr. [125](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
+Wyniku nie znamy. Latem 1841 roku właścicielem dóbr był już Livonius. Tak podpisał się 9 lipca. [198](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=373) Imię, Georg, podaje berlińska gazeta z maja 1849 roku. [199](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=859) Spierał się z dworem i gminą w sąsiednim Demmin o prawo wypasu w lesie i szukał ludzi, którzy pamiętali czasy sprzed 1800 roku. Obiecywał zwrot kosztów podróży i straconego dnia. Jako właściciela wymienia go też książka adresowa z 1858 roku. [125](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
 Podział wspólnych gruntów był w Falkenwalde w toku już wcześniej. 26 września 1838 roku rejencja w Kwidzynie wymieniła wieś wśród piętnastu miejscowości, w których znoszono wspólne użytkowanie ziemi. Sprawę prowadził komisarz Märtins z Człuchowa. Kto miał jeszcze jakieś prawa, a nie był wezwany, mógł się zgłosić do 12 grudnia. O jakie grunty chodziło i kiedy podział zakończono, z ogłoszenia nie wynika. [143](https://archive.org/details/pbc.gda.pl.Nr_040_1_73764/page/n3/mode/1up)
 
@@ -228,6 +228,12 @@ Według gminy już w 1750 roku dzieci uczyły się w chacie pod strzechą. Pie
 
 Między Buthem a Gehrkem uczył tu Orthmann. W styczniu 1857 roku rejencja wpisała go na listę ewangelickich nauczycieli, którzy mogli przygotowywać chłopców do seminarium nauczycielskiego. Imienia lista nie podaje. W pobliskim Sierpowie uczył wtedy Samuel Orthmann. Czy byli spokrewnieni, nie wiemy. [129](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
 
+W 1862 roku krawiec A. Hartwig z Falkenwalde poprosił pruski parlament o zapomogę na hodowlę jedwabników. Czy ją dostał, nie wiemy. [194](https://www.digitale-sammlungen.de/de/view/bsb10517784?page=290)
+
+Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei, która miała przejść przez Czarne. Z Falkenwalde zapisało się sześciu gospodarzy: Doemicke, Retzlaff, Braun, Henneke, Schimmelpfennig i Herzberg. Z Mokrzenicy zapisali się dwaj Karstenowie. Przy każdym stoi 200 talarów. Lista nie podaje powiatu, ale obok są sąsiednie wsie, a kilka nazwisk powtarza się później w Sokolu. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [191](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
+
+12 lutego 1871 roku w Dijon we Francji pochowano Karla Kottkego z Falkenwalde, żołnierza 21. pułku. Wojna Prus z Francją właśnie się kończyła. Przyczyny śmierci lista pogrzebów nie podaje. [195](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=156)
+
 ![Nauczyciel Karl Gehrke](assets/pom132.jpg)
 
 B. Pompecki, s. 124, pozycja 17. Po nazwie wsi typ szkoły, liczba nauczycieli i uczniów. W ostatnich dwóch liniach dane nauczyciela. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
@@ -282,7 +288,7 @@ S. 18. Pierwszy wycinek pokazuje gminę nr 25, drugi objaśnienie u dołu stron
 
 ### Trzy nazwiska z Mokrzenicy
 
-Latem 1888 roku gospodarz Mockernitz zbankrutował. Prasa ukryła go pod literą K. i nie rozstrzygnęła, czy był właścicielem, czy dzierżawcą. W lipcu 1896 roku był tu już Berg. Szukał wychowawczyni z egzaminem, bez wymogu nauki muzyki. W grudniu 1915 roku właścicielem był Zühlsdorff. Potrzebował nieżonatego stangreta i godził się na inwalidę wojennego, byle ten mógł pracować także w polu. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205208/page/n1/mode/1up) [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_164_257727/page/n7/mode/1up) [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.288.16908025/page/n9/mode/1up)
+Latem 1888 roku gospodarz Mockernitz zbankrutował. Prasa ukryła go pod literą K. i nie rozstrzygnęła, czy był właścicielem, czy dzierżawcą. W lipcu 1896 roku był tu już Berg. Szukał wychowawczyni z egzaminem, bez wymogu nauki muzyki. Wieczorem 21 października 1899 roku zapaliła się jego stodoła. Spłonęły wszystkie budynki gospodarcze i dom robotników, a w nich zboże, pasza, cztery jałówki i świnia. Budynki były ubezpieczone bardzo nisko, a to, co w nich stało, wcale. [192](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_251_259495/page/n1/mode/1up) W czerwcu 1910 roku majątek porucznika Vogta kupił za 103 tysiące marek Zühlsdorf, gospodarz spod Pasłęka. [193](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_140_165257/page/n5/mode/1up) W grudniu 1915 roku Zühlsdorff nadal był tu właścicielem. Potrzebował nieżonatego stangreta i godził się na inwalidę wojennego, byle ten mógł pracować także w polu. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205208/page/n1/mode/1up) [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_164_257727/page/n7/mode/1up) [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.288.16908025/page/n9/mode/1up)
 
 Poligon dawał się we znaki także mieszkańcom Sokola. 15 lipca 1899 roku 36. pułk artylerii polowej strzelał ostrą amunicją między Trabehn, Hammerstein, Falkenwalde a Marienhof. Od szóstej do dziewiątej rano drogi i pola w tej okolicy były zamknięte. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
 
@@ -393,6 +399,8 @@ W niemieckiej księdze gości dawnego powiatu 30 maja 2006 roku ktoś podpisany
 Po wojnie do domów w Sokolu wprowadzały się rodziny z innych części Polski. W publikacji przygotowanej z udziałem miejscowego koła gospodyń opisano, jak w nowym miejscu przetrwały dawne więzi krewnych i sąsiadów. Wśród przybyłych było wiele rodzin ukraińskich. Publikacja nie podaje dróg przyjazdu poszczególnych rodzin. [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56)
 
 W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Sokolu były 24 rodziny polskie i 8 ukraińskich. Ukraińska była więc co czwarta rodzina we wsi. Liczby osób tabela nie podaje. [183](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
+
+W 1952 roku do szkoły w Sokolu chodziło osiemnaścioro dzieci ukraińskich, trzy czwarte wszystkich uczniów. [196](https://osvita.org.pl/uploads/images/01/rm08.pdf) Według badaczki tamtejszego szkolnictwa rodzice co najmniej dziesięciorga dzieci podpisali zgodę na lekcje ukraińskiego, choć bali się skutków. Inne opracowanie takiej zgody nie notuje. Lekcji wtedy nie uruchomiono. [197](https://www.biblioteka.koszalin.pl/media/wirtualna-czytelnia/2021/rocznik2020.pdf) [196](https://osvita.org.pl/uploads/images/01/rm08.pdf)
 
 ### Jedno Falkenwalde, różne powiaty
 
@@ -1635,6 +1643,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 190. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 5 IX 1969 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up) · PL  
    Poz. 91, s. 2. Obwieszczenie z 25 VIII 1969 r. o założeniu ewidencji gruntów, wśród jednostek gromady Sierpowo i Wyczechy. — Odczyt ze skanu · XII 2026
+
+191. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
+   S. 37–57. Poz. 260, 264, 266, 280–282 (Falkenwalde) oraz 262 i 265 (Moeckernitz), każda na 200 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+192. [Der Gesellige, nr 251 z 25 X 1899 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_251_259495/page/n1/mode/1up) · DE  
+   Wiadomość z powiatu człuchowskiego z 23 października o pożarze u Berga w Mockernitz. — Odczyt ze skanu · XII 2026
+
+193. [Die Presse (Toruń), nr 140 z czerwca 1910 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_140_165257/page/n5/mode/1up) · DE  
+   Wiadomość z 15 czerwca o sprzedaży majątku Mockernitz koło Hammerstein. — Odczyt ze skanu · XII 2026
+
+194. [Wykaz petycji do pruskiej Izby Poselskiej, 1862 r., nr II. 1274](https://www.digitale-sammlungen.de/de/view/bsb10517784?page=290) · DE  
+   Prośba mistrza krawieckiego A. Hartwiga z Falkenwalde koło Hammerstein o wsparcie hodowli jedwabników. — Odczyt ze skanu · XII 2026
+
+195. [Heinrich Bauer, Erinnerungen eines Feldgeistlichen aus den Jahren 1870–71](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=156) · DE  
+   S. 136, lista pogrzebów w Dijon, 12 lutego 1871 r.: Karl Kottke z 21. pułku, 10. kompania, z Falkenwalde w powiecie człuchowskim. — Odczyt ze skanu · XII 2026
+
+196. [Marko Syrnyk, Ukrajinśke szkilnyctwo na Koszalinszczyni 1952–2005, „Ridna mowa” nr 8, 2007](https://osvita.org.pl/uploads/images/01/rm08.pdf) · UK  
+   S. 64, tab. 2: powiat człuchowski, gmina Cierznie, Sokole, 18 dzieci, 75 procent uczniów. Autor zastrzega, że statystyka nie jest dokładna. — Odczyt ze skanu · XII 2026
+
+197. [A. Bartczak, Szkolnictwo dla mniejszości narodowych w województwie koszalińskim w latach 1950–1975, „Rocznik Koszaliński” 2020](https://www.biblioteka.koszalin.pl/media/wirtualna-czytelnia/2021/rocznik2020.pdf) · PL  
+   S. 36: zgody rodziców, między innymi w Sokolu. Tabela Syrnyka zgód w Sokolu nie notuje. — Odczyt ze skanu · XII 2026
+
+198. [Amts-Blatt der Königlichen Regierung zu Cöslin, 1841, dodatek, s. 195, nr 730](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=373) · DE  
+   Ogłoszenie z 9 lipca 1841 r. o oznakach leśników, podpisane „Livonius, Besitzer der Herrschaft Hammerstein”. Na oznakach litery „G. L.”. — Odczyt ze skanu · XII 2026
+
+199. [Königlich privilegirte Berlinische Zeitung z 11 V 1849 r.](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=859) · DE  
+   Ogłoszenie o wekslach: „Amtsrath und Deputirten der 1sten Kammer George Livonius, Besitzer von Hammerstein”, obok jego odpowiedź z 10 maja. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
