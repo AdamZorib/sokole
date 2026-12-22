@@ -188,6 +188,16 @@ We wrześniu 1915 roku to samo pismo wymieniło Hugona Kuntza, właściciela mle
 
 Kuntz wrócił z wojny do mleczarstwa, a z czasem także do serów. W sierpniu 1921 roku miał co tydzień do sprzedania kilka cetnarów pełnotłustego sera limburskiego. Skrzynie musiał przysłać kupujący. W grudniu szukał pomocnika do każdej pracy. Kandydat miał też zajmować się koniem, a najlepiej, żeby znał się na wyrobie sera harceńskiego. [106](https://archive.org/details/molkereizeitung352unse/page/n313/mode/1up) [107](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up)
 
+W marcu 1923 roku mleczarnia sprzedawała wyposażenie do sera harceńskiego. W ogłoszeniu wymieniła maszynę „Lübbers Automat”, około 600 ram do układania serów i 27 wózków. Pod spodem dodała samochód: sześcioosobowego opla z 1912 roku, ze skórzanymi siedzeniami, po pełnym remoncie. Chętni do korespondencji mieli dołączyć znaczek na odpowiedź. Czy sprzedaż doszła do skutku, nie wiemy. [108](https://archive.org/details/molkereizeitung371unse/page/n394/mode/1up)
+
+![Serownia i opel w jednym ogłoszeniu](assets/opel23.webp)
+
+„Molkerei-Zeitung”, nr 20 z marca 1923 r. Mleczarnia Falkenwalde sprzedaje urządzenia do sera i sześcioosobowy samochód. [108](https://archive.org/details/molkereizeitung371unse/page/n394/mode/1up)
+
+W styczniu 1926 roku pismo wymieniło firmę „Molkerei und Weichkäserei Hugo Kuntz” i jej właściciela. Kilka miesięcy później Kuntz wysłał sery na 32. wystawę wędrowną Niemieckiego Towarzystwa Rolniczego we Wrocławiu. Na liście z 1 czerwca ma dwa wyróżnienia w klasie serów typu limburskiego: za ser steinbuski i za romadur. Nie były to nagrody. Pierwsze i drugie miejsca wydrukowano osobno. [109](https://archive.org/details/molkereizeitung401unse/page/n193/mode/1up) [110](https://archive.org/details/molkereizeitung401unse/page/n1154/mode/1up)
+
+Kupców trzeba było jednak szukać. Na początku 1928 roku mleczarnia szukała wypłacalnego stałego odbiorcy na dwudziestoprocentowy romadur. W tym samym numerze pytała o używany wóz do sprzedaży mleka, na 300 do 500 litrów. Jeszcze w styczniu proponowała też ser limburski, prosto ze stołu do solenia. [111](https://archive.org/details/molkereizeitung421unse/page/n19/mode/1up) [112](https://archive.org/details/molkereizeitung421unse/page/n71/mode/1up)
+
 Z ogłoszeń o pracę widać, jak zmieniał się wyrób. Latem 1911 roku młodemu pomocnikowi proponowano 30 marek miesięcznie i utrzymanie. W 1919 roku zakład nazywał się już mleczarnią i serowarnią serów miękkich. Szukał samodzielnego fachowca od sera harceńskiego i obiecywał wysoką płacę. Wiosną 1927 roku można się tu było uczyć wyrobu miękkich serów algowskich, a latem 1929 roku potrzebny był maślarz, który potrafi zrobić masło najlepszej jakości. [100](https://archive.org/details/molkereizeitung252unse/page/n98/mode/1up) [101](https://archive.org/details/molkereizeitung332unse/page/n58/mode/1up) [102](https://archive.org/details/molkereizeitung411unse/page/n953/mode/1up) [103](https://archive.org/details/molkereizeitung432unse/page/n125/mode/1up)
 
 ### Dwaj żołnierze z Falkenwalde
@@ -464,7 +474,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1921** — Kuntz sprzedaje ser limburski i szuka pomocnika. [106](https://archive.org/details/molkereizeitung352unse/page/n313/mode/1up) [107](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up)
 
+**III 1923** — Mleczarnia sprzedaje wyposażenie serowni i opla. [108](https://archive.org/details/molkereizeitung371unse/page/n394/mode/1up)
+
+**VI 1926** — Dwa wyróżnienia dla serów Kuntza na wystawie we Wrocławiu. [110](https://archive.org/details/molkereizeitung401unse/page/n1154/mode/1up)
+
 **1927** — Dwie klasy i 69 uczniów. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+
+**I 1928** — Mleczarnia szuka stałego odbiorcy na romadur. [111](https://archive.org/details/molkereizeitung421unse/page/n19/mode/1up)
 
 **1935** — Na arkuszu z poprawkami widać mleczarnię. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
 
@@ -584,7 +600,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Molkenthin** — Parobek w Mockernitz · 1902
 
-**Hugo Kuntz** — Właściciel mleczarni · 1914–1921
+**Hugo Kuntz** — Właściciel mleczarni · 1914–1926
 
 **Emil Schalow** — Kanonier, ranny · 1914
 
@@ -660,7 +676,7 @@ Jasnoniebieski kształt w centrum. Drogi tworzą wokół niego wydłużony plac
 
 ### Mleczarnia (Molkerei)
 
-Tuż na południe od stawu widnieje skrót Molk. Dobrze widać go po ukryciu numerów. Sam znak nie podaje nazwiska mleczarza. Co najmniej od 1914 do 1921 roku był nim Hugo Kuntz. [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up) [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [107](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up)
+Tuż na południe od stawu widnieje skrót Molk. Dobrze widać go po ukryciu numerów. Sam znak nie podaje nazwiska mleczarza. Co najmniej od 1914 do 1926 roku był nim Hugo Kuntz. [109](https://archive.org/details/molkereizeitung401unse/page/n193/mode/1up) [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up) [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [107](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up)
 
 ### Oczka wodne na południu (Teiche)
 
@@ -672,7 +688,7 @@ Das heutige Sokole liegt südöstlich von Czarne, dem früheren Hammerstein. Am 
 
 Im westpreußischen Kataster von 1772/73 findet man den Ort unter Falckenwalde. Für Familienforscher sind auch die Kirchenbücher und das Standesamt von Hammerstein wichtig. Im Verzeichnis der Gemeindeseelenlisten ist unter der Nummer 22 des Kreises Schlochau eine Liste vermerkt. [14](https://www.odessa3.org/collections/land/wprussia/) [12](https://poewangelicku.pl/przewodnik/de/kirchspiele/czarne-hammerstein.html) [13](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=639) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [39](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
 
-1887 unterrichtete Karl Gehrke an der evangelischen Schule 64 Kinder. 1927 gab es zwei Klassen mit insgesamt 69 Kindern. Die Karte von 1935 zeigt südlich des Dorfteichs eine Molkerei. Zur Landgemeinde zählten auch Marienhof und Mockernitz. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132) [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [32](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+1887 unterrichtete Karl Gehrke an der evangelischen Schule 64 Kinder. 1927 gab es zwei Klassen mit insgesamt 69 Kindern. 1926 erhielt der Molkereibesitzer Hugo Kuntz auf der D.L.G.-Ausstellung in Breslau zwei Anerkennungen für seinen Käse. [110](https://archive.org/details/molkereizeitung401unse/page/n1154/mode/1up) Die Karte von 1935 zeigt südlich des Dorfteichs eine Molkerei. Zur Landgemeinde zählten auch Marienhof und Mockernitz. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132) [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [32](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 Die Gemeinde Czarne berichtet vom Arbeitseinsatz von Kriegsgefangenen aus dem Stalag II B Hammerstein in den Jahren 1939 bis 1942. Nach Krieg und Vertreibung kamen neue Familien ins Dorf, darunter viele ukrainische Familien. Seit 1947 ist der Name Sokole in den hier gezeigten amtlichen Verzeichnissen belegt. Die heutige Dorfgemeinschaft pflegt polnische und ukrainische Traditionen. [1](https://czarne.pl/solectwo-sokole.html) [41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [42](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3) [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56) [61](https://cckczarne.pl/hulanka-polsko-ukrainska-inicjatywa-kgw-sokole%2C698%2Cpl)
 
@@ -1002,6 +1018,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [„Molkerei-Zeitung”, Hildesheim, t. 35, nr 82, grudzień 1921 r.](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up) · DE  
    S. 1983a. H. Kuntz szuka pomocnika. — Odczyt ze skanu · XII 2026
+
+108. [„Molkerei-Zeitung”, Hildesheim, t. 37, nr 20, marzec 1923 r.](https://archive.org/details/molkereizeitung371unse/page/n394/mode/1up) · DE  
+   S. 379, ogłoszenie 3140. Mleczarnia sprzedaje wyposażenie serowni i samochód. — Odczyt ze skanu · XII 2026
+
+109. [„Molkerei-Zeitung”, Hildesheim, t. 40, nr 12, 26 I 1926 r.](https://archive.org/details/molkereizeitung401unse/page/n193/mode/1up) · DE  
+   Wiadomości o firmach. Mleczarnia i serownia Hugo Kuntz, właściciel Hugo Kuntz. — Odczyt ze skanu · XII 2026
+
+110. [„Molkerei-Zeitung”, Hildesheim, t. 40, nr 62, 1 VI 1926 r.](https://archive.org/details/molkereizeitung401unse/page/n1154/mode/1up) · DE  
+   S. 1107–1109. Lista nagród działu mleczarskiego 32. wystawy wędrownej D.L.G. we Wrocławiu. Klasa 14, wyróżnienia. — Odczyt ze skanu · XII 2026
+
+111. [„Molkerei-Zeitung”, Hildesheim, t. 42, nr 1, styczeń 1928 r.](https://archive.org/details/molkereizeitung421unse/page/n19/mode/1up) · DE  
+   S. 14, ogłoszenie 8759, romadur. S. 11 (obraz 16), ogłoszenie 9287, wóz do sprzedaży mleka. — Odczyt ze skanu · XII 2026
+
+112. [„Molkerei-Zeitung”, Hildesheim, t. 42, styczeń 1928 r.](https://archive.org/details/molkereizeitung421unse/page/n71/mode/1up) · DE  
+   S. 64, ogłoszenie 352. Ser limburski w podłużnych kawałkach i romadur, oba dwudziestoprocentowe. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
