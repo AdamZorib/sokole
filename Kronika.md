@@ -40,6 +40,8 @@ Tak samo zapisano to 131 lat później. Czarne straciło stary przywilej w czas
 
 W Sokolu był też folwark samego zakonu. Historyk Karl Kasiske wymienia cztery takie gospodarstwa w komturii człuchowskiej i dodaje, że tutejsze działało przez pewien czas. Potem przyszła wojna. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię. W Sokolu z 49 włók pustką leżały 42. Przywilej z 1363 roku mówił o 61 włókach czynszowych. Skąd ta różnica, nie wiemy. [132](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+Geograf Walther Maas przypuszczał, że wieś potem całkiem opustoszała i że założono ją drugi raz w XVI wieku. W spisie z 1564 roku był tu folwark i piętnastu chłopów na 30 włókach. W 1772 roku zostało pięciu chłopów na dziewięciu włókach. [203](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=86) [204](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383)
+
 Po pokoju toruńskim z 1466 roku Sokole znalazło się w królewszczyznach starostwa hamersztyńskiego. W 1499 roku miał je przejąć Kasper Knut, razem z Domisławiem i Nadziejewem. Szukając nazwy wsi w zapisie z tego roku, trzeba rozpoznać ją w formie *Valkenewoll*. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37)
 
 Kto brał wtedy dochody ze wsi? Mówią o tym wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. Sokola dotyczy tylko część tych wpisów. Pełną historię dzierżawców Czarnego opowiada [kronika Domisławia](https://adamzorib.github.io/domislaw/#knut).
@@ -143,6 +145,8 @@ Pierwszą część listy tworzą Christ. Adam, wdowa Bartelsche, Daniel Franck, 
 Dalej zapisano Johana Ketzella, Martina Koniga, Ludwiga Krausego, Johana Putzwaldta, wdowę Richterin, Johana Ruskj i Johana Rutza. W przypisach zachowano oryginalną kolejność nazwiska i imienia. [20](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) [21](https://www.odessa3.org/collections/land/wprussia/link/kk-k2.txt) [22](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
 
 Listę zamykają Paul Schultz, Ludwig Utke, Christ. Wentzlaff i Mich. Werner. Indeks wymienia głowy gospodarstw. W odpisach, które posłużyły do jego sporządzenia, można także szukać liczb dzieci i zatrudnionych pracowników. Dziewiętnaście wpisów nie oznacza dziewiętnastu mieszkańców. [24](https://www.odessa3.org/collections/land/wprussia/link/kk-s1.txt) [25](https://www.odessa3.org/collections/land/wprussia/link/kk-t.txt) [26](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [14](https://www.odessa3.org/collections/land/wprussia/)
+
+Johan Ingwer z tej listy to być może sołtys. Według Maasa król potwierdził sołectwo Johannesowi Engwerowi w 1731 i 1766 roku. W rejestrach kancelarii tego nazwiska nie znaleźliśmy. Pod 1731 rokiem są tam Schulzowie, a w 1766 roku nazwiska nie wpisano. [203](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=86)
 
 Ilu ludzi kryło się za tymi nazwiskami? Georg Dabinnus policzył z odpisów katastru, że w Sokolu mieszkały 102 osoby. Wieś miała 15 włók i jednego sołtysa. W Mokrzenicy, folwarku należącym do miasta, było 10 włók i 24 mieszkańców. [202](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141)
 
@@ -1686,6 +1690,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 202. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141) · DE  
    S. 131, poz. 548: „Falkenwalde”, 15 włók, 102 mieszkańców. S. 129, poz. 483: „Mockernitz”, folwark miasta Hammerstein, 10 włók, 24 osoby. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
+
+203. [Walther Maas, Zur Siedlungskunde Westpreußens 1466–1772, 1958](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=86) · DE  
+   S. 78, nr 509, „Falkenwalde”. Za A. Blankem i Słownikiem geograficznym. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+204. [Walther Maas, Mittelalterliche und spätere Siedlungsräume. Dargestellt am Schlochauer Land, 1956](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383) · DE  
+   „Zeitschrift für Ostforschung” 5, s. 369 i 374: „Neugründung 1564”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
