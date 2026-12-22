@@ -380,6 +380,10 @@ Po podziękowaniach Dominas przypomniała rocznicę wybuchu wojny. Zaczęto śpi
 
 ### Cierznie, Sierpowo, Czarne
 
+W marcu 1947 roku na liście zakładów przechodzących na własność państwa znalazła się mleczarnia z Falkenwalde. Polską nazwę wsi podano jako Sokola Dąbrowa. W rubryce właściciela jest kreska. Gminę zapisano jako Piotrowice, bo tak przetłumaczono niemieckie Peterswalde, czyli Cierznie. Czy mleczarnia wtedy pracowała, wykaz nie mówi. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
+
+Przed wyborami do Sejmu w 1952 roku mieszkańcom Sokola wyznaczono lokal w Cierzniach, w siedzibie gminnej rady. Jeden obwód obejmował całą gminę. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
+
 W 1948 roku gromada nr 7 w gminie Cierznie łączyła wieś Sokole z majątkiem Mokrzenica. Na mapie na południowy zachód od wsi znajdziemy *Mockernitz*. Nazwę sąsiedniego *Marienhof* można sprawdzić w Monitorze Polskim z 1950 roku. [43](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [44](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
 
 ![Wieś i majątek](assets/wyk17.jpg)
@@ -601,6 +605,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 IX 1946** — Uroczystość rozpoczęcia roku szkolnego 1946/47. [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
 **1942** — Siedem telefonów we wsi, jeden w mleczarni. [105](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
+
+**III 1947** — Mleczarnia w wykazie zakładów przejmowanych przez państwo. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
 
 **1947** — Nazwa Sokole w dwóch publikacjach urzędowych. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [42](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3)
 
@@ -1189,6 +1195,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Thorner Presse, nr 144 z 1897 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up) · DE  
    Nekrolog datowany w Toruniu 23 czerwca, podpisany przez Berthę Neidel z domu Gamp. — Odczyt ze skanu · XII 2026
+
+127. [Szczeciński Dziennik Wojewódzki, nr 6 z 29 III 1947 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) · PL  
+   Poz. 35, wykaz przedsiębiorstw przechodzących na własność państwa, nr 5816: „Molkerei, Falkenwalde gem. Peterswalde. Sokola Dąbrowa”. — Odczyt ze skanu · XII 2026
+
+128. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 6 IX 1952 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up) · PL  
+   Uchwała Prezydium PRN w Człuchowie z sierpnia 1952 r. o obwodach głosowania, obwód 18, gmina Cierznie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
