@@ -166,6 +166,8 @@ Co się stało z dobrami po Unruhu? Najpóźniej na początku 1828 roku miały 
 
 W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część majątku zadłużonego landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Kiedy Gerdes je kupił i od kogo, nie wiemy. [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
+Gerdes najpewniej już wtedy nie żył. We wrześniu 1823 roku ogłoszono licytację rzeczy po zmarłym landracie Gerdesie. Miała się zacząć 7 października w Niewieścinie koło Świecia. Na sprzedaż były między innymi meble, porcelana, książki i powóz na resorach. [179](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) W kwietniu 1825 roku kurator szukał dzierżawcy dla Łoży i Wyczech z majątku po tym samym Gerdesie. Chętni mieli przyjść 16 maja do dworu w Hammersteinie. [180](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) Zgadzają się nazwisko, tytuł i miejsce, więc chodzi najpewniej o jednego człowieka. Dobra Hammerstein licytowano zatem około dziesięciu lat po jego śmierci.
+
 W lipcu 1834 roku dobra miał już w rękach Landschaft, czyli ziemskie towarzystwo kredytowe Prus Zachodnich. Jego dyrekcja w Bydgoszczy ogłosiła, że dobra Hammerstein przysądzono jej i że chce je sprzedać dalej. Najpewniej przejęła je za niespłacony dług. Dłużnikiem był najpewniej Gerdes. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
 W 1834 roku na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 hektarów. Do tego czynsze ze wsi, 1746 talarów rocznie, i zabudowania zostawione dworowi przy podziale folwarku. Wsi nie wymieniono z nazwy. Sokole najpewniej do nich należało, bo w 1821 roku zapisano je przy dobrach zamkowych. Licytację wyznaczono na 18 października 1834 roku. Kto chciał stanąć do niej, wpłacał 2000 talarów kaucji. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
@@ -265,6 +267,8 @@ Kto uczył po Gehrkem? W grudniu 1899 roku posada w Falkenwalde była wolna. T
 Kto gospodarował we wsi na większą skalę? Ogólnoniemiecka książka adresowa z 1906 roku wymienia w Falkenwalde dwóch rolników, Gampa i Henneckego. Imion ani wielkości gospodarstw nie podaje. [121](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 Nazwisko Gamp pojawia się przy Falkenwalde już dziewięć lat wcześniej. W czerwcu 1897 roku w Toruniu zmarł Erich Neidel, powiatowy inspektor szkolny z Schönsee. Nekrolog podpisała wdowa, Bertha Neidel z domu Gamp. Pogrzeb zapowiedziano na 25 czerwca o siódmej wieczorem „in Hammerstein bezw. Falkenwalde”. Bertha pochodziła więc może z tutejszej rodziny Gampów. Gazeta tego nie mówi. W sąsiednim Marienhof, dzisiejszym [Kijnie](https://adamzorib.github.io/kijno/#gamp), Gamp miał majątek już w 1894 roku. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
+
+W październiku 1911 roku gazeta z Torunia podała, że właściciel ziemski Schewe sprzedał swoje gospodarstwo w Falkenwalde. Dostał 160 000 marek. Około trzech lat wcześniej sam kupił je za 90 000. Nabywcą był Hoffmann z Mossin, [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) czyli z dzisiejszych Mosin. [182](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) Wielkości gospodarstwa gazeta nie podaje. Nie wiemy też, czy wcześniej należało do Retzlaffa.
 
 ### Marienhof i Mockernitz
 
@@ -388,6 +392,8 @@ W niemieckiej księdze gości dawnego powiatu 30 maja 2006 roku ktoś podpisany
 
 Po wojnie do domów w Sokolu wprowadzały się rodziny z innych części Polski. W publikacji przygotowanej z udziałem miejscowego koła gospodyń opisano, jak w nowym miejscu przetrwały dawne więzi krewnych i sąsiadów. Wśród przybyłych było wiele rodzin ukraińskich. Publikacja nie podaje dróg przyjazdu poszczególnych rodzin. [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56)
 
+W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Sokolu były 24 rodziny polskie i 8 ukraińskich. Liczby osób tabela nie podaje. Ukraińska była więc co czwarta rodzina we wsi. [183](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
+
 ### Jedno Falkenwalde, różne powiaty
 
 Przez pewien czas wieś nazywano Sokolą Dąbrową. Gmina datuje używanie nazwy Sokole na 1946 rok. W dokumencie opublikowanym 28 kwietnia 1947 roku można już przeczytać obok siebie polską i niemiecką nazwę. Latem ukazało się rozporządzenie ministrów. Podaje też formę dopełniacza i przymiotnik. Mówimy „z Sokola”, „w Sokolu”, „sokolski”. [1](https://czarne.pl/solectwo-sokole.html) [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [42](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3)
@@ -462,6 +468,8 @@ Po podziękowaniach Dominas przypomniała rocznicę wybuchu wojny. Zaczęto śpi
 
 W marcu 1947 roku na liście zakładów przechodzących na własność państwa znalazła się mleczarnia z Falkenwalde. Polską nazwę wsi podano jako Sokola Dąbrowa. W rubryce właściciela jest kreska. Gminę zapisano jako Piotrowice, bo tak przetłumaczono niemieckie Peterswalde, czyli Cierznie. Czy mleczarnia wtedy pracowała, wykaz nie mówi. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
 
+29 listopada 1951 roku Brązowy Krzyż Zasługi dostał Franciszek Żal, sołtys Sokola. Nazwisko jest na liście odznaczonych w „Trybunie Ludu”. Krzyże przyznano „za patriotyczną postawę i wzorowe wykonanie obowiązków wobec państwa ludowego”. Czym dokładnie zasłużył się sołtys, gazeta nie pisze. [184](https://archive.org/details/pbc.gda.pl.Nr_334_97306/page/n0/mode/1up)
+
 Przed wyborami do Sejmu w 1952 roku mieszkańcom Sokola wyznaczono lokal w Cierzniach, w siedzibie gminnej rady. Jeden obwód obejmował całą gminę. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
 W 1948 roku gromada nr 7 w gminie Cierznie łączyła wieś Sokole z majątkiem Mokrzenica. Na mapie na południowy zachód od wsi znajdziemy *Mockernitz*. Nazwę sąsiedniego *Marienhof* można sprawdzić w Monitorze Polskim z 1950 roku. [43](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [44](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14) [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
@@ -473,6 +481,8 @@ Szczeciński Dziennik Wojewódzki, s. 181, część II. Cyfra 7 stoi między naz
 ![Kijno, dawniej Marienhof](assets/kij14.jpg)
 
 Monitor Polski, s. 74. Wśród kilku nazw Marienhof trzeba odszukać odpowiedni powiat i porównać położenie z mapą. [44](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
+
+W spisie telefonów na 1954 rok Sokole ma trzy numery w sieci Czarne. Pod numerem 18 było sołectwo. Pod 17 i 19 były dwa państwowe gospodarstwa, Sokole 2 i Sokole 1. Oba należały do zespołu PGR Wyczechy. Spis pokazuje, kto miał telefon, a nie wszystko, co działało we wsi. [185](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
 
 W 1954 roku Sokole znalazło się wraz z Domisławiem i Krzemieniewem w gromadzie Sierpowo. W 1971 roku uchwalono utworzenie gromady Czarne z dotychczasowych gromad Sierpowo i Wyczechy. Uchwała z grudnia 1972 roku wymienia Sokole wśród sołectw gminy Czarne. [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [48](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [49](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
@@ -708,6 +718,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1824** — Pożar świątyni. Dwa różne opisy budynku. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [1](https://czarne.pl/solectwo-sokole.html)
 
+**4 IX 1823** — Ogłoszenie o licytacji rzeczy po zmarłym landracie Gerdesie. [179](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341)
+
 **26 II 1828** — Licytacja drewna z lasów dóbr Hammerstein nad Czernicą. [178](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
 
 **12 VI 1833** — Termin licytacji dóbr Hammerstein z majątku zadłużonego landrata Gerdesa. [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
@@ -748,6 +760,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1910** — Spis obejmuje 408 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
+**X 1911** — Schewe sprzedaje gospodarstwo Hoffmannowi z Mosin. [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up)
+
 **1914** — Hugo Kuntz rezygnuje z wyrobu sera. [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up)
 
 **IX 1914** — Emil Schalow w wykazie rannych. [85](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069260/page/n5/mode/1up)
@@ -786,9 +800,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1947** — Nazwa Sokole w dwóch publikacjach urzędowych. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [42](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3)
 
+**14 IX 1947** — We wsi 24 rodziny polskie i 8 ukraińskich. [183](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
+
 **1948** — Sokole i Mokrzenica w jednej gromadzie. [43](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
+**29 XI 1951** — Sołtys Sokola odznaczony Brązowym Krzyżem Zasługi. [184](https://archive.org/details/pbc.gda.pl.Nr_334_97306/page/n0/mode/1up)
+
 **22 VIII 1953** — Rozporządzenie dotyczące części gruntów obrębu nr 53. [73](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
+
+**1954** — Trzy telefony: sołectwo i dwa gospodarstwa państwowe. [185](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
 
 **1954** — Sokole przechodzi do gromady Sierpowo. [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
@@ -1565,6 +1585,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 178. [Amtsblatt der Königlichen Regierung zu Stettin, 1828, ogłoszenia](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48) · DE  
    S. 18 (obraz 48). Ogłoszenie z 14 stycznia 1828 r., podpisał landrat Lesse, kurator dóbr. „Unfern dem flößbaren Zahne-Fluß”. — Odczyt ze skanu · XII 2026
+
+179. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1823, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) · DE  
+   S. 297–298 (obraz 341). Ogłoszenie z 4 września 1823 r.: „Mobiliar-Nachlaß des verstorbenen Landrath Gerdes”. — Odczyt ze skanu · XII 2026
+
+180. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1825, dodatek z ogłoszeniami](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) · DE  
+   S. 115–116 (obrazy 265–266). Ogłoszenie z 1 kwietnia 1825 r., podpisał Konietzka, kurator dóbr Loosen i Geglenfelde. — Odczyt ze skanu · XII 2026
+
+181. [„Die Presse”, nr 244, 17 X 1911 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) · DE  
+   Gazeta z Torunia. Wiadomość z powiatu człuchowskiego: Schewe sprzedaje gospodarstwo w Falkenwalde Hoffmannowi z Mossin. — Odczyt ze skanu · XII 2026
+
+182. [Szczeciński Dziennik Wojewódzki, nr 7, 28 IV 1947 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) · PL  
+   Wykaz nazw miejscowości powiatu człuchowskiego, wiersz 40: Mosiny, dawniej Mossin. — Odczyt ze skanu · XII 2026
+
+183. [Roman Drozd, Osadnictwo ludności ukraińskiej na ziemi człuchowskiej w ramach akcji „Wisła”](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11) · PL  
+   Słupskie Studia Historyczne, nr 5, 1997, tabela 1 na s. 236. Stan na 14 IX 1947 według sprawozdania starostwa w Człuchowie. Sokole: 24 rodziny polskie i 8 ukraińskich. — Odczyt ze skanu · XII 2026
+
+184. [„Trybuna Ludu”, nr 334, 2 XII 1951 r.](https://archive.org/details/pbc.gda.pl.Nr_334_97306/page/n0/mode/1up) · PL  
+   S. 1. Postanowienie Prezydenta z 29 XI 1951 r., Brązowy Krzyż Zasługi, poz. 40: sołtys gromady Sokole, gmina Cierznie. — Odczyt ze skanu · XII 2026
+
+185. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) · PL  
+   S. 52, sieć Czarne: sołectwo Sokole, numer 18; PGR, zespół Wyczechy: Sokole 2, numer 17, i Sokole 1, numer 19. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
