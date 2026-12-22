@@ -246,6 +246,14 @@ Nazwisko Retzlaff pojawia się we wsi dużo wcześniej. W kwietniu 1885 roku u�
 
 Gospodarstwo podniosło się z popiołów. W maju 1893 roku Retzlaff podpisywał w Falkenwalde obwieszczenia jako naczelnik okręgu. W 1900 roku był komisarzem ziemskiego towarzystwa kredytowego i zapraszał jego członków na wybory do hotelu w Człuchowie. Imię Carl podaje dopiero księga z 1903 roku. Nie wiemy, czy za każdym razem chodzi o tę samą osobę. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up) [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_044_260143/page/n3/mode/1up) [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
+Kto gospodarował we wsi na większą skalę? Ogólnoniemiecka książka adresowa z 1906 roku wymienia w Falkenwalde dwóch rolników, Gampa i Henneckego. Imion ani wielkości gospodarstw nie podaje. [121](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
+
+Nazwisko Gamp pojawia się przy Falkenwalde już dziewięć lat wcześniej. W czerwcu 1897 roku w Toruniu zmarł Erich Neidel, powiatowy inspektor szkolny z Schönsee. Nekrolog podpisała wdowa, Bertha Neidel z domu Gamp. Pogrzeb zapowiedziano na 25 czerwca o siódmej wieczorem „in Hammerstein bezw. Falkenwalde”. Bertha pochodziła więc może z tutejszej rodziny Gampów. Gazeta tego nie mówi. W sąsiednim Marienhof, dzisiejszym [Kijnie](https://adamzorib.github.io/kijno/#gamp), Gamp miał majątek już w 1894 roku. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
+
+W październiku 1911 roku gazeta z Torunia podała, że właściciel ziemski Schewe sprzedał swoje gospodarstwo w Falkenwalde. Dostał 160 000 marek. Około trzech lat wcześniej sam kupił je za 90 000. Nabywcą był Hoffmann z Mossin, [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) czyli z dzisiejszych Mosin. [182](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) Wielkości gospodarstwa gazeta nie podaje. Nie wiemy też, czy wcześniej należało do Retzlaffa.
+
+Kto uczył po Gehrkem? W grudniu 1899 roku posada w Falkenwalde była wolna. Trzy lata później odchodził stąd nauczyciel Zill. Rada miejska Torunia wybrała go do pierwszej szkoły gminnej w mieście. Ani daty jego przyjazdu do Sokola, ani imienia gazeta nie podała. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463401/page/n1/mode/1up) [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357472/page/n1/mode/1up)
+
 W 1910 roku na 408 mieszkańców przypadało 207 mężczyzn i 201 kobiet. Niemiecki jako język ojczysty zapisano przy 386 osobach, polski przy 22. Wśród tych ostatnich był jeden ewangelik i 21 katolików. Rubryka języka ojczystego nie wystarczy do ustalenia narodowości. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 ![Język zapisany w spisie](assets/l62.jpg)
@@ -269,14 +277,6 @@ W 1927 roku uczyły już dwie osoby. Klasy były dwie, uczniów 69. Obok poło�
 ![Dwa razy Falkenwalde](assets/klasa.jpg)
 
 S. 71, wiersze 97 i 98. Wybierz pierwszy z nich. Liczby 29 i 40 dotyczą odpowiednio chłopców i dziewcząt. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
-
-Kto uczył po Gehrkem? W grudniu 1899 roku posada w Falkenwalde była wolna. Trzy lata później odchodził stąd nauczyciel Zill. Rada miejska Torunia wybrała go do pierwszej szkoły gminnej w mieście. Ani daty jego przyjazdu do Sokola, ani imienia gazeta nie podała. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463401/page/n1/mode/1up) [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357472/page/n1/mode/1up)
-
-Kto gospodarował we wsi na większą skalę? Ogólnoniemiecka książka adresowa z 1906 roku wymienia w Falkenwalde dwóch rolników, Gampa i Henneckego. Imion ani wielkości gospodarstw nie podaje. [121](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
-
-Nazwisko Gamp pojawia się przy Falkenwalde już dziewięć lat wcześniej. W czerwcu 1897 roku w Toruniu zmarł Erich Neidel, powiatowy inspektor szkolny z Schönsee. Nekrolog podpisała wdowa, Bertha Neidel z domu Gamp. Pogrzeb zapowiedziano na 25 czerwca o siódmej wieczorem „in Hammerstein bezw. Falkenwalde”. Bertha pochodziła więc może z tutejszej rodziny Gampów. Gazeta tego nie mówi. W sąsiednim Marienhof, dzisiejszym [Kijnie](https://adamzorib.github.io/kijno/#gamp), Gamp miał majątek już w 1894 roku. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
-
-W październiku 1911 roku gazeta z Torunia podała, że właściciel ziemski Schewe sprzedał swoje gospodarstwo w Falkenwalde. Dostał 160 000 marek. Około trzech lat wcześniej sam kupił je za 90 000. Nabywcą był Hoffmann z Mossin, [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) czyli z dzisiejszych Mosin. [182](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) Wielkości gospodarstwa gazeta nie podaje. Nie wiemy też, czy wcześniej należało do Retzlaffa.
 
 ### Marienhof i Mockernitz
 
