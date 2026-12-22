@@ -84,6 +84,22 @@ Dalej zapisano Johana Ketzella, Martina Koniga, Ludwiga Krausego, Johana Putzwal
 
 Listę zamykają Paul Schultz, Ludwig Utke, Christ. Wentzlaff i Mich. Werner. Indeks wymienia głowy gospodarstw. W odpisach, które posłużyły do jego sporządzenia, można także szukać liczb dzieci i zatrudnionych pracowników. Dziewiętnaście wpisów nie oznacza dziewiętnastu mieszkańców. [24](https://www.odessa3.org/collections/land/wprussia/link/kk-s1.txt) [25](https://www.odessa3.org/collections/land/wprussia/link/kk-t.txt) [26](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [14](https://www.odessa3.org/collections/land/wprussia/)
 
+### Dwa stare spisy, 1789 i 1821
+
+W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miejscowości. *Falckenwalde* to w wykazie wieś królewska z filią katolickiej parafii w Czarnem. Są tu 22 dymy, czyli zamieszkane domostwa. Jako patrona podano króla. [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
+
+Część opisowa tej samej książki mówi co innego. Sokole należy w niej do dóbr hamersztyńskich. Dawniej była to królewska domena, a teraz ma je na własność hrabia von Unruh. Dobra liczą 17 miejscowości i 123 dymy. Przy Sokolu wymieniono folwark oddany w wieczystą dzierżawę. Nie wiemy, skąd ta różnica. Możliwe, że wykaz powstał z wcześniejszych danych. [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
+
+![Dobra hrabiego Unruha](assets/gold77.webp)
+
+Goldbeck, część opisowa, s. 77, punkt 5. Falkenwalde na przełomie czwartego i piątego wiersza. [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
+
+W słowniku miejscowości Mützella z 1821 roku *Falkenwalde* jest już wsią szlachecką, należącą do dóbr zamkowych Hammerstein. Zapisano 200 mieszkańców. Parafia i poczta były w Czarnem. Tę samą okrągłą liczbę słownik podaje przy Nadziejewie, może więc być przybliżona. Dymów w nim nie ma, dlatego nie da się go porównać z Goldbeckiem. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
+
+![Falkenwalde, 200 mieszkańców](assets/mutzell-f.webp)
+
+Mützell, t. 1, s. 360. Pozycja 136. Kolejno: rodzaj, powiat, dobra, parafia, mieszkańcy, poczta. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
+
 ## 1868–1939 · Ile domów było w Sokolu?
 
 W drugiej połowie XIX wieku można było odpowiedzieć dwiema liczbami. Informator z 1868 roku podaje 78 budynków, a wśród nich 32 mieszkalne. W tej samej tabeli widać, że Sokole stanowiło osobny obwód szkolny. Obie strony łączy numer 72. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
@@ -494,6 +510,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1772–1773** — Pruski kataster, dwie pisownie nazwy wsi. [14](https://www.odessa3.org/collections/land/wprussia/) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
 
+**1789** — Falckenwalde u Goldbecka: 22 dymy i dobra hrabiego Unruha. [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
+
+**1821** — Falkenwalde w słowniku Mützella: 200 mieszkańców. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
+
 **1824** — Pożar świątyni. Dwa różne opisy budynku. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [1](https://czarne.pl/solectwo-sokole.html)
 
 **25 III 1837** — Michael Friedrich Buth obejmuje szkołę na trzy lata. [99](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n377/mode/1up)
@@ -604,6 +624,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
+| 1821 | 200 | Rok wydania słownika. Wieś, liczba być może przybliżona. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up) |
 | 1858 | 322 | Rok wydania księgi adresowej. Wieś bez folwarku Mokernitz. [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
 | 1868 | 271 | Rok wydania informatora. Wieś, 32 budynki mieszkalne. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1885 | 364 | Spis 1 grudnia, 42 budynki mieszkalne, 1934 ha. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
@@ -1107,6 +1128,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 118. [Adolf Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) · DE  
    Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Falkenwalde transformator 10 kW, przy Marienhof 15 kW. — Odczyt ze skanu · XII 2026
+
+119. [Johann Friedrich Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n201/mode/1up) · DE  
+   Marienwerder 1789. Wykaz miejscowości, s. 52, wiersz Falckenwalde. Część opisowa, s. 77, punkt 5, dobra hamersztyńskie: https://archive.org/details/10000859bsb/page/n92/mode/1up — Odczyt ze skanu · XII 2026
+
+120. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 1](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up) · DE  
+   Halle 1821, s. 360, poz. 136, Falkenwalde w powiecie Schlochau. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
