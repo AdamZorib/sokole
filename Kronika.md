@@ -144,6 +144,8 @@ Dalej zapisano Johana Ketzella, Martina Koniga, Ludwiga Krausego, Johana Putzwal
 
 Listę zamykają Paul Schultz, Ludwig Utke, Christ. Wentzlaff i Mich. Werner. Indeks wymienia głowy gospodarstw. W odpisach, które posłużyły do jego sporządzenia, można także szukać liczb dzieci i zatrudnionych pracowników. Dziewiętnaście wpisów nie oznacza dziewiętnastu mieszkańców. [24](https://www.odessa3.org/collections/land/wprussia/link/kk-s1.txt) [25](https://www.odessa3.org/collections/land/wprussia/link/kk-t.txt) [26](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [14](https://www.odessa3.org/collections/land/wprussia/)
 
+Ilu ludzi kryło się za tymi nazwiskami? Georg Dabinnus policzył z odpisów katastru, że w Sokolu mieszkały 102 osoby. Wieś miała 15 włók i jednego sołtysa. W Mokrzenicy, folwarku należącym do miasta, było 10 włók i 24 mieszkańców. [202](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141)
+
 ### Dwa stare spisy, 1789 i 1821
 
 W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miejscowości. *Falckenwalde* to w wykazie wieś królewska z filią katolickiej parafii w Czarnem. Są tu 22 dymy, czyli zamieszkane domostwa. Jako patrona podano króla. [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
@@ -894,6 +896,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
+| 1772 | 102 | Wieś bez Mokrzenicy, w której były 24 osoby. Policzone z odpisów katastru. [202](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141) |
 | 1821 | 200 | Rok wydania słownika. Wieś, liczba być może przybliżona. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up) |
 | 1845 | 279 | Rok wydania leksykonu Huhna. Wieś, 35 domów. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up) |
 | 1858 | 322 | Rok wydania księgi adresowej. Wieś bez folwarku Mokernitz. [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
@@ -1680,6 +1683,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 201. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1840](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=54) · DE  
    Kronika urzędowa: „für das ländliche Kirchspiel Hammerstein der Gutsbesitzer August Lenz zu Falkenwalde”. — Odczyt ze skanu · XII 2026
+
+202. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141) · DE  
+   S. 131, poz. 548: „Falkenwalde”, 15 włók, 102 mieszkańców. S. 129, poz. 483: „Mockernitz”, folwark miasta Hammerstein, 10 włók, 24 osoby. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
