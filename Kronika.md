@@ -490,7 +490,7 @@ Dwadzieścia lat później, 21 grudnia 1998 roku, powstał rezerwat „Dolina Gw
 
 ### Drzewa przy wjeździe
 
-30 września tego samego roku H. Grecki sporządził kartę dawnego cmentarza ewangelickiego w rozwidleniu dróg po zachodniej stronie wsi. Według omówienia karty można było rozpoznać fundamenty kamiennego muru o długości 260 metrów. Układ mogił był już zatarty. Wśród drzew wymieniono klony, dęby, lipy, daglezje i kasztanowiec. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [11](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki-693345/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.113528/1)
+30 września 1992 roku H. Grecki sporządził kartę dawnego cmentarza ewangelickiego w rozwidleniu dróg po zachodniej stronie wsi. Według omówienia karty można było rozpoznać fundamenty kamiennego muru o długości 260 metrów. Układ mogił był już zatarty. Wśród drzew wymieniono klony, dęby, lipy, daglezje i kasztanowiec. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [11](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki-693345/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.113528/1)
 
 ![Czworobok przy dawnym wjeździe](assets/plan30.jpg)
 
