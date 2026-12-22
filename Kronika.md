@@ -446,6 +446,8 @@ W 1968 roku Państwowe Gospodarstwo Rolne Sokole I szukało magazyniera. Wymag
 
 Według gminy w 1970 roku Sokole liczyło 382 mieszkańców. Dane o gruntach ornych Sokola i Kijna mają wewnętrzną rozbieżność. Podano 1239 ha ogółem, z tego 1171 ha w PGR i 168 ha u rolników indywidualnych. Po dodaniu wychodzi o sto hektarów więcej. Bez pierwotnego zestawienia nie wiadomo, którą wartość poprawić. [1](https://czarne.pl/solectwo-sokole.html)
 
+Spis dróg zakładowych według stanu z końca 1966 roku zna dwa gospodarstwa z Sokolem w nazwie. Sokole I samo utrzymywało swój dojazd. Droga do Sokola III należała do PGR Domisław. Pięć lat później spis wymienia PGR Sokole z dojazdem od drogi Czarne–Domisław. Jest tam też osobna droga do Sokola utrzymywana przez spółdzielnię ogrodniczo-pszczelarską ze Szczecinka. Co spółdzielnia tu prowadziła, nie wiemy. [138](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [139](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
+
 ### Dzieci porządkują wieś
 
 W 1971 roku prasa informowała o zakończonym remoncie szkoły. Dwa lata później szkolna kasa oszczędności w Sokolu wygrała w województwie w grupie szkół czteroklasowych. Uczniowie odłożyli około 48 tysięcy ówczesnych złotych. Przy porządkowaniu szkoły i wsi przepracowali łącznie 1680 godzin. Dzieci dostały 1300 zł premii, opiekun tysiąc. [47](https://bibliotekacyfrowa.eu/Content/71093/PDF/77322-0002.pdf#page=3) [50](https://bibliotekacyfrowa.eu/Content/72717/PDF/78715.pdf#page=3)
@@ -477,6 +479,12 @@ W lipcu 1989 roku Głos Pomorza opisał turniej w Sokolu. Ponad pięćset osó
 ## 1992–2026 · Puchar pojechał do Domisławia
 
 Zapowiedź gminnego Święta Ludowego w Sokolu na 31 maja 1992 roku obiecywała wyścig rowerowy i mecz. Późniejszy numer gazety przyniósł wyniki. Puchar burmistrza zdobył Kazimierz Lorenc z Domisławia. Mecz ludowców z władzami gminy zakończył się remisem 4 do 4. Na scenie wystąpiły między innymi Sokolanki, Pomorzanki i szantowa Krypa. [53](https://bibliotekacyfrowa.eu/Content/12233/5679-0001.pdf#page=15) [54](https://bibliotekacyfrowa.eu/Content/12243/5688-0001.pdf#page=6)
+
+### Głaz i rezerwat
+
+W lasach obrębu Sokole leży głaz narzutowy o obwodzie 8,5 metra i wysokości 1,6 metra. Wojewoda słupski ogłosił go pomnikiem przyrody 4 grudnia 1978 roku. To ten sam kamień, który [Kronika Kijna](https://adamzorib.github.io/kijno/#glaz) opisuje na Górze Mokrzenica. [140](https://bip2.lasy.gov.pl/pl/bip/px_dg~rdlp_szczecinek~nadl_czarne_czluchowskie~program_ochrony_przyrody__nadlesnictwa_czarne_czluchowskie.pdf)
+
+Dwadzieścia lat później, 21 grudnia 1998 roku, powstał rezerwat „Dolina Gwdy”. Ma 428,20 hektara i leży w gminie Czarne, nad Gwdą i Czernicą. Chroni zakola rzek, wąwozy i bory ze starymi drzewami. Rozporządzenie zakazało wstępu poza wyznaczonymi miejscami oraz zbierania grzybów i owoców. Według danych Generalnej Dyrekcji Ochrony Środowiska część rezerwatu leży w obrębie Sokole. [141](https://eli.gov.pl/eli/DU/1998/1086/ogl/pol/pdf) [142](https://geoserwis.gdos.gov.pl/mapy/)
 
 ### Drzewa przy wjeździe
 
@@ -648,6 +656,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1954** — Sokole przechodzi do gromady Sierpowo. [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
+**31 XII 1966** — PGR Sokole I i Sokole III w spisie dróg zakładowych. [138](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
+
 **1968** — PGR Sokole I daje pracę z mieszkaniem. [46](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6)
 
 **1970** — W opisie gminy 382 mieszkańców Sokola. [1](https://czarne.pl/solectwo-sokole.html)
@@ -657,6 +667,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1972** — Uchwała o utworzeniu gminy Czarne. [49](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 **1973** — Nagroda za oszczędzanie i pracę dla wsi. [50](https://bibliotekacyfrowa.eu/Content/72717/PDF/78715.pdf#page=3)
+
+**4 XII 1978** — Głaz narzutowy zostaje pomnikiem przyrody. [140](https://bip2.lasy.gov.pl/pl/bip/px_dg~rdlp_szczecinek~nadl_czarne_czluchowskie~program_ochrony_przyrody__nadlesnictwa_czarne_czluchowskie.pdf)
 
 **IX 1986** — Sokole wygrywa zawody na dożynkach w Bińczu. [91](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
@@ -671,6 +683,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1992** — Powstaje karta cmentarza ewangelickiego. [11](https://zabytek.pl/pl/obiekty/cmentarz-ewangelicki-693345/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.113528/1) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
 
 **VII 1995** — Prasa donosi o podziale sołectwa na Sokole i Kijno. [78](https://bibliotekacyfrowa.eu/Content/29495/29578-0001.pdf#page=6)
+
+**21 XII 1998** — Powstaje rezerwat „Dolina Gwdy”. [141](https://eli.gov.pl/eli/DU/1998/1086/ogl/pol/pdf)
 
 **10 VIII 2001** — Wakacyjny program w trzech wiejskich świetlicach. [75](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
 
@@ -1264,6 +1278,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 137. [Die Handschriften des Finanzarchivs zu Warschau, 1917](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n222/mode/1up) · DE  
    Katalog rękopisów dawnego skarbu koronnego, s. 171 i 174. Lustracja z 1664 roku: starostwo hamersztyńskie od k. 564. Lustracja z 1765 roku: od k. 92. Rękopisów nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+138. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 15 II 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) · PL  
+   Poz. 11, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1966 r. Drogi zakładowe powiatu człuchowskiego, nr 53–59. — Odczyt ze skanu · XII 2026
+
+139. [Dziennik Urzędowy WRN w Koszalinie, nr 10 z 15 IX 1972 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up) · PL  
+   Poz. 57, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1971 r. Drogi zakładowe powiatu człuchowskiego, s. 36–37. — Odczyt ze skanu · XII 2026
+
+140. [Program ochrony przyrody Nadleśnictwa Czarne Człuchowskie na lata 2012–2021](https://bip2.lasy.gov.pl/pl/bip/px_dg~rdlp_szczecinek~nadl_czarne_czluchowskie~program_ochrony_przyrody__nadlesnictwa_czarne_czluchowskie.pdf) · PL  
+   S. 29, rezerwat „Dolina Gwdy” w leśnictwach Czarne, Sierpowo i Prądy. S. 43, wykaz pomników przyrody, nr rejestru 194: głaz w obrębie Sokole, oddział 105a. — Odczyt dokumentu · XII 2026
+
+141. [Rozporządzenie z 21 XII 1998 r. o rezerwacie „Dolina Gwdy”](https://eli.gov.pl/eli/DU/1998/1086/ogl/pol/pdf) · PL  
+   Dziennik Ustaw 1998, nr 161, poz. 1086. Powierzchnia, cel ochrony i zakazy. — Odczyt dokumentu · XII 2026
+
+142. [Geoserwis GDOŚ, rezerwat „Dolina Gwdy”](https://geoserwis.gdos.gov.pl/mapy/) · PL  
+   Kod PL.ZIPOP.1393.RP.700. Granice rezerwatu zestawiono z granicami obrębów ewidencyjnych. Obejmuje części obrębów Krzemieniewo i Sokole oraz miasta Czarne. — Odczyt danych · XII 2026
 
 ## O opracowaniu
 
