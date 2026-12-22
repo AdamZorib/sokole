@@ -172,7 +172,7 @@ S. 71, wiersze 97 i 98. Wybierz pierwszy z nich. Liczby 29 i 40 dotyczą odpo
 
 Kto uczył po Gehrkem? W grudniu 1899 roku posada w Falkenwalde była wolna. Trzy lata później odchodził stąd nauczyciel Zill. Rada miejska Torunia wybrała go do pierwszej szkoły gminnej w mieście. Ani daty jego przyjazdu do Sokola, ani imienia gazeta nie podała. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463401/page/n1/mode/1up) [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357472/page/n1/mode/1up)
 
-Kto gospodarował we wsi na większą skalę? Ogólnoniemiecka książka adresowa z 1906 roku wymienia w Falkenwalde dwóch rolników, Gampa i Henneckego. Imion ani wielkości gospodarstw nie podaje. [121](https://archive.org/details/Posen)
+Kto gospodarował we wsi na większą skalę? Ogólnoniemiecka książka adresowa z 1906 roku wymienia w Falkenwalde dwóch rolników, Gampa i Henneckego. Imion ani wielkości gospodarstw nie podaje. [121](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 ### Marienhof i Mockernitz
 
@@ -1145,7 +1145,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 120. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 1](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up) · DE  
    Halle 1821, s. 360, poz. 136, Falkenwalde w powiecie Schlochau. — Odczyt ze skanu · XII 2026
 
-121. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
+121. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) · DE  
    Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich. S. 614 (obraz 699), wykaz rolników: „Falkenwalde b. Hammerstein. Gamp – Hennecke”. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
