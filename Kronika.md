@@ -156,6 +156,8 @@ Leksykon Niemiec Eugena Huhna, w tomie z 1845 roku, podaje dla Falkenwalde 35 do
 
 Co się stało z dobrami po Unruhu? W lipcu 1834 roku miał je w rękach Landschaft, czyli ziemskie towarzystwo kredytowe Prus Zachodnich. Jego dyrekcja w Bydgoszczy ogłosiła, że państwo Hammerstein przysądzono jej i że chce je sprzedać dalej. Najpewniej przejęła je za niespłacony dług. Kto był dłużnikiem, ogłoszenie nie mówi. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
 
+Dłużnika podaje inne ogłoszenie. W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część masy likwidacyjnej landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Już w czerwcu 1830 roku dobrami zarządzał kurator Lesse. Kiedy Gerdes je kupił i od kogo, nie wiemy. [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
+
 Na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 hektarów. Do tego czynsze ze wsi, 1746 talarów rocznie, i zabudowania zostawione dworowi przy podziale folwarku. Wsi nie wymieniono z nazwy. Sokole najpewniej do nich należało, bo w 1821 roku zapisano je przy dobrach zamkowych. Licytację wyznaczono na 18 października. Kto chciał stanąć do niej, wpłacał 2000 talarów kaucji. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
 
 Wyniku nie znamy. Latem 1841 roku w imieniu dworu w Czarnem występował już Livonius. Spierał się z dworem i gminą w sąsiednim Demmin o prawo wypasu w lesie i szukał ludzi, którzy pamiętali czasy sprzed 1800 roku. Obiecywał zwrot kosztów podróży i straconego dnia. W 1858 roku jest już zapisany jako właściciel dóbr. [125](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
@@ -685,6 +687,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1821** — Falkenwalde w słowniku Mützella: 200 mieszkańców. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
 
 **1824** — Pożar świątyni. Dwa różne opisy budynku. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [1](https://czarne.pl/solectwo-sokole.html)
+
+**12 VI 1833** — Termin licytacji dóbr Hammerstein po landracie Gerdesie. [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
 **18 X 1834** — Termin licytacji dóbr Hammerstein, wystawionych przez towarzystwo kredytowe. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
 
@@ -1509,6 +1513,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 172. [Metryka Koronna, Sigillata 33, od 1767 roku](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. S. 7, 30 I 1768, zgoda na odstąpienie starostwa hamersztyńskiego przez Kazimierza Raczyńskiego Aleksandrowi Unruhowi. — Odczyt ze skanu · XII 2026
+
+173. [Amtsblatt der Königlichen Preußischen Regierung zu Bromberg, 1833](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184) · DE  
+   S. 176. Ogłoszenie wyższego sądu krajowego w Kwidzynie z 6 lutego 1833 r. Kurator Lesse: rocznik 1830, s. 601, [skan](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
