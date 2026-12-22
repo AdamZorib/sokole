@@ -196,7 +196,7 @@ Urzędnicy w Kwidzynie oceniali wtedy, którym okolicom można ufać. Klucz ham
 
 ## 1868–1939 · Ile domów było w Sokolu?
 
-W drugiej połowie XIX wieku można było odpowiedzieć dwiema liczbami. Informator z 1868 roku podaje 78 budynków, a wśród nich 32 mieszkalne. W tej samej tabeli widać, że Sokole stanowiło osobny obwód szkolny. Obie strony łączy numer 72. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+W drugiej połowie XIX wieku można było odpowiedzieć dwiema liczbami. Informator z 1868 roku podaje 78 budynków, a wśród nich 32 mieszkalne, i 271 mieszkańców. W tej samej tabeli widać, że Sokole stanowiło osobny obwód szkolny. Obie strony łączy numer 72. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
 ![Początek wiersza 72](assets/jacob212.jpg)
 
@@ -206,7 +206,7 @@ E. Jacobson, s. 130. Po nazwie Falkenwalde określenie Dorf, czyli wieś. Dalej 
 
 S. 131. Po powierzchni w morgach widać kolejno 78, 32 i 271. Pierwsze dwie liczby dotyczą budynków, trzecia mieszkańców. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
-Dziesięć lat wcześniej było ich więcej. Księga adresowa z 1858 roku podaje dla Falkenwalde 322 osoby, a dla folwarku Mokernitz 43. Wieś należała do dóbr Hammerstein. O folwarku książka mówi dwie różne rzeczy: w spisie miejscowości przypisuje go do Hammersteinu, a w opisie miasta zalicza do dawnych folwarków miejskich. Nie wiadomo, czy ludzi rzeczywiście ubyło. Obie książki mogły inaczej wyznaczać granice wsi. [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
+Dziesięć lat wcześniej zapisano więcej mieszkańców. Księga adresowa z 1858 roku podaje dla Falkenwalde 322 osoby, a dla folwarku Mokernitz 43. Wieś należała do dóbr Hammerstein. O folwarku książka mówi dwie różne rzeczy: w spisie miejscowości przypisuje go do Hammersteinu, a w opisie miasta zalicza do dawnych folwarków miejskich. Nie wiadomo, czy ludzi rzeczywiście ubyło. Obie książki mogły inaczej wyznaczać granice wsi. [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
 Ewangelicy z Sokola długo chodzili do kościoła w Czarnem jako goście, na podstawie dokumentu z 12 listopada 1816 roku. Dopiero we wrześniu 1877 roku urzędowa gazeta ogłosiła, że wieś na stałe włączono do tamtejszej parafii. Tak samo potraktowano kilkanaście innych miejscowości. [93](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
 
@@ -720,9 +720,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1821** — Falkenwalde w słowniku Mützella: 200 mieszkańców. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
 
-**1824** — Pożar świątyni. Dwa różne opisy budynku. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [1](https://czarne.pl/solectwo-sokole.html)
-
 **4 IX 1823** — Ogłoszenie o licytacji rzeczy po zmarłym landracie Gerdesie. [179](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341)
+
+**1824** — Pożar świątyni. Dwa różne opisy budynku. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [1](https://czarne.pl/solectwo-sokole.html)
 
 **26 II 1828** — Licytacja drewna z lasów dóbr Hammerstein nad Czernicą. [178](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
 
@@ -796,9 +796,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **ok. 20 VIII 1946** — Zapisy osiemnaściorga dzieci ze wsi i majątku. [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
-**1 IX 1946** — Uroczystość rozpoczęcia roku szkolnego 1946/47. [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
-
 **1942** — Siedem telefonów we wsi, jeden w mleczarni. [105](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
+
+**1 IX 1946** — Uroczystość rozpoczęcia roku szkolnego 1946/47. [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
 **III 1947** — Mleczarnia w wykazie zakładów przejmowanych przez państwo. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
 
