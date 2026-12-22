@@ -110,7 +110,7 @@ Początek wpisu z 11 października 1767 roku. W drugim wierszu nazwa wsi „Fa
 
 Oba prawa odstępowały trzy kobiety z rodu Weyherów. Zofia Konstancja była wdową po Krzysztofie Somnitzu, podkomorzym księstwa pomorskiego. Franciszka Albertyna była żoną Franciszka Somnitza, starosty lęborskiego i bytowskiego. Małgorzata Weronika nie miała męża. Pisarz nazwał je spadkobierczyniami zmarłego Weyhera, starosty hamersztyńskiego. Starosta miał więc najpewniej w Sokolu także sołectwo i te siedem włók. Może odstąpił mu je Schultz, ale to tylko domysł. Czy Więckowscy tu zamieszkali, nie wiemy. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
 
-Starostą był wtedy Kazimierz Raczyński. Starostwo nadano mu 14 grudnia 1764 roku, po śmierci Weyhera. Był to najpewniej Franciszek Weyher, zapisany jako starosta w 1757, 1758 i 1762 roku. Starosta tego samego imienia i nazwiska był tu już w 1726 roku. Czy to jeden człowiek, nie wiemy. [176](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2021/pages/PL_1_4_3-21_0073.htm) W listopadzie 1762 roku Franciszek Weyher dostał stopień generała lejtnanta wojsk koronnych. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) Raczyński na początku 1768 roku dostał zgodę, żeby odstąpić starostwo Aleksandrowi Unruhowi. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [172](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
+Starostą był wtedy Kazimierz Raczyński. Starostwo nadano mu 14 grudnia 1764 roku, po śmierci Weyhera. Był to najpewniej Franciszek Weyher, zapisany jako starosta w 1757, 1758 i 1762 roku. W 1714 roku starostą był Franciszek Teodor Weyher, [177](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) a w 1726 roku Franciszek Weyher, bez drugiego imienia. Czy to jeden człowiek, nie wiemy. [176](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2021/pages/PL_1_4_3-21_0073.htm) W listopadzie 1762 roku Franciszek Weyher dostał stopień generała lejtnanta wojsk koronnych. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) Raczyński na początku 1768 roku dostał zgodę, żeby odstąpić starostwo Aleksandrowi Unruhowi. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [172](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
 
 ## 1617–1824 · Co drugą niedzielę z Czarnego
 
@@ -1539,6 +1539,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 176. [Metryka Koronna, Sigillata 21, lata 1724–1728](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2021/pages/PL_1_4_3-21_0073.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. S. 47, XI 1725, Weyher starostą hamersztyńskim. S. 73, 11 IV 1726, zgoda dla Franciszka Weyhera na odstąpienie starostwa. — Odczyt ze skanu · XII 2026
+
+177. [Metryka Koronna, Sigillata 18, lata 1712–1716](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. S. 102, 27 XI 1714, Franciszek Teodor Weyher starostą hamersztyńskim, prawo wspólne do starostwa dla jego żony Albertyny Jackowskiej. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
