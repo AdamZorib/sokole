@@ -468,7 +468,7 @@ Po podziękowaniach Dominas przypomniała rocznicę wybuchu wojny. Zaczęto śpi
 
 W marcu 1947 roku na liście zakładów przechodzących na własność państwa znalazła się mleczarnia z Falkenwalde. Polską nazwę wsi podano jako Sokola Dąbrowa. W rubryce właściciela jest kreska. Gminę zapisano jako Piotrowice, bo tak przetłumaczono niemieckie Peterswalde, czyli Cierznie. Czy mleczarnia wtedy pracowała, wykaz nie mówi. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
 
-W maju 1951 roku wagi i odważniki z gminy Cierznie miano sprawdzać w Lędyczku, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych lub areszt do sześciu tygodni. [189](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+W maju 1951 roku wagi i odważniki z gminy Cierznie miano sprawdzać w Lędyczku, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [189](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
 
 29 listopada 1951 roku Brązowy Krzyż Zasługi dostał Franciszek Żal, sołtys Sokola. Nazwisko jest na liście odznaczonych w „Trybunie Ludu”. Krzyże przyznano „za patriotyczną postawę i wzorowe wykonanie obowiązków wobec państwa ludowego”. Czym dokładnie zasłużył się sołtys, gazeta nie pisze. [184](https://archive.org/details/pbc.gda.pl.Nr_334_97306/page/n0/mode/1up)
 
@@ -990,7 +990,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W katalogach zacznij od *Falkenwalde, Kreis Schlochau*. Sprawdź też *Falckenwalde* i *Valkenwalde*. Nazwa Hammerstein prowadzi do Czarnego, a Krummensee do okręgu w Krzemieniewie. Według spisu z 1910 roku obie parafie i urząd stanu cywilnego mieściły się w Czarnem. [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [37](https://www.territorial.de/pommern/schlocha/gem1945.htm)
 
-Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Sierpowo, do której należało Sokole, miał zapisywać urząd stanu cywilnego w Czarnem. Księgi były wspólne dla miasta i dwóch gromad, Wyczechy i Sierpowo, bez podziału na gromady. [188](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Kto szuka dawnych właścicieli ziemi, może też zapytać o ewidencję gruntów. W sierpniu 1969 roku ogłoszono, że założono ją dla gromady Sierpowo. [190](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
+Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Sierpowo, do której należało Sokole, miał zapisywać urząd stanu cywilnego w Czarnem. Księgi miały być wspólne dla miasta i dwóch gromad, Wyczechy i Sierpowo, bez podziału na gromady. [188](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Kto szuka dawnych właścicieli ziemi, może też zapytać o ewidencję gruntów. W sierpniu 1969 roku ogłoszono, że założono ją dla gromady Sierpowo. [190](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
 Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
 
