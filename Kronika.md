@@ -90,6 +90,8 @@ W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miej
 
 Część opisowa tej samej książki mówi co innego. Sokole należy w niej do dóbr hamersztyńskich. Dawniej była to królewska domena, a teraz ma je na własność hrabia von Unruh. Dobra liczą 17 miejscowości i 123 dymy. Przy Sokolu wymieniono folwark oddany w wieczystą dzierżawę. Goldbeck wyjaśnia to kilka stron wcześniej. Po rozbiorze w zamku w Czarnem urządzono urząd królewskich dóbr. W 1787 roku król pruski oddał zamek i kilka miejscowości Unruhowi, bo dawny starosta potrafił dowieść, że kupił je za własne pieniądze. Wykaz najpewniej powstał z danych sprzed tej zmiany. [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
 
+Pruska lista właścicieli ziemskich z 1774 roku nie wymienia Falkenwalde. Dawny starosta hamersztyński, hrabia von Unruh, miał wtedy 52 lata i mieszkał w Warszawie. Z okolicy zapisano przy nim tylko Domisław. Zgadza się to z Goldbeckiem: Sokole było wtedy jeszcze wsią królewską. [122](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
+
 Mokrzenica, zapisana jako *Mukernitz*, miała wtedy innego pana. Razem z Heinrichsburgiem należała do miasta. Oba małe folwarki były w wieczystej dzierżawie i liczyły siedem dymów. [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
 
 O ziemi wokół Czarnego Goldbeck pisze, że jest piaszczysta i zła. Wielu wieśniaków żyło więc z wypalania smoły i z bartnictwa. Zamiast uli mieli drzewa bartne w królewskim lesie. [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
@@ -518,6 +520,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1772–1773** — Pruski kataster, dwie pisownie nazwy wsi. [14](https://www.odessa3.org/collections/land/wprussia/) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
 
+**1774** — Na liście właścicieli Unruh ma Domisław, Sokola na niej nie ma. [122](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27)
+
 **1789** — Falckenwalde u Goldbecka: 22 dymy i dobra hrabiego Unruha. [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
 
 **1821** — Falkenwalde w słowniku Mützella: 200 mieszkańców. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
@@ -660,6 +664,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Wawrzyniec Gembicki** — Arcybiskup · 1617
 
 **Maciej Okiński** — Gospodarstwo sołeckie
+
+**hrabia von Unruh** — Dawny starosta · 1774
 
 **Bartelsche i Richterin** — Wdowy w katastrze · 1772–1773
 
@@ -1147,6 +1153,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) · DE  
    Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich. S. 614 (obraz 699), wykaz rolników: „Falkenwalde b. Hammerstein. Gamp – Hennecke”. — Sprawdzono na obrazie strony · XII 2026
+
+122. [Max Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preussen zur Zeit der preussischen Besitzergreifung](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) · DE  
+   Lipsk 1911, s. 16, poz. 363. Przejrzano całą listę powiatu chojnickiego z lat 1774–1776, s. 11–24. Falkenwalde w niej nie ma. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
