@@ -208,9 +208,17 @@ We wrześniu 1914 roku kanonier Emil Schalow znalazł się w wykazie strat jako
 
 W zestawieniu dla 1933 roku widnieje 419 mieszkańców, a dla 1939 roku 376. Przed końcem wojny gmina Falkenwalde należała do okręgu urzędowego Krummensee, czyli Krzemieniewo. Siedzibą sądu było Czarne. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [37](https://www.territorial.de/pommern/schlocha/gem1945.htm)
 
-### Siedem telefonów w Falkenwalde
+### Z trzech telefonów zrobiło się siedem
 
-W książce telefonicznej z 1942 roku Falkenwalde ma siedem numerów w sieci Czarnego. Telefon mieli rolnicy Friedrich Buchholz, Otto Klettke i Herbert Wiese oraz gospodarz szynku Ewald Tetzlaff. Przy Ernście Pukallu i Schützu nie podano zawodu. Siódmy numer, 236, należał do mleczarni i serowarni. W Mokrzenicy pod numerem 239 był rolnik Gustav Wernick, a nie znany z 1915 roku Zühlsdorff. [105](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
+W październiku 1914 roku były tu trzy telefony. Pod numerem 36 zgłaszała się mleczarnia parowa. Numer 158 miał C. Henneske, który żył z kapitału, a numer 22 Schütz, właściciel gospodarstwa poza wsią. Czwarty aparat, pod numerem 29, był w Mokrzenicy, u właściciela majątku Zühlsdorffa. [113](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
+
+![Cztery numery z 1914 roku](assets/tel14s.webp)
+
+Spis telefonów z października 1914 r., s. 87. Złożono cztery wiersze z listy Hammerstein. [113](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
+
+Zabudowania Schütza były wtedy osobną osadą. W leksykonie Meyersa z 1912 roku widnieją w haśle Falkenwalde jako *Ab. Schütz*. Leżały dwa kilometry od stacji w Domisławiu i mieszkały w nich 44 osoby. Telefon z 1942 roku jest pod tym samym nazwiskiem. Czy to ta sama rodzina, nie sprawdzono. [114](https://www.meyersgaz.org/place/10472033) [105](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
+
+W książce telefonicznej z 1942 roku Falkenwalde ma siedem numerów w sieci Czarnego. Telefon mieli rolnicy Friedrich Buchholz, Otto Klettke i Herbert Wiese oraz gospodarz szynku Ewald Tetzlaff. Przy Ernście Pukallu i Schützu nie podano zawodu. Siódmy numer, 236, należał do mleczarni i serowarni. W Mokrzenicy pod numerem 239 był rolnik Gustav Wernick, a nie znany z lat 1914–1915 Zühlsdorff. [105](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
 
 ## 1939–1989 · Kto mieszkał pod tym adresem?
 
@@ -469,6 +477,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914** — Hugo Kuntz rezygnuje z wyrobu sera. [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up)
 
 **IX 1914** — Emil Schalow w wykazie rannych. [85](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069260/page/n5/mode/1up)
+
+**X 1914** — Trzy telefony w Falkenwalde, jeden w Mokrzenicy. [113](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
 
 **IX 1915** — Prasa donosi o Krzyżu Żelaznym dla Kuntza. [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up)
 
@@ -1033,6 +1043,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 112. [„Molkerei-Zeitung”, Hildesheim, t. 42, styczeń 1928 r.](https://archive.org/details/molkereizeitung421unse/page/n71/mode/1up) · DE  
    S. 64, ogłoszenie 352. Ser limburski w podłużnych kawałkach i romadur, oba dwudziestoprocentowe. — Odczyt ze skanu · XII 2026
+
+113. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, październik 1914 r.](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up) · DE  
+   S. 87, sieć Hammerstein. Abonenci w Falkenwalde i Mockernitz. — Odczyt ze skanu · XII 2026
+
+114. [Meyers Orts- und Verkehrs-Lexikon des Deutschen Reichs, t. I, 1912 r., Falkenwalde](https://www.meyersgaz.org/place/10472033) · DE  
+   S. 472, znaczenie 6. Osada Schütz, 2 km od stacji Domslaff, 44 osoby. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
