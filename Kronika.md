@@ -580,11 +580,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1545** — Czarne trzyma już Jan Kościelecki. [149](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html)
 
-**3 VII 1567** — Feliks i Barbara Konarscy dostają starostwo na całe życie. [151](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html)
-
 **1565** — Piętnaście gospodarstw gburskich i powinność wożenia miodu. [1](https://czarne.pl/solectwo-sokole.html)
 
 **1565** — Sokole w starostwie hamersztyńskim według lustracji. [116](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up)
+
+**3 VII 1567** — Feliks i Barbara Konarscy dostają starostwo na całe życie. [151](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html)
 
 **1570** — Pobór od 41 łanów osiadłych i rzemieślników. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
