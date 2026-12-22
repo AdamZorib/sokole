@@ -36,6 +36,8 @@ S. 96. Po formule o pieczęci zmienia się język. Po niemiecku wydawca komentu
 
 Prawa miejskie dostało w 1395 roku Czarne. W przywileju Konrada von Jungingena kościół w Sokolu zachował rangę parafialnego. Kościół w mieście miał być jego filią. Oba obsługiwał ten sam duchowny. W dawnym słowniku geograficznym wydrukowano 1345. Wydanie dokumentów i opracowania historyczne wskazują na 1395 rok. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
 
+Tak samo zapisano to 131 lat później. Czarne straciło stary przywilej w czasie wojny i 4 lipca 1526 roku dostało od Zygmunta Starego nowy, przepisany z dawnych ksiąg. Pleban z miasta ma według niego prowadzić na zawsze kościół parafialny we wsi *Walkenwald*. Może korzystać z jego pól, dochodów i ofiar. To kościół w Sokolu ma być prawdziwą farą, a kościół w Czarnem jego filią. Czy w 1526 roku tak było naprawdę, czy tylko powtórzono dawne słowa, nie wiemy. [155](http://agadd2.home.net.pl/metrykalia/MK/0042/PL_1_4_1-042_0152.html)
+
 W Sokolu był też folwark samego zakonu. Historyk Karl Kasiske wymienia cztery takie gospodarstwa w komturii człuchowskiej i dodaje, że tutejsze działało przez pewien czas. Potem przyszła wojna. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię. W Sokolu z 49 włók pustką leżały 42. Przywilej z 1363 roku mówił o 61 włókach czynszowych. Skąd ta różnica, nie wiemy. [132](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 Po pokoju toruńskim z 1466 roku Sokole znalazło się w królewszczyznach starostwa hamersztyńskiego. W 1499 roku miał je przejąć Kasper Knut, razem z Domisławiem i Nadziejewem. Szukając nazwy wsi w zapisie z tego roku, trzeba rozpoznać ją w formie *Valkenewoll*. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37)
@@ -577,6 +579,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 II 1507** — Zygmunt Stary potwierdza prawa Knutów do Czarnego i trzech wsi. [144](http://agadd2.home.net.pl/metrykalia/MK/0023/PL_1_4_1-023_0030.html)
 
 **1526–1533** — Tuczyński i Joachim z Drahimia dostają zgody na wykup, Knutowie się utrzymują. [145](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0152.html) [146](http://agadd2.home.net.pl/metrykalia/MK/0043/PL_1_4_1-043_0112.html) [147](http://agadd2.home.net.pl/metrykalia/MK/0047/PL_1_4_1-047_0130.html) [148](http://agadd2.home.net.pl/metrykalia/MK/0048/PL_1_4_1-048_0657.html)
+
+**4 VII 1526** — Nowy przywilej Czarnego nadal nazywa kościół w Sokolu parafialnym. [155](http://agadd2.home.net.pl/metrykalia/MK/0042/PL_1_4_1-042_0152.html)
 
 **1545** — Czarne trzyma już Jan Kościelecki. [149](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html)
 
@@ -1367,6 +1371,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 154. [Sumariusz Metryki Koronnej. Seria Nowa, t. II, MK 133](http://www.agad.gov.pl/pomoce/MK_133.xml) · PL  
    Archiwum Główne Akt Dawnych. Poz. 345, k. 561v–562, Lublin, 10 maja 1593 r. Dożywocie Michała i Doroty Konarskich. W przypisie wydawcy nadanie z 3 marca 1585 r., k. 190v–191. — Streszczenie wpisu, bez oględzin rękopisu · XII 2026
+
+155. [Metryka Koronna, księga MK 42, k. 70v–72v](http://agadd2.home.net.pl/metrykalia/MK/0042/PL_1_4_1-042_0152.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Odnowiony przywilej miejski Czarnego, Gdańsk, 4 lipca 1526 r. O kościele w „Walkenwald” na k. 72. Tekst łaciński. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
