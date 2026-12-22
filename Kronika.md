@@ -64,7 +64,13 @@ Starosta Feliks Konarski odprowadził z 41 łanów po 20 groszy. Trzej krawcy w
 
 ### Co zostało po wojnach
 
-W lustracji z 1624 roku wieś można odnaleźć pod nazwą *Walkenfelt*. Czterdzieści lat później lustratorzy zobaczyli zniszczony folwark i pola leżące odłogiem. Według gminnego omówienia pozostała jedna rodzina chłopska i jeden sołtys. Drugie gospodarstwo sołeckie otrzymał Maciej Okiński, związany też z Nadziejewem. Opis stanu z 1664 roku nie pozwala ustalić daty zniszczenia każdej zagrody. [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [1](https://czarne.pl/solectwo-sokole.html)
+W lustracji z 1624 roku wieś można odnaleźć pod nazwą *Walkenfelt*. Potem przyszła wojna ze Szwecją z lat 1626–1629. 14 marca 1633 roku Władysław IV oddał starostwo hamersztyńskie na 24 lata staroście Andrzejowi Stanisławowi Sapieże. Sapieha miał osadzić w nim trzydziestu gburów, czterech zagrodników i ludzi innych zawodów. Podziału na wsie streszczenie dokumentu nie podaje. [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [134](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=164)
+
+3 października 1641 roku król zatwierdził Macieja Waleriana Okieńskiego w posiadaniu czterech włók sołeckich we wsi „Falkenwold”. Włóki były opuszczone, a Okieński kupił je od Sapiehy. Razem z nimi nabył trzy puste włóki w „Mansfeld”, najpewniej w Hansfelde, czyli w Nadziejewie. Te włóki leżały więc puste już czternaście lat przed potopem szwedzkim. [133](https://www.agad.gov.pl/inwentarze/7SumariuszMK185.pdf#page=139)
+
+W 1664 roku lustratorzy zobaczyli zniszczony folwark i pola leżące odłogiem. Według gminnego omówienia pozostała jedna rodzina chłopska i jeden sołtys. Drugie gospodarstwo sołeckie otrzymał Maciej Okiński, związany też z Nadziejewem. To najpewniej ten sam człowiek co Okieński z 1641 roku. Opis stanu z 1664 roku nie pozwala ustalić daty zniszczenia każdej zagrody. Rękopis tej lustracji opisano w katalogu z 1917 roku, ale sami go nie czytaliśmy. [1](https://czarne.pl/solectwo-sokole.html) [137](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n222/mode/1up)
+
+W 1646 roku, po śmierci Sapiehy, starostwo dostał dożywotnio Michał Karol Radziwiłł. Według streszczenia miał dbać o lasy i granice i nie uciskać poddanych. W rejestrze podatkowym z 1682 roku Ernst Bahr znalazł Falkenwalde obok wsi szlacheckich. Uznał, że wieś była wtedy zapewne nadana komuś z łaski króla. Nazwiska nie podał. [135](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141) [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up)
 
 ## 1617–1824 · Co drugą niedzielę z Czarnego
 
@@ -72,7 +78,7 @@ Na obrazie w ołtarzu po bokach ukrzyżowanego Chrystusa stali Matka Boska Bole
 
 ### Cztery funty wosku na Trzech Króli
 
-Do świadczeń miasta należały trzy guldeny i cztery funty wosku rocznie. W 1617 roku arcybiskup Wawrzyniec Gembicki podporządkował kościół w Sokolu parafii w Czarnem. Duchowny z miasta odprawiał tu nabożeństwo zwykle co drugą niedzielę. Odwróciła się zależność opisana w przywileju miejskim. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde)
+Do świadczeń miasta należały trzy guldeny i cztery funty wosku rocznie. W 1617 roku arcybiskup Wawrzyniec Gembicki podporządkował kościół w Sokolu parafii w Czarnem. Zaliczył go też do nowego dekanatu czarneńskiego. [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up) Duchowny z miasta odprawiał tu nabożeństwo zwykle co drugą niedzielę. Odwróciła się zależność opisana w przywileju miejskim. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde)
 
 Max Toeppen wymienił w 1858 roku Sokole wśród czterech dawnych filii katolickiej parafii w Czarnem. Pozostałe to Nadziejewo, Domisław i Łoża. Dodał, że w wykazie z 1854 roku zostało z nich tylko Nadziejewo. [117](https://archive.org/details/bub_gb_rNvgBI0ualUC/page/n381/mode/1up)
 
@@ -544,7 +550,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1617** — Kościół w Sokolu podporządkowany parafii w Czarnem. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
 
+**14 III 1633** — Sapieha dostaje starostwo na 24 lata i ma osadzić trzydziestu gburów. [134](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=164)
+
+**3 X 1641** — Maciej Walerian Okieński zatwierdzony na czterech pustych włókach sołeckich. [133](https://www.agad.gov.pl/inwentarze/7SumariuszMK185.pdf#page=139)
+
+**1646** — Starostwo hamersztyńskie przechodzi na Michała Karola Radziwiłła. [135](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141)
+
 **1664** — Lustratorzy odnotowują zniszczony folwark. [1](https://czarne.pl/solectwo-sokole.html)
+
+**1682** — Falkenwalde w rejestrze podatkowym obok wsi szlacheckich. [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up)
 
 **1727** — Martin George Dittmar z Sokola obywatelem Gdańska. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up)
 
@@ -1235,6 +1249,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 132. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
    Elbing 1937. S. 46, Falkenwalde w 1437 roku. S. 19 i 28, folwark zakonny. Autor nie podaje sygnatury protokołu z 1437 roku. — Odczyt ze skanu · XII 2026
+
+133. [Wojciech Krawczuk, Sumariusz Metryki Koronnej, MK 185](https://www.agad.gov.pl/inwentarze/7SumariuszMK185.pdf#page=139) · PL  
+   Archiwum Główne Akt Dawnych. Pozycja 553/2825, k. 416–416v, Warszawa, 3 października, rok 1641 uzupełniony przez wydawcę. PDF s. 139. Grunty Macieja Waleriana Okieńskiego. — Streszczenie wpisu, bez oględzin rękopisu · XII 2026
+
+134. [Wojciech Krawczuk, Sumariusz Metryki Koronnej, MK 180](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=164) · PL  
+   Archiwum Główne Akt Dawnych. Pozycja 634, k. 431–432, dokument z 14 III 1633 wpisany do księgi w 1635 roku, PDF s. 164. Starostwo hamersztyńskie dla Andrzeja Stanisława Sapiehy. — Streszczenie wpisu, bez oględzin rękopisu · XII 2026
+
+135. [Janusz S. Dąbrowski, Sumariusz Metryki Koronnej, MK 189](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141) · PL  
+   Archiwum Główne Akt Dawnych. Pozycja 450/4415, k. 405v–406v, rok 1646, bez dnia i miesiąca. PDF s. 141. Starostwo hamersztyńskie dla Michała Karola Radziwiłła. — Streszczenie wpisu, bez oględzin rękopisu · XII 2026
+
+136. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens, s. 101 i 157–158](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up) · DE  
+   „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938. S. 101: Falkenwalde w rejestrze podatkowym z 1682 roku. S. 157–158: dekanat czarneński w 1617 roku i parafie w 1653 roku. Samych rejestrów i wizytacji nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+137. [Die Handschriften des Finanzarchivs zu Warschau, 1917](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n222/mode/1up) · DE  
+   Katalog rękopisów dawnego skarbu koronnego, s. 171 i 174. Lustracja z 1664 roku: starostwo hamersztyńskie od k. 564. Lustracja z 1765 roku: od k. 92. Rękopisów nie oglądaliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
