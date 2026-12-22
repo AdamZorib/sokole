@@ -46,6 +46,22 @@ Kto brał wtedy dochody ze wsi? Mówią o tym krótkie wpisy w Metryce Koronne
 
 Knutowie mogli te dobra stracić. W lutym 1503 roku zgodę na ich wykupienie dostał Piotr Górski, dzierżawca Człuchowa. Najpewniej jej nie wykorzystał, bo 9 grudnia 1504 roku Kasper nadal trzymał miasto i trzy wsie. Król dopisał mu na nich 100 florenów węgierskich za wierną służbę. [131](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
+23 lutego 1507 roku w Krakowie nowy król, Zygmunt Stary, potwierdził Knutom ich prawa. Przepisany przy tej okazji dokument z 1502 roku zawiera ważny warunek. Miasto i wsie mógł wykupić tylko sam król, własnymi pieniędzmi i razem z zamkiem w Człuchowie. Sokole zapisano w księdze jako *Valkemvolth*. [144](http://agadd2.home.net.pl/metrykalia/MK/0023/PL_1_4_1-023_0030.html)
+
+![Trzy wsie Knutów w 1507 roku](assets/mk1507.webp)
+
+Po słowach „Item Byalborgk” stoją kolejno Domisław, Sokole i Nadziejewo: „domislaw, valkemvolth et hannusfelth”. Metryka Koronna, księga 23, s. 25. [144](http://agadd2.home.net.pl/metrykalia/MK/0023/PL_1_4_1-023_0030.html)
+
+Chętnych mimo to nie brakowało. 30 czerwca 1526 roku król pozwolił wykupić Czarne z należącymi do niego wsiami Maciejowi Tuczyńskiemu, staroście wałeckiemu. Miasto trzymali wtedy Piotr Knut, jego syn Paweł i bratanek Andrzej. [145](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0152.html) Do wykupu najpewniej nie doszło. Już we wrześniu 1527 roku król zostawił dobra Andrzejowi i Pawłowi na całe życie. [146](http://agadd2.home.net.pl/metrykalia/MK/0043/PL_1_4_1-043_0112.html) W 1531 roku chciał je jednak odebrać. Wezwał Knutów z dokumentami i ustąpił dopiero po ich prośbach. [147](http://agadd2.home.net.pl/metrykalia/MK/0047/PL_1_4_1-047_0130.html) W marcu 1533 roku zgodę na wykup miasta dostał Joachim, starosta drahimski. [148](http://agadd2.home.net.pl/metrykalia/MK/0048/PL_1_4_1-048_0657.html) Wsi w tych czterech wpisach nie wymieniono z nazwy.
+
+W 1545 roku Knutów już tu nie było. Czarne trzymał Jan Kościelecki, wojewoda łęczycki i starosta człuchowski. Zygmunt Stary pozwolił wykupić je od niego własnemu synowi, Zygmuntowi Augustowi. W marcu 1546 roku Janusz Kościelecki oddał królowi stare zapisy długów na dobrach człuchowskich. Na długiej liście wsi Sokole nosi nazwę *Valquolt*, a stronę dalej *Walquot*. [149](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html)
+
+### Konarscy na starostwie
+
+Następny był Feliks Konarski. Zygmunt August oddał mu Czarne i Biały Bór prawem lennym, za służbę na dworze. W 1557 roku zgodził się, by Konarski zabezpieczył na tych dobrach posag żony, Barbary z Zelisławia. [150](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) [151](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) Później ustawy unieważniły takie darowizny. 3 lipca 1567 roku król dał więc małżonkom te same starostwa z wsiami na całe życie. Mieli co roku oddawać czwartą część dochodów, czyli kwartę. [151](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) To ten sam Konarski, który w 1570 roku rozliczał podatek z Sokola.
+
+Osobna zagadka pochodzi z czerwca 1526 roku. Król potwierdził wtedy szlachcicom Michałowi Copmanowi i Pawłowi Helwigowi siedem łanów we wsi *Falckenwole* w powiecie człuchowskim. Nazwa pasuje do Sokola. Wpis nie wspomina jednak o Czarnem ani o królewskiej własności, a tych nazwisk nie znamy z innych zapisów o wsi. Pewności więc nie mamy. [152](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0096.html)
+
 ## 1565–1664 · Miód do Gdańska, czynsz do zamku
 
 W 1565 roku sołtysi mieli wozić miód do Gdańska. Karczmarzowi przydzielono do uprawy trzy morgi ziemi z folwarku. W opisie lustracji pojawia się piętnaście gospodarstw gburskich. Gbur był gospodarzem rolnym. Liczba gospodarzy nie mówi, ile osób siadało w ich domach do stołu. [1](https://czarne.pl/solectwo-sokole.html)
@@ -553,6 +569,14 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 VI 1502** — Sokole w dożywociu Kaspra i Piotra Knutów. [131](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
 **9 XII 1504** — Król dopisuje Knutowi 100 florenów na mieście i trzech wsiach. [131](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+
+**23 II 1507** — Zygmunt Stary potwierdza prawa Knutów do Czarnego i trzech wsi. [144](http://agadd2.home.net.pl/metrykalia/MK/0023/PL_1_4_1-023_0030.html)
+
+**1526–1533** — Tuczyński i Joachim z Drahimia dostają zgody na wykup, Knutowie się utrzymują. [145](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0152.html) [146](http://agadd2.home.net.pl/metrykalia/MK/0043/PL_1_4_1-043_0112.html) [147](http://agadd2.home.net.pl/metrykalia/MK/0047/PL_1_4_1-047_0130.html) [148](http://agadd2.home.net.pl/metrykalia/MK/0048/PL_1_4_1-048_0657.html)
+
+**1545** — Czarne trzyma już Jan Kościelecki. [149](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html)
+
+**3 VII 1567** — Feliks i Barbara Konarscy dostają starostwo na całe życie. [151](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html)
 
 **1565** — Piętnaście gospodarstw gburskich i powinność wożenia miodu. [1](https://czarne.pl/solectwo-sokole.html)
 
@@ -1302,6 +1326,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 143. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego rejencji w Marienwerder, 1838, nr 40](https://archive.org/details/pbc.gda.pl.Nr_040_1_73764/page/n3/mode/1up) · DE  
    S. 318–319, „Oeffentliches Aufgebot”, poz. 2: Falkenwalde, powiat Schlochau, komisarz Märtins. Sprawa: „Gemeinheitsaufhebung”. — Odczyt ze skanu · XII 2026
+
+144. [Metryka Koronna, księga MK 23, s. 24–25](http://agadd2.home.net.pl/metrykalia/MK/0023/PL_1_4_1-023_0030.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Zygmunt Stary potwierdza prawa Kaspra i Piotra Knutów, Kraków, 23 lutego 1507 r. Tekst łaciński. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 4, poz. 32. — Odczyt ze skanu · XII 2026
+
+145. [Metryka Koronna, księga MK 40, s. 142–143](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0152.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Zgoda na wykup Czarnego z wsiami dla Macieja Tuczyńskiego, Gdańsk, 30 czerwca 1526 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+146. [Metryka Koronna, księga MK 43, s. 107–108](http://agadd2.home.net.pl/metrykalia/MK/0043/PL_1_4_1-043_0112.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Dożywocie Andrzeja i Pawła Knutów na Czarnem i Białym Borze, Kraków, wrzesień 1527 r. (data za streszczeniem). Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+147. [Metryka Koronna, księga MK 47, k. 64–64v](http://agadd2.home.net.pl/metrykalia/MK/0047/PL_1_4_1-047_0130.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Knutowie zostają przy dobrach hamersztyńskich, Kraków, 18 października 1531 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+148. [Metryka Koronna, księga MK 48, s. 689–690](http://agadd2.home.net.pl/metrykalia/MK/0048/PL_1_4_1-048_0657.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Zgoda na wykup Czarnego dla Joachima, starosty drahimskiego, Kraków, 6 marca 1533 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+149. [Metryka Koronna, księga MK 70, s. 108a–109 i 413–415a](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Zgoda na wykup Czarnego i Białego Boru dla Zygmunta Augusta, 26 czerwca 1545 r. Zwrot zapisów na dobrach człuchowskich przez Janusza Kościeleckiego, 1 marca 1546 r. Teksty łacińskie. — Odczyt ze skanu · XII 2026
+
+150. [Metryka Koronna, księga MK 89, k. 386–386v](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Zapis posagu Barbary, żony Feliksa Konarskiego, na dobrach hamersztyńskich, Wilno, 9 czerwca 1557 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+151. [Metryka Koronna, księga MK 100, k. 368v–369](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Starostwa hamersztyńskie i białoborskie w dożywociu Feliksa Konarskiego i jego żony, Knyszyn, 3 lipca 1567 r. (data za streszczeniem). Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+152. [Metryka Koronna, księga MK 40, s. 87](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0096.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Siedem łanów w „Falckenwole” dla Michała Copmana i Pawła Helwiga, Gdańsk, 21 czerwca 1526 r. Tekst łaciński. Drukowane streszczenie, cz. 4, poz. 14627, podaje imię Nicolaus, w księdze stoi Michael. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
