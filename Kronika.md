@@ -146,6 +146,8 @@ S. 159. Odszukaj 25 na końcu wiersza i przeczytaj liczby od lewej. Obok siebie
 
 Według gminy już w 1750 roku dzieci uczyły się w chacie pod strzechą. Pierwszym nauczycielem, którego znamy z nazwiska, jest Michael Friedrich Buth. Skończył seminarium i 25 marca 1837 roku dostał w Falkenwalde posadę na trzy lata. [99](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n377/mode/1up) W drukowanym spisie z 1887 roku spotykamy nauczyciela Karla Gehrkego, urodzonego 6 września 1856 roku. Do jednoklasowej szkoły ewangelickiej uczęszczało 64 dzieci. [1](https://czarne.pl/solectwo-sokole.html) [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
 
+Między Buthem a Gehrkem uczył tu Orthmann. W styczniu 1857 roku rejencja wpisała go na listę ewangelickich nauczycieli, którzy mogli przygotowywać chłopców do seminarium nauczycielskiego. Imienia lista nie podaje. W pobliskim Sierpowie uczył wtedy Samuel Orthmann. Czy byli spokrewnieni, nie wiemy. [129](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
+
 ![Nauczyciel Karl Gehrke](assets/pom132.jpg)
 
 B. Pompecki, s. 124, pozycja 17. Po nazwie wsi typ szkoły, liczba nauczycieli i uczniów. W ostatnich dwóch liniach dane nauczyciela. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
@@ -549,6 +551,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1841** — Livonius w imieniu dworu w Czarnem spiera się o pastwisko. [125](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up)
 
 **1845** — Leksykon Huhna: 35 domów i 279 mieszkańców. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up)
+
+**I 1857** — Nauczyciel Orthmann przygotowuje kandydatów do seminarium. [129](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
 
 **IX 1877** — Wieś na stałe włączona do parafii ewangelickiej w Czarnem. [93](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
 
@@ -1201,6 +1205,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 6 IX 1952 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up) · PL  
    Uchwała Prezydium PRN w Człuchowie z sierpnia 1952 r. o obwodach głosowania, obwód 18, gmina Cierznie. — Odczyt ze skanu · XII 2026
+
+129. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1857](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up) · DE  
+   S. 22–23, wykaz ze stycznia 1857 roku: ewangeliccy nauczyciele, którzy mogą przygotowywać kandydatów do seminarium. Nr 24: „Orthmann in Falkenwalde”, razem z Haßem z Hammerstein. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

@@ -4,7 +4,7 @@ Kronika wsi w gminie Czarne, powiat człuchowski. Wydanie z 21 grudnia 2026 r.
 
 ## Czytanie
 
-Po rozpakowaniu otwórz `index.html`. Liczba pozycji bibliograficznych wynosi 128. Kronika zawiera reprodukcje w czytelni (36), mapę z punktami i niemieckie streszczenie. Wybierz przypis, żeby przejść do opisu źródła. Przy powiększaniu skanu można sprawdzić, co znajduje się w sąsiednich wierszach.
+Po rozpakowaniu otwórz `index.html`. Liczba pozycji bibliograficznych wynosi 129. Kronika zawiera reprodukcje w czytelni (36), mapę z punktami i niemieckie streszczenie. Wybierz przypis, żeby przejść do opisu źródła. Przy powiększaniu skanu można sprawdzić, co znajduje się w sąsiednich wierszach.
 
 Osobną opowieść „Dwie drogi wokół stawu” otwiera plik `opowiesc.html`. Prolog, 33 rozdziały i epilog liczą łącznie 6470 słów. Przy tempie 200 słów na minutę lektura zajmuje 32 min. To wydanie tekstowe bez nagrania audio.
 
