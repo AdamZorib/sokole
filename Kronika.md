@@ -102,6 +102,8 @@ Goldbeck, część opisowa, s. 77, punkt 5. Falkenwalde na przełomie czwartego 
 
 W słowniku miejscowości Mützella z 1821 roku *Falkenwalde* jest już wsią szlachecką, należącą do dóbr zamkowych Hammerstein. Zapisano 200 mieszkańców. Parafia i poczta były w Czarnem. Tę samą okrągłą liczbę słownik podaje przy Nadziejewie, może więc być przybliżona. Dymów w nim nie ma, dlatego nie da się go porównać z Goldbeckiem. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
 
+Leksykon Niemiec Eugena Huhna, w tomie z 1845 roku, podaje dla Falkenwalde 35 domów i 279 mieszkańców. Wieś należała do parafii w Czarnem. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up)
+
 ![Falkenwalde, 200 mieszkańców](assets/mutzell-f.webp)
 
 Mützell, t. 1, s. 360. Pozycja 136. Kolejno: rodzaj, powiat, dobra, parafia, mieszkańcy, poczta. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
@@ -118,7 +120,7 @@ E. Jacobson, s. 130. Po nazwie Falkenwalde określenie Dorf, czyli wieś. Dalej 
 
 S. 131. Po powierzchni w morgach widać kolejno 78, 32 i 271. Pierwsze dwie liczby dotyczą budynków, trzecia mieszkańców. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
-Dziesięć lat wcześniej było ich więcej. Księga adresowa z 1858 roku podaje dla Falkenwalde 322 osoby, a dla folwarku Mokernitz 43. Wieś i folwark należały do dóbr Hammerstein. Nie wiadomo, czy ludzi rzeczywiście ubyło. Obie książki mogły inaczej wyznaczać granice wsi. [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
+Dziesięć lat wcześniej było ich więcej. Księga adresowa z 1858 roku podaje dla Falkenwalde 322 osoby, a dla folwarku Mokernitz 43. Wieś należała do dóbr Hammerstein. O folwarku książka mówi dwie różne rzeczy: w spisie miejscowości przypisuje go do Hammersteinu, a w opisie miasta zalicza do dawnych folwarków miejskich. Nie wiadomo, czy ludzi rzeczywiście ubyło. Obie książki mogły inaczej wyznaczać granice wsi. [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
 Ewangelicy z Sokola długo chodzili do kościoła w Czarnem jako goście, na podstawie dokumentu z 12 listopada 1816 roku. Dopiero we wrześniu 1877 roku urzędowa gazeta ogłosiła, że wieś na stałe włączono do tamtejszej parafii. Tak samo potraktowano kilkanaście innych miejscowości. [93](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
 
@@ -530,6 +532,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 III 1837** — Michael Friedrich Buth obejmuje szkołę na trzy lata. [99](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n377/mode/1up)
 
+**1845** — Leksykon Huhna: 35 domów i 279 mieszkańców. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up)
+
 **IX 1877** — Wieś na stałe włączona do parafii ewangelickiej w Czarnem. [93](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
 
 **IV 1885** — Pożar niszczy gospodarstwo Retzlaffa. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331254/page/n1/mode/1up)
@@ -637,6 +641,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1821 | 200 | Rok wydania słownika. Wieś, liczba być może przybliżona. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up) |
+| 1845 | 279 | Rok wydania leksykonu Huhna. Wieś, 35 domów. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up) |
 | 1858 | 322 | Rok wydania księgi adresowej. Wieś bez folwarku Mokernitz. [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
 | 1868 | 271 | Rok wydania informatora. Wieś, 32 budynki mieszkalne. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1885 | 364 | Spis 1 grudnia, 42 budynki mieszkalne, 1934 ha. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
@@ -1065,7 +1070,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 8. Gminne dożynki w Bińczu, stoisko Sokola i zawody sportowe. — Tekst cyfrowy · XII 2026
 
 92. [Statistisch-topographisches Adreß-Handbuch von Westpreußen, 1858 r.](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) · DE  
-   S. 197. Falkenwalde, wieś, 322 osoby, należy do dóbr Hammerstein. Na s. 199 folwark Mokernitz z 43 osobami. — Odczyt ze skanu · XII 2026
+   S. 197. Falkenwalde, wieś, 322 osoby, należy do dóbr Hammerstein. Na s. 199 folwark Mokernitz z 43 osobami, „zu Hammerstein”. Na s. 198 Mockernitz wśród dawnych folwarków miejskich. — Odczyt ze skanu · XII 2026
 
 93. [Amtsblatt, Marienwerder, nr 39, 26 IX 1877 r.](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up) · DE  
    Obraz 1, pkt 10. Dokument o ostatecznym włączeniu Falkenwalde do parafii ewangelickiej w Czarnem. — Odczyt ze skanu · XII 2026
@@ -1156,6 +1161,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [Max Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preussen zur Zeit der preussischen Besitzergreifung](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) · DE  
    Lipsk 1911, s. 16, poz. 363. Przejrzano całą listę powiatu chojnickiego z lat 1774–1776, s. 11–24. Falkenwalde w niej nie ma. — Odczyt ze skanu · XII 2026
+
+123. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 2](https://archive.org/details/11121973bsb/page/n242/mode/1up) · DE  
+   Hildburghausen 1845, s. 227. „Falkenwalde”, powiat Schlochau, wieś w parafii Hammerstein, 35 domów i 279 mieszkańców. Na tej samej stronie pięć innych miejscowości o tej nazwie. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
