@@ -468,6 +468,8 @@ Po podziękowaniach Dominas przypomniała rocznicę wybuchu wojny. Zaczęto śpi
 
 W marcu 1947 roku na liście zakładów przechodzących na własność państwa znalazła się mleczarnia z Falkenwalde. Polską nazwę wsi podano jako Sokola Dąbrowa. W rubryce właściciela jest kreska. Gminę zapisano jako Piotrowice, bo tak przetłumaczono niemieckie Peterswalde, czyli Cierznie. Czy mleczarnia wtedy pracowała, wykaz nie mówi. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
 
+W maju 1951 roku wagi i odważniki z gminy Cierznie miano sprawdzać w Lędyczku, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych lub areszt do sześciu tygodni. [189](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+
 29 listopada 1951 roku Brązowy Krzyż Zasługi dostał Franciszek Żal, sołtys Sokola. Nazwisko jest na liście odznaczonych w „Trybunie Ludu”. Krzyże przyznano „za patriotyczną postawę i wzorowe wykonanie obowiązków wobec państwa ludowego”. Czym dokładnie zasłużył się sołtys, gazeta nie pisze. [184](https://archive.org/details/pbc.gda.pl.Nr_334_97306/page/n0/mode/1up)
 
 Przed wyborami do Sejmu w 1952 roku mieszkańcom Sokola wyznaczono lokal w Cierzniach, w siedzibie gminnej rady. Jeden obwód obejmował całą gminę. [128](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
@@ -515,6 +517,8 @@ Do gminy Szczecinek przechodził wskazany w rozporządzeniu południowo-zachodn
 Dziennik Ustaw, 1953 r., s. 312. Porównaj punkty 3 i 4 po lewej stronie. [73](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
 
 ### Magazynier z mieszkaniem
+
+Obok gospodarstw państwowych działała w Sokolu spółdzielnia produkcyjna „Wola Ludu”, w której ziemię uprawiano wspólnie. W marcu 1957 roku ogłoszono, że ogólne zebranie członków uchwaliło jej rozwiązanie i likwidację. Kiedy powstała, nie wiemy. [187](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912/page/n1/mode/1up)
 
 W 1968 roku Państwowe Gospodarstwo Rolne Sokole I szukało magazyniera. Wymagało ukończenia przynajmniej szkoły podstawowej, dobrej opinii i kilkuletniego doświadczenia. Kandydat mógł liczyć na mieszkanie dla rodziny. W ogłoszeniu podkreślono dostępność szkoły, przedszkola i autobusu PKS. Jako adres do korespondencji wystarczała poczta Czarne. [46](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6)
 
@@ -812,6 +816,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1954** — Sokole przechodzi do gromady Sierpowo. [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
+**20 III 1957** — Ogłoszenie o rozwiązaniu spółdzielni „Wola Ludu”. [187](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912/page/n1/mode/1up)
+
+**1 I 1960** — Urząd stanu cywilnego dla gromady w Czarnem. [188](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up)
+
 **31 XII 1966** — PGR Sokole I i Sokole III w spisie dróg zakładowych. [138](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
 
 **1968** — PGR Sokole I daje pracę z mieszkaniem. [46](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6)
@@ -981,6 +989,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 ### Gdzie szukać śladów rodziny?
 
 W katalogach zacznij od *Falkenwalde, Kreis Schlochau*. Sprawdź też *Falckenwalde* i *Valkenwalde*. Nazwa Hammerstein prowadzi do Czarnego, a Krummensee do okręgu w Krzemieniewie. Według spisu z 1910 roku obie parafie i urząd stanu cywilnego mieściły się w Czarnem. [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [37](https://www.territorial.de/pommern/schlocha/gem1945.htm)
+
+Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Sierpowo, do której należało Sokole, miał zapisywać urząd stanu cywilnego w Czarnem. Księgi były wspólne dla miasta i dwóch gromad, Wyczechy i Sierpowo, bez podziału na gromady. [188](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Kto szuka dawnych właścicieli ziemi, może też zapytać o ewidencję gruntów. W sierpniu 1969 roku ogłoszono, że założono ją dla gromady Sierpowo. [190](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
 Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
 
@@ -1613,6 +1623,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 186. [Główny Urząd Statystyczny, ludność w miejscowościach statystycznych, spisy z 1988, 2002 i 2021 r.](https://bdl.stat.gov.pl/bdl/start) · PL  
    Bank Danych Lokalnych, tematy P2883, P2867 i P4182, Sokole, identyfikator 0742664: 158 osób w 1988 r., 142 w 2002 r. i 173 w 2021 r. Bank podaje pierwszą liczbę pod rokiem 1998, bo spis z 1988 r. przeliczono na podział terytorialny z 1 I 1998 r. Kijno bank podaje osobno. Odczytano przez interfejs programistyczny banku. — Sprawdzono ze źródłem · XII 2026
+
+187. [Dziennik Urzędowy WRN w Koszalinie, nr 1 z 20 III 1957 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912/page/n1/mode/1up) · PL  
+   Poz. 3, s. 2, lp. 47. Ogłoszenie komisji likwidacyjnych o rozwiązaniu spółdzielni produkcyjnych: „RZS im. Wola Ludu”, Sokole, powiat człuchowski. — Odczyt ze skanu · XII 2026
+
+188. [Dziennik Urzędowy WRN w Koszalinie, nr 12 z 31 XII 1959 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) · PL  
+   Poz. 60, uchwała nr XXXI/334 z 31 XII 1959 r. o rejonowych urzędach stanu cywilnego, § 3 pkt 2, § 17 i § 21. Czarne z gromadami Wyczechy i Sierpowo. — Odczyt ze skanu · XII 2026
+
+189. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 25 V 1951 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up) · PL  
+   Poz. 13, s. 3–4. Plan sprawdzania narzędzi mierniczych w powiecie człuchowskim, pkt 3, gmina Cierznie. — Odczyt ze skanu · XII 2026
+
+190. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 5 IX 1969 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up) · PL  
+   Poz. 91, s. 2. Obwieszczenie z 25 VIII 1969 r. o założeniu ewidencji gruntów, wśród jednostek gromady Sierpowo i Wyczechy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
