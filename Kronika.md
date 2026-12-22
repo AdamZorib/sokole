@@ -98,7 +98,9 @@ W 1646 roku, po śmierci Sapiehy, starostwo dostał dożywotnio Michał Karol R
 
 ### Sołectwo dla Więckowskich
 
-O sołectwie słychać znowu prawie sto lat później, w rejestrach królewskiej kancelarii. 28 października 1758 roku król nadał je Janowi Schultzowi. Było wolne po śmierci Jana Paszkowskiego i obciążone długami. Pisarz nazwał Schultza „uczciwym”, a tak pisano o ludziach spoza szlachty. Już 14 listopada kancelaria zapisała zgodę na odstąpienie sołectwa. Komu miał je oddać Schultz, wpis nie mówi. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm)
+O sołectwie słychać znowu w rejestrach królewskiej kancelarii. 22 grudnia 1731 roku król potwierdził przywilej na sołectwo we wsi „Falkenwalde” w starostwie hamersztyńskim. Potwierdził też umowę, którą spisali między sobą Fryderyk i Jerzy Schulzowie. Pisarz nazwał ich „uczciwymi”. Czego dotyczyła umowa, wpis nie mówi. [175](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2022/pages/PL_1_4_3-22_0101v.htm)
+
+28 października 1758 roku król nadał sołectwo Janowi Schultzowi. Mógł być krewnym tamtych Schulzów, ale nazwisko było częste i dowodu nie mamy. Sołectwo było wolne po śmierci Jana Paszkowskiego i obciążone długami. Pisarz nazwał Schultza „uczciwym”, a tak pisano o ludziach spoza szlachty. Już 14 listopada kancelaria zapisała zgodę na odstąpienie sołectwa. Komu miał je oddać Schultz, wpis nie mówi. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm)
 
 18 lutego 1766 roku król potwierdził przywilej na sołectwo we wsi „Falckenwalde”. Dla kogo, nie zapisano. 11 października 1767 roku wpisano dwie zgody naraz. Sołectwo miał przejąć Krzysztof Więckowski, a siedem włók lemańskich, czyli trzymanych prawem lennym, Jan Więckowski. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
 
@@ -108,7 +110,7 @@ Początek wpisu z 11 października 1767 roku. W drugim wierszu nazwa wsi „Fa
 
 Oba prawa odstępowały trzy kobiety z rodu Weyherów. Zofia Konstancja była wdową po Krzysztofie Somnitzu, podkomorzym księstwa pomorskiego. Franciszka Albertyna była żoną Franciszka Somnitza, starosty lęborskiego i bytowskiego. Małgorzata Weronika nie miała męża. Pisarz nazwał je spadkobierczyniami zmarłego Weyhera, starosty hamersztyńskiego. Starosta miał więc najpewniej w Sokolu także sołectwo i te siedem włók. Może odstąpił mu je Schultz, ale to tylko domysł. Czy Więckowscy tu zamieszkali, nie wiemy. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
 
-Starostą był wtedy Kazimierz Raczyński. Starostwo nadano mu 14 grudnia 1764 roku, po śmierci Weyhera. Był to najpewniej Franciszek Weyher, zapisany jako starosta w 1757, 1758 i 1762 roku. W listopadzie 1762 roku dostał stopień generała lejtnanta wojsk koronnych. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) Raczyński na początku 1768 roku dostał zgodę, żeby odstąpić starostwo Aleksandrowi Unruhowi. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [172](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
+Starostą był wtedy Kazimierz Raczyński. Starostwo nadano mu 14 grudnia 1764 roku, po śmierci Weyhera. Był to najpewniej Franciszek Weyher, zapisany jako starosta w 1757, 1758 i 1762 roku. Starosta tego samego imienia i nazwiska był tu już w 1726 roku. Czy to jeden człowiek, nie wiemy. [176](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2021/pages/PL_1_4_3-21_0073.htm) W listopadzie 1762 roku Franciszek Weyher dostał stopień generała lejtnanta wojsk koronnych. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) Raczyński na początku 1768 roku dostał zgodę, żeby odstąpić starostwo Aleksandrowi Unruhowi. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [172](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
 
 ## 1617–1824 · Co drugą niedzielę z Czarnego
 
@@ -672,6 +674,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1727** — Martin George Dittmar z Sokola obywatelem Gdańska. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up)
 
+**22 XII 1731** — Król potwierdza przywilej na sołectwo i umowę Schulzów. [175](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2022/pages/PL_1_4_3-22_0101v.htm)
+
 **28 X 1758** — Sołectwo w Sokolu dla Jana Schultza, po Janie Paszkowskim. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm)
 
 **18 II 1766** — Król potwierdza przywilej na sołectwo w Falckenwalde. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
@@ -869,6 +873,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Wawrzyniec Gembicki** — Arcybiskup · 1617
 
 **Maciej Okiński** — Gospodarstwo sołeckie
+
+**Fryderyk i Jerzy Schulzowie** — Umowa o sołectwo · 1731
 
 **Jan Paszkowski** — Sołtys · zm. przed 1758
 
@@ -1527,6 +1533,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 174. [Metryka Koronna, Sigillata 29, lata 1757–1763](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. S. 108, 28 X 1758, sołectwo w Sokolu dla Jana Schultza. S. 112, 14 XI 1758, zgoda na odstąpienie sołectwa. S. 21 i 344, 21 III 1757 i 29 XI 1762, Franciszek Weyher starostą hamersztyńskim. — Odczyt ze skanu · XII 2026
+
+175. [Metryka Koronna, Sigillata 22, lata 1728–1732](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2022/pages/PL_1_4_3-22_0101v.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. K. 101v, dawna s. 154, 22 XII 1731, sołectwo w Sokolu, umowa Fryderyka i Jerzego Schulzów. — Odczyt ze skanu · XII 2026
+
+176. [Metryka Koronna, Sigillata 21, lata 1724–1728](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2021/pages/PL_1_4_3-21_0073.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. S. 47, XI 1725, Weyher starostą hamersztyńskim. S. 73, 11 IV 1726, zgoda dla Franciszka Weyhera na odstąpienie starostwa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
