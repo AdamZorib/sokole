@@ -36,7 +36,15 @@ S. 96. Po formule o pieczęci zmienia się język. Po niemiecku wydawca komentu
 
 Prawa miejskie dostało w 1395 roku Czarne. W przywileju Konrada von Jungingena kościół w Sokolu zachował rangę parafialnego. Kościół w mieście miał być jego filią. Oba obsługiwał ten sam duchowny. W dawnym słowniku geograficznym wydrukowano 1345. Wydanie dokumentów i opracowania historyczne wskazują na 1395 rok. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
 
-Po pokoju toruńskim z 1466 roku Sokole znalazło się w królewszczyznach starostwa hamersztyńskiego. W 1499 roku wśród wsi wydzierżawionych dożywotnio Kasprowi Knutowi były również Domisław i Nadziejewo. Szukając nazwy wsi w zapisie z tego roku, trzeba rozpoznać ją w formie *Valkenewoll*. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37)
+W Sokolu był też folwark samego zakonu. Historyk Karl Kasiske wymienia cztery takie gospodarstwa w komturii człuchowskiej i dodaje, że tutejsze działało przez pewien czas. Potem przyszła wojna. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię. W Sokolu z 49 włók pustką leżały 42. Przywilej z 1363 roku mówił o 61 włókach czynszowych. Skąd ta różnica, nie wiemy. [132](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+Po pokoju toruńskim z 1466 roku Sokole znalazło się w królewszczyznach starostwa hamersztyńskiego. W 1499 roku miał je przejąć Kasper Knut, razem z Domisławiem i Nadziejewem. Szukając nazwy wsi w zapisie z tego roku, trzeba rozpoznać ją w formie *Valkenewoll*. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37)
+
+Kto brał wtedy dochody ze wsi? Mówią o tym krótkie wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. W 1484 roku Kazimierz Jagiellończyk zapisał 200 florenów na Czarnem Jerzemu Tworkowskiemu. [130](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
+
+3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić z rąk Tworkowskiego miasto i trzy wsie: Sokole, Domisław i Nadziejewo. 15 czerwca 1502 roku król Aleksander oddał te dobra Kasprowi i jego bratu Piotrowi na całe życie, razem z Białym Borem. Wstawił się za nimi kardynał Fryderyk, brat króla. W opracowaniach gminy dożywocie nosi datę 1499. Według tych wpisów była to dopiero zgoda na wykup. W zapisie z 1502 roku Sokole nazywa się *Walkemwolth*. [130](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [131](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+
+Knutowie mogli te dobra stracić. W lutym 1503 roku zgodę na ich wykupienie dostał Piotr Górski, dzierżawca Człuchowa. Najpewniej jej nie wykorzystał, bo 9 grudnia 1504 roku Kasper nadal trzymał miasto i trzy wsie. Król dopisał mu na nich 100 florenów węgierskich za wierną służbę. [131](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
 ## 1565–1664 · Miód do Gdańska, czynsz do zamku
 
@@ -520,7 +528,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1395** — Kościół w Czarnem filią parafii w Sokolu. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-**1499** — Dzierżawa Kaspra Knuta. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
+**1437** — W Sokolu puste są 42 włóki z 49. [132](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+
+**3 V 1499** — Kasper Knut może wykupić wieś od Jerzego Tworkowskiego. [130](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
+
+**15 VI 1502** — Sokole w dożywociu Kaspra i Piotra Knutów. [131](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+
+**9 XII 1504** — Król dopisuje Knutowi 100 florenów na mieście i trzech wsiach. [131](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
 **1565** — Piętnaście gospodarstw gburskich i powinność wożenia miodu. [1](https://czarne.pl/solectwo-sokole.html)
 
@@ -686,7 +700,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Konrad von Jungingen** — Przywilej Czarnego · 1395
 
-**Kasper Knut** — Dzierżawca · 1499
+**Kasper i Piotr Knutowie** — Dzierżawcy · 1499–1504
+
+**Jerzy Tworkowski** — Zapis na Czarnem · 1484–1499
+
+**Piotr Górski** — Dzierżawca Człuchowa · 1503
 
 **Feliks Konarski** — Starosta · 1570
 
@@ -1208,6 +1226,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 129. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1857](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up) · DE  
    S. 22–23, wykaz ze stycznia 1857 roku: ewangeliccy nauczyciele, którzy mogą przygotowywać kandydatów do seminarium. Nr 24: „Orthmann in Falkenwalde”, razem z Haßem z Hammerstein. — Odczyt ze skanu · XII 2026
+
+130. [Teodor Wierzbowski, Matricularum Regni Poloniae summaria, cz. 2](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) · PL  
+   Warszawa 1907. Poz. 1391 i 1392 (s. 87, 3 i 4 maja 1499 r.), poz. 460 (s. 27, zapis z 1484 r. odnowiony 23 listopada 1494 r.), poz. 1562 (s. 97, 5 czerwca 1501 r.). Streszczenia wpisów Metryki Koronnej po łacinie. Rękopisu nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+131. [Teodor Wierzbowski, Matricularum Regni Poloniae summaria, cz. 3](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up) · PL  
+   Warszawa 1908. Poz. 566 (s. 37, 15 czerwca 1502 r.), poz. 691 (s. 45, 10 lutego 1503 r.), poz. 1897 (s. 121, 9 grudnia 1504 r.). Streszczenia po łacinie. Rękopisu nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+132. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
+   Elbing 1937. S. 46, Falkenwalde w 1437 roku. S. 19 i 28, folwark zakonny. Autor nie podaje sygnatury protokołu z 1437 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
