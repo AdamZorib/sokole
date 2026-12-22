@@ -124,6 +124,8 @@ Na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 he
 
 Wyniku nie znamy. Latem 1841 roku w imieniu dworu w Czarnem występował już Livonius. Spierał się z dworem i gminą w sąsiednim Demmin o prawo wypasu w lesie i szukał ludzi, którzy pamiętali czasy sprzed 1800 roku. Obiecywał zwrot kosztów podróży i straconego dnia. W 1858 roku jest już zapisany jako właściciel dóbr. [125](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
+Podział wspólnych gruntów był w Falkenwalde w toku już wcześniej. 26 września 1838 roku rejencja w Kwidzynie wymieniła wieś wśród piętnastu miejscowości, w których znoszono wspólne użytkowanie ziemi. Sprawę prowadził komisarz Märtins z Człuchowa. Kto miał jeszcze jakieś prawa, a nie był wezwany, mógł się zgłosić do 12 grudnia. O jakie grunty chodziło i kiedy podział zakończono, z ogłoszenia nie wynika. [143](https://archive.org/details/pbc.gda.pl.Nr_040_1_73764/page/n3/mode/1up)
+
 ![Falkenwalde, 200 mieszkańców](assets/mutzell-f.webp)
 
 Mützell, t. 1, s. 360. Pozycja 136. Kolejno: rodzaj, powiat, dobra, parafia, mieszkańcy, poczta. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
@@ -583,6 +585,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **18 X 1834** — Termin licytacji dóbr Hammerstein, wystawionych przez towarzystwo kredytowe. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
 
 **25 III 1837** — Michael Friedrich Buth obejmuje szkołę na trzy lata. [99](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n377/mode/1up)
+
+**26 IX 1838** — Rejencja ogłasza, że w Falkenwalde trwa znoszenie wspólnego użytkowania gruntów. [143](https://archive.org/details/pbc.gda.pl.Nr_040_1_73764/page/n3/mode/1up)
 
 **1841** — Livonius w imieniu dworu w Czarnem spiera się o pastwisko. [125](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up)
 
@@ -1293,6 +1297,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 142. [Geoserwis GDOŚ, rezerwat „Dolina Gwdy”](https://geoserwis.gdos.gov.pl/mapy/) · PL  
    Kod PL.ZIPOP.1393.RP.700. Granice rezerwatu zestawiono z granicami obrębów ewidencyjnych. Obejmuje części obrębów Krzemieniewo i Sokole oraz miasta Czarne. — Odczyt danych · XII 2026
+
+143. [Oeffentlicher Anzeiger, dodatek do dziennika urzędowego rejencji w Marienwerder, 1838, nr 40](https://archive.org/details/pbc.gda.pl.Nr_040_1_73764/page/n3/mode/1up) · DE  
+   S. 318–319, „Oeffentliches Aufgebot”, poz. 2: Falkenwalde, powiat Schlochau, komisarz Märtins. Sprawa: „Gemeinheitsaufhebung”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
