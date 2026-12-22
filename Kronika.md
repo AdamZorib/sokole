@@ -204,6 +204,36 @@ Z ogłoszeń o pracę widać, jak zmieniał się wyrób. Latem 1911 roku młodem
 
 We wrześniu 1914 roku kanonier Emil Schalow znalazł się w wykazie strat jako ranny. Służył w magdeburskim pułku artylerii polowej, w lekkiej kolumnie amunicyjnej. Wiosną 1915 roku wśród odznaczonych Krzyżem Żelaznym drugiej klasy wymieniono gefrajtra Johanna Pahla z 61. pułku piechoty. Jego ojciec, także Johann, był w Falkenwalde robotnikiem. Dalszych losów obu żołnierzy nie ustalono. [85](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS021474_71069260/page/n5/mode/1up) [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_089_168969/page/n2/mode/1up)
 
+### Falkenwalde na listach strat
+
+Niemieckie wojsko drukowało listy rannych, zaginionych, wziętych do niewoli i poległych. W indeksie tych list do Falkenwalde przypisano 58 wpisów z lat 1914–1919. Przy nazwisku podawano zwykle miejsce urodzenia, a nie adres. Data to dzień wydania listy, a nie dzień rany czy śmierci. Od grudnia 1916 do końca 1918 roku nie drukowano oddziałów. [115](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Wśród wpisów 37 dotyczy rannych, 8 zaginionych, 2 jeńców, a 11 poległych i zmarłych. To nie jest liczba ludzi. Kto był ranny trzy razy, trafił na listy trzy razy. Różnych osób jest około czterdziestu pięciu. Trzy wpisy są mniej pewne. Jeden podaje przy Falkenwalde tylko Marienwerder, drugi tylko Prusy Zachodnie, a w trzecim wydrukowano Frankenwalde. [115](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+*Polegli i zmarli urodzeni w Falkenwalde, według list. Kolejność według daty listy.*
+
+| Nazwisko | Data listy | Co wydrukowano |
+|---|---|---|
+| Felix Böttcher | 28 XI 1914 | Gefrajter, 129. pułk piechoty. Poległ. |
+| Hugo Herzberg | 31 III 1915 | Gefrajter, 2. pułk grenadierów. Poległ. |
+| Wilhelm Dumke | 23 II 1917 | Urodzony 9 X 1893. Poległ. |
+| Johann Wehner | 4 VI 1917 | Urodzony 27 X 1874 na zabudowaniach poza wsią. Zmarł wskutek choroby. |
+| Emil Dumke | 6 VI 1917 | Podoficer, urodzony 20 XI 1890. Poległ. |
+| Gustav Raschke | 19 VII 1917 | Gefrajter, urodzony 5 II 1882. Poległ. |
+| Gustav Dahlke | 12 IX 1917 | Urodzony 8 VII, bez roku. Poległ. |
+| Bruno Böttcher | 2 IV 1918 | Podporucznik rezerwy, urodzony 1 IX, bez roku. Poległ. |
+| Julius Hoffmann | 6 V 1918 | Sierżant, urodzony 13 IV, bez roku. Poległ. |
+| Paul Ziech | 2 XI 1918 | Urodzony 1 IX, bez roku. Zmarł wskutek choroby. |
+| Richard Heller | 14 V 1919 | Kompania rowerzystów nr 155, urodzony 7 I 1899. Poległ 8 X 1918. |
+
+Eduard Buchholz jest na listach trzykrotnie. W marcu 1915 roku podano, że jest ciężko ranny, w sierpniu, że lekko. Oba razy służył w 141. pułku piechoty. Trzeci wpis, z maja 1918 roku, mówi o lekkiej ranie. Najpewniej chodzi o tego samego człowieka. Podoficer Emil Dumke był lekko ranny już we wrześniu 1914 roku. Podoficer o tym samym nazwisku figuruje w 1917 roku wśród poległych. [115](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Kilka nazwisk zna już ta kronika. Heller jest w katastrze z lat 1772–1773, Gehrke w spisie nauczycieli, Buchholz w książce telefonicznej z 1942 roku, a o rodzinę Karla Dumkego pytano w internecie. Samo nazwisko nie dowodzi pokrewieństwa. Emil Schalow, o którym mowa wyżej, także jest na liście, z 17 września 1914 roku. [115](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+![Wpis o Richardzie Hellerze](assets/strat19.webp)
+
+Lista strat z 14 maja 1919 r., s. 30214. Heller urodził się w Falkenwalde 7 stycznia 1899 r. i poległ 8 października 1918 r. [115](https://des.genealogy.net/eingabe-verlustlisten/search)
+
 ### Coraz mniej mieszkańców
 
 W zestawieniu dla 1933 roku widnieje 419 mieszkańców, a dla 1939 roku 376. Przed końcem wojny gmina Falkenwalde należała do okręgu urzędowego Krummensee, czyli Krzemieniewo. Siedzibą sądu było Czarne. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [37](https://www.territorial.de/pommern/schlocha/gem1945.htm)
@@ -481,6 +511,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1914** — Trzy telefony w Falkenwalde, jeden w Mokrzenicy. [113](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
 
 **IX 1915** — Prasa donosi o Krzyżu Żelaznym dla Kuntza. [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up)
+
+**1914–1919** — Na listach strat 58 wpisów z Falkenwalde, 11 o poległych i zmarłych. [115](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 **1921** — Kuntz sprzedaje ser limburski i szuka pomocnika. [106](https://archive.org/details/molkereizeitung352unse/page/n313/mode/1up) [107](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up)
 
@@ -1049,6 +1081,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 114. [Meyers Orts- und Verkehrs-Lexikon des Deutschen Reichs, t. I, 1912 r., Falkenwalde](https://www.meyersgaz.org/place/10472033) · DE  
    S. 472, znaczenie 6. Osada Schütz, 2 km od stacji Domslaff, 44 osoby. — Odczyt ze skanu · XII 2026
+
+115. [Deutsche Verlustlisten 1914–1919, indeks i skany Verein für Computergenealogie](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
+   Wpisy z miejscowością Falkenwalde w powiecie człuchowskim. Na skanach sprawdzono 21 z 58, w tym wszystkie o poległych i zmarłych. Baza na licencji CC0, doi 10.5281/zenodo.18330751. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
