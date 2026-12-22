@@ -166,7 +166,7 @@ Co się stało z dobrami po Unruhu? Najpóźniej na początku 1828 roku miały 
 
 W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część majątku zadłużonego landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Kiedy Gerdes je kupił i od kogo, nie wiemy. [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
-Gerdes najpewniej już wtedy nie żył. We wrześniu 1823 roku ogłoszono licytację rzeczy po zmarłym landracie Gerdesie. Miała się zacząć 7 października w Niewieścinie koło Świecia. Na sprzedaż były między innymi meble, porcelana, książki i powóz na resorach. [179](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) W kwietniu 1825 roku kurator szukał dzierżawcy dla Łoży i Wyczech z majątku po tym samym Gerdesie. Chętni mieli przyjść 16 maja do dworu w Hammersteinie. [180](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) Zgadzają się nazwisko, tytuł i miejsce, więc chodzi najpewniej o jednego człowieka. Dobra Hammerstein licytowano zatem około dziesięciu lat po jego śmierci.
+Gerdes najpewniej już wtedy nie żył. We wrześniu 1823 roku ogłoszono licytację rzeczy po zmarłym landracie Gerdesie. Miała się zacząć 7 października w Niewieścinie koło Świecia. Na sprzedaż były między innymi meble, porcelana, książki i powóz na resorach. [179](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) W kwietniu 1825 roku kurator szukał dzierżawcy dla Łoży i Wyczech z majątku po zmarłym landracie Gerdesie. Chętni mieli przyjść 16 maja do dworu w Hammersteinie. [180](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) Nazwisko i tytuł są te same co w ogłoszeniu z 1833 roku, a majątek z 1825 roku obejmował sąsiednie dobra. Chodzi więc najpewniej o jednego człowieka. Jeśli tak, dobra Hammerstein licytowano co najmniej dziewięć lat po jego śmierci.
 
 W lipcu 1834 roku dobra miał już w rękach Landschaft, czyli ziemskie towarzystwo kredytowe Prus Zachodnich. Jego dyrekcja w Bydgoszczy ogłosiła, że dobra Hammerstein przysądzono jej i że chce je sprzedać dalej. Najpewniej przejęła je za niespłacony dług. Dłużnikiem był najpewniej Gerdes. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
@@ -392,7 +392,7 @@ W niemieckiej księdze gości dawnego powiatu 30 maja 2006 roku ktoś podpisany
 
 Po wojnie do domów w Sokolu wprowadzały się rodziny z innych części Polski. W publikacji przygotowanej z udziałem miejscowego koła gospodyń opisano, jak w nowym miejscu przetrwały dawne więzi krewnych i sąsiadów. Wśród przybyłych było wiele rodzin ukraińskich. Publikacja nie podaje dróg przyjazdu poszczególnych rodzin. [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56)
 
-W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Sokolu były 24 rodziny polskie i 8 ukraińskich. Liczby osób tabela nie podaje. Ukraińska była więc co czwarta rodzina we wsi. [183](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
+W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Sokolu były 24 rodziny polskie i 8 ukraińskich. Ukraińska była więc co czwarta rodzina we wsi. Liczby osób tabela nie podaje. [183](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
 
 ### Jedno Falkenwalde, różne powiaty
 
@@ -482,7 +482,7 @@ Szczeciński Dziennik Wojewódzki, s. 181, część II. Cyfra 7 stoi między naz
 
 Monitor Polski, s. 74. Wśród kilku nazw Marienhof trzeba odszukać odpowiedni powiat i porównać położenie z mapą. [44](https://www.dziennikustaw.gov.pl/M1950008000001.pdf#page=14)
 
-W spisie telefonów na 1954 rok Sokole ma trzy numery w sieci Czarne. Pod numerem 18 było sołectwo. Pod 17 i 19 były dwa państwowe gospodarstwa, Sokole 2 i Sokole 1. Oba należały do zespołu PGR Wyczechy. Spis pokazuje, kto miał telefon, a nie wszystko, co działało we wsi. [185](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
+W spisie telefonów na 1954 rok Sokole ma trzy numery w sieci Czarne. Pod numerem 18 było sołectwo. Pod 17 i 19 były dwa państwowe gospodarstwa, Sokole 2 i Sokole 1. Oba należały do zespołu PGR Wyczechy. Nie podano, gdzie dokładnie leżało każde z nich. Spis pokazuje, kto miał telefon, a nie wszystko, co działało we wsi. [185](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up)
 
 W 1954 roku Sokole znalazło się wraz z Domisławiem i Krzemieniewem w gromadzie Sierpowo. W 1971 roku uchwalono utworzenie gromady Czarne z dotychczasowych gromad Sierpowo i Wyczechy. Uchwała z grudnia 1972 roku wymienia Sokole wśród sołectw gminy Czarne. [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [48](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [49](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
@@ -885,6 +885,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1933 | 419 | Zestawienie dla gminy wiejskiej. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 376 | Zestawienie dla gminy wiejskiej. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1970 | 382 | Opis sołectwa. Brakuje ścisłej definicji granic spisu. [1](https://czarne.pl/solectwo-sokole.html) |
+| 1988 | 158 | Spis powszechny. [186](https://bdl.stat.gov.pl/bdl/start) |
+| 2002 | 142 | Spis powszechny. [186](https://bdl.stat.gov.pl/bdl/start) |
+| 2011 | 139 | Spis powszechny. [164](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) |
+| 2021 | 173 | Spis powszechny. [186](https://bdl.stat.gov.pl/bdl/start) |
 | 1 I 2025 | 124 | Osoby zameldowane we wsi. Kijno liczone oddzielnie. [64](https://bip.czarne.pl/pobierz/13669#page=14) |
 | 31 XII 2025 | 127 | Meldunki stałe i czasowe w Sokolu. [64](https://bip.czarne.pl/pobierz/13669#page=14) |
 
@@ -1606,6 +1610,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 185. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) · PL  
    S. 52, sieć Czarne: sołectwo Sokole, numer 18; PGR, zespół Wyczechy: Sokole 2, numer 17, i Sokole 1, numer 19. — Odczyt ze skanu · XII 2026
+
+186. [Główny Urząd Statystyczny, ludność w miejscowościach statystycznych, spisy z 1988, 2002 i 2021 r.](https://bdl.stat.gov.pl/bdl/start) · PL  
+   Bank Danych Lokalnych, tematy P2883, P2867 i P4182, Sokole, identyfikator 0742664: 158 osób w 1988 r., 142 w 2002 r. i 173 w 2021 r. Bank podaje pierwszą liczbę pod rokiem 1998, bo spis z 1988 r. przeliczono na podział terytorialny z 1 I 1998 r. Kijno bank podaje osobno. Odczytano przez interfejs programistyczny banku. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
