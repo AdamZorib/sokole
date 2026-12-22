@@ -707,6 +707,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W katalogach zacznij od *Falkenwalde, Kreis Schlochau*. Sprawdź też *Falckenwalde* i *Valkenwalde*. Nazwa Hammerstein prowadzi do Czarnego, a Krummensee do okręgu w Krzemieniewie. Według spisu z 1910 roku obie parafie i urząd stanu cywilnego mieściły się w Czarnem. [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [37](https://www.territorial.de/pommern/schlocha/gem1945.htm)
 
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
+
 W wykazie ksiąg katolickich w Koszalinie są serie od 1715 roku. Historyczny wykaz ewangelicki z 1908 roku odnotowuje śluby i pogrzeby od 1755 roku, chrzty od 1756 roku i duplikaty z lat 1826–1873. Przed wyjazdem do archiwum sprawdź zachowane roczniki. [13](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=639) [12](https://poewangelicku.pl/przewodnik/de/kirchspiele/czarne-hammerstein.html)
 
 ### Akta szkolne w Pile
