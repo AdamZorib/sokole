@@ -98,7 +98,7 @@ W 1646 roku, po śmierci Sapiehy, starostwo dostał dożywotnio Michał Karol R
 
 ### Sołectwo dla Więckowskich
 
-O sołectwie słychać znowu prawie sto lat później, w rejestrach królewskiej kancelarii. 28 października 1758 roku król nadał je Janowi Schultzowi. Było wolne po śmierci Jana Paszkowskiego i obciążone długami. Pisarz nazwał Schultza „uczciwym”, a tak pisano o ludziach spoza szlachty. Już 13 listopada kancelaria zapisała zgodę na odstąpienie sołectwa. Komu miał je oddać Schultz, wpis nie mówi. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm)
+O sołectwie słychać znowu prawie sto lat później, w rejestrach królewskiej kancelarii. 28 października 1758 roku król nadał je Janowi Schultzowi. Było wolne po śmierci Jana Paszkowskiego i obciążone długami. Pisarz nazwał Schultza „uczciwym”, a tak pisano o ludziach spoza szlachty. Już 14 listopada kancelaria zapisała zgodę na odstąpienie sołectwa. Komu miał je oddać Schultz, wpis nie mówi. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm)
 
 18 lutego 1766 roku król potwierdził przywilej na sołectwo we wsi „Falckenwalde”. Dla kogo, nie zapisano. 11 października 1767 roku wpisano dwie zgody naraz. Sołectwo miał przejąć Krzysztof Więckowski, a siedem włók lemańskich, czyli trzymanych prawem lennym, Jan Więckowski. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
 
@@ -108,7 +108,7 @@ Początek wpisu z 11 października 1767 roku. W drugim wierszu nazwa wsi „Fa
 
 Oba prawa odstępowały trzy kobiety z rodu Weyherów. Zofia Konstancja była wdową po Krzysztofie Somnitzu, podkomorzym księstwa pomorskiego. Franciszka Albertyna była żoną Franciszka Somnitza, starosty lęborskiego i bytowskiego. Małgorzata Weronika nie miała męża. Pisarz nazwał je spadkobierczyniami zmarłego Weyhera, starosty hamersztyńskiego. Starosta miał więc najpewniej w Sokolu także sołectwo i te siedem włók. Może odstąpił mu je Schultz, ale to tylko domysł. Czy Więckowscy tu zamieszkali, nie wiemy. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
 
-Starostą był wtedy Kazimierz Raczyński. Starostwo nadano mu 14 grudnia 1764 roku, po śmierci Weyhera. Był to najpewniej Franciszek Weyher, zapisany jako starosta w 1757, 1758 i 1762 roku. W listopadzie 1762 roku dostał stopień generała lejtnanta wojsk koronnych. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) Raczyński na początku 1768 roku dostał zgodę, żeby odstąpić je Aleksandrowi Unruhowi. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [172](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
+Starostą był wtedy Kazimierz Raczyński. Starostwo nadano mu 14 grudnia 1764 roku, po śmierci Weyhera. Był to najpewniej Franciszek Weyher, zapisany jako starosta w 1757, 1758 i 1762 roku. W listopadzie 1762 roku dostał stopień generała lejtnanta wojsk koronnych. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) Raczyński na początku 1768 roku dostał zgodę, żeby odstąpić starostwo Aleksandrowi Unruhowi. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [172](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
 
 ## 1617–1824 · Co drugą niedzielę z Czarnego
 
@@ -692,7 +692,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1824** — Pożar świątyni. Dwa różne opisy budynku. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [1](https://czarne.pl/solectwo-sokole.html)
 
-**12 VI 1833** — Termin licytacji dóbr Hammerstein po landracie Gerdesie. [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
+**12 VI 1833** — Termin licytacji dóbr Hammerstein z masy landrata Gerdesa. [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
 **18 X 1834** — Termin licytacji dóbr Hammerstein, wystawionych przez towarzystwo kredytowe. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
 
@@ -1526,7 +1526,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 176. Ogłoszenie wyższego sądu krajowego w Kwidzynie z 6 lutego 1833 r. Kurator Lesse: rocznik 1830, s. 601, [skan](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663). — Odczyt ze skanu · XII 2026
 
 174. [Metryka Koronna, Sigillata 29, lata 1757–1763](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) · PL  
-   Archiwum Główne Akt Dawnych w Warszawie. S. 108, 28 X 1758, sołectwo w Sokolu dla Jana Schultza. S. 112, 13 XI 1758, zgoda na odstąpienie sołectwa. S. 21 i 344, 21 III 1757 i 29 XI 1762, Franciszek Weyher starostą hamersztyńskim. — Odczyt ze skanu · XII 2026
+   Archiwum Główne Akt Dawnych w Warszawie. S. 108, 28 X 1758, sołectwo w Sokolu dla Jana Schultza. S. 112, 14 XI 1758, zgoda na odstąpienie sołectwa. S. 21 i 344, 21 III 1757 i 29 XI 1762, Franciszek Weyher starostą hamersztyńskim. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
