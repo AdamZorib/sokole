@@ -154,6 +154,8 @@ Wyniku nie znamy. Latem 1841 roku w imieniu dworu w Czarnem występował już 
 
 Podział wspólnych gruntów był w Falkenwalde w toku już wcześniej. 26 września 1838 roku rejencja w Kwidzynie wymieniła wieś wśród piętnastu miejscowości, w których znoszono wspólne użytkowanie ziemi. Sprawę prowadził komisarz Märtins z Człuchowa. Kto miał jeszcze jakieś prawa, a nie był wezwany, mógł się zgłosić do 12 grudnia. O jakie grunty chodziło i kiedy podział zakończono, z ogłoszenia nie wynika. [143](https://archive.org/details/pbc.gda.pl.Nr_040_1_73764/page/n3/mode/1up)
 
+Pod koniec 1848 roku gospodarz Burghalter z wybudowania Falkenwalde chciał przerabiać ziemniaki. W budynkach, które już miał, planował małą wytwórnię krochmalu i syropu. Pracować miano w niej ręcznie. Landrat w Człuchowie dał sąsiadom cztery tygodnie na sprzeciw. Pod ogłoszeniem z grudniowego numeru stoi data 27 stycznia 1848 roku, być może pomyłka druku. Czy wytwórnia powstała, nie wiemy. [162](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1052/mode/1up)
+
 ![Falkenwalde, 200 mieszkańców](assets/mutzell-f.webp)
 
 Mützell, t. 1, s. 360. Pozycja 136. Kolejno: rodzaj, powiat, dobra, parafia, mieszkańcy, poczta. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
@@ -657,6 +659,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1841** — Livonius w imieniu dworu w Czarnem spiera się o pastwisko. [125](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up)
 
 **1845** — Leksykon Huhna: 35 domów i 279 mieszkańców. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up)
+
+**XII 1848** — Gospodarz Burghalter chce założyć małą wytwórnię krochmalu i syropu. [162](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1052/mode/1up)
 
 **I 1857** — Nauczyciel Orthmann na liście uprawnionych do przygotowywania kandydatów do seminarium. [129](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
 
@@ -1420,6 +1424,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 161. [Metryka Koronna, księga MK 114, k. 92v–93](http://agadd2.home.net.pl/metrykalia/MK/0114/PL_1_4_1-114_0187.html) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. Stefan Batory nadaje Czarne i Biały Bór Krzysztofowi Lanckorońskiemu, Warszawa, czerwiec 1576 r. Miejsce na dzień zostawiono w księdze puste. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+162. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1848, dodatek z ogłoszeniami do nr 49](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1052/mode/1up) · DE  
+   S. 653, poz. 43: „Der Hofbesitzer Burghalter zu Abbau Falkenwalde beabsicht […] eine Kartoffel-Stärke und Syrups-Fabrik”. Numer z 6 grudnia, pod ogłoszeniem data 27 stycznia 1848 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
