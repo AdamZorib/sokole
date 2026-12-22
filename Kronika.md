@@ -104,6 +104,12 @@ W słowniku miejscowości Mützella z 1821 roku *Falkenwalde* jest już wsią sz
 
 Leksykon Niemiec Eugena Huhna, w tomie z 1845 roku, podaje dla Falkenwalde 35 domów i 279 mieszkańców. Wieś należała do parafii w Czarnem. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up)
 
+Co się stało z dobrami po Unruhu? W lipcu 1834 roku miał je w rękach Landschaft, czyli ziemskie towarzystwo kredytowe Prus Zachodnich. Jego dyrekcja w Bydgoszczy ogłosiła, że państwo Hammerstein przysądzono jej i że chce je sprzedać dalej. Najpewniej przejęła je za niespłacony dług. Kto był dłużnikiem, ogłoszenie nie mówi. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
+
+Na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli około 6570 hektarów. Do tego czynsze ze wsi, 1746 talarów rocznie, i zabudowania zostawione dworowi przy podziale folwarku. Wsi nie wymieniono z nazwy. Sokole najpewniej do nich należało, bo w 1821 roku zapisano je przy dobrach zamkowych. Licytację wyznaczono na 18 października. Kto chciał stanąć do niej, wpłacał 2000 talarów kaucji. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
+
+Wyniku nie znamy. Latem 1841 roku w imieniu dworu w Czarnem występował już Livonius. Spierał się z dworem i gminą w sąsiednim Demmin o prawo wypasu w lesie i szukał ludzi, którzy pamiętali czasy sprzed 1800 roku. Obiecywał zwrot kosztów podróży i straconego dnia. W 1858 roku jest już zapisany jako właściciel dóbr. [125](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
+
 ![Falkenwalde, 200 mieszkańców](assets/mutzell-f.webp)
 
 Mützell, t. 1, s. 360. Pozycja 136. Kolejno: rodzaj, powiat, dobra, parafia, mieszkańcy, poczta. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
@@ -530,7 +536,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1824** — Pożar świątyni. Dwa różne opisy budynku. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [1](https://czarne.pl/solectwo-sokole.html)
 
+**18 X 1834** — Termin licytacji dóbr Hammerstein, wystawionych przez towarzystwo kredytowe. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up)
+
 **25 III 1837** — Michael Friedrich Buth obejmuje szkołę na trzy lata. [99](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n377/mode/1up)
+
+**1841** — Livonius w imieniu dworu w Czarnem spiera się o pastwisko. [125](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up)
 
 **1845** — Leksykon Huhna: 35 domów i 279 mieszkańców. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up)
 
@@ -671,6 +681,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Maciej Okiński** — Gospodarstwo sołeckie
 
 **hrabia von Unruh** — Dawny starosta · 1774
+
+**Livonius** — Dwór w Czarnem · 1841 i 1858
 
 **Bartelsche i Richterin** — Wdowy w katastrze · 1772–1773
 
@@ -1070,7 +1082,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 8. Gminne dożynki w Bińczu, stoisko Sokola i zawody sportowe. — Tekst cyfrowy · XII 2026
 
 92. [Statistisch-topographisches Adreß-Handbuch von Westpreußen, 1858 r.](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) · DE  
-   S. 197. Falkenwalde, wieś, 322 osoby, należy do dóbr Hammerstein. Na s. 199 folwark Mokernitz z 43 osobami, „zu Hammerstein”. Na s. 198 Mockernitz wśród dawnych folwarków miejskich. — Odczyt ze skanu · XII 2026
+   S. 197. Falkenwalde, wieś, 322 osoby, należy do dóbr Hammerstein. Na s. 199 folwark Mokernitz z 43 osobami, „zu Hammerstein”. Na s. 198 Mockernitz wśród dawnych folwarków miejskich. Także na s. 199 majątek Schloss Hammerstein, właściciel Livonius. — Odczyt ze skanu · XII 2026
 
 93. [Amtsblatt, Marienwerder, nr 39, 26 IX 1877 r.](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up) · DE  
    Obraz 1, pkt 10. Dokument o ostatecznym włączeniu Falkenwalde do parafii ewangelickiej w Czarnem. — Odczyt ze skanu · XII 2026
@@ -1164,6 +1176,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 123. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 2](https://archive.org/details/11121973bsb/page/n242/mode/1up) · DE  
    Hildburghausen 1845, s. 227. „Falkenwalde”, powiat Schlochau, wieś w parafii Hammerstein, 35 domów i 279 mieszkańców. Na tej samej stronie pięć innych miejscowości o tej nazwie. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. — Odczyt ze skanu · XII 2026
+
+124. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1834, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) · DE  
+   S. 216–217. Ogłoszenie dyrekcji prowincjonalnej Landschaftu z Bydgoszczy, 4 lipca 1834 r. Sprzedaż państwa Hammerstein. Powtórzone na obrazie n627. — Odczyt ze skanu · XII 2026
+
+125. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1841, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) · DE  
+   S. 266, poz. 23. „Das Dominium Hammerstein. Livonius”, spór o pastwisko z Demmin. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
