@@ -176,6 +176,8 @@ W 1834 roku na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli 
 
 Wyniku nie znamy. Latem 1841 roku właścicielem dóbr był już Livonius. Tak podpisał się 9 lipca. [198](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=373) Imię, Georg, podaje berlińska gazeta z maja 1849 roku. [199](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=859) Spierał się z dworem i gminą w sąsiednim Demmin o prawo wypasu w lesie i szukał ludzi, którzy pamiętali czasy sprzed 1800 roku. Obiecywał zwrot kosztów podróży i straconego dnia. Jako właściciela wymienia go też książka adresowa z 1858 roku. [125](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
+W tym czasie mieszkał tu August Lenz, zapisany jako właściciel dóbr. W 1840 roku wybrano go na rozjemcę dla wiejskiej części parafii w Czarnem. Rozjemca godził ludzi w drobnych sporach, zanim poszli do sądu. Co dokładnie do Lenza należało, nie wiemy. [201](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=54)
+
 Podział wspólnych gruntów był w Falkenwalde w toku już wcześniej. 26 września 1838 roku rejencja w Kwidzynie wymieniła wieś wśród piętnastu miejscowości, w których znoszono wspólne użytkowanie ziemi. Sprawę prowadził komisarz Märtins z Człuchowa. Kto miał jeszcze jakieś prawa, a nie był wezwany, mógł się zgłosić do 12 grudnia. O jakie grunty chodziło i kiedy podział zakończono, z ogłoszenia nie wynika. [143](https://archive.org/details/pbc.gda.pl.Nr_040_1_73764/page/n3/mode/1up)
 
 Pod koniec 1848 roku gospodarz Burghalter z wybudowania Falkenwalde chciał przerabiać ziemniaki. W budynkach, które już miał, planował małą wytwórnię krochmalu i syropu. Pracować miano w niej ręcznie. Landrat w Człuchowie dał sąsiadom cztery tygodnie na sprzeciw. Pod ogłoszeniem z grudniowego numeru stoi data 27 stycznia 1848 roku, być może pomyłka druku. Czy wytwórnia powstała, nie wiemy. [162](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1052/mode/1up)
@@ -1675,6 +1677,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 200. [Metryka Koronna, Sigillata 11](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2011/pages/PL_1_4_3-11_0087.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. S. 87, 29 III 1670 (miesiąc i rok z sąsiednich stron), sołectwo we wsi „Falkenwold” w starostwie hamersztyńskim. — Odczyt ze skanu · XII 2026
+
+201. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1840](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=54) · DE  
+   Kronika urzędowa: „für das ländliche Kirchspiel Hammerstein der Gutsbesitzer August Lenz zu Falkenwalde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
