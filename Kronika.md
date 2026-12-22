@@ -96,6 +96,8 @@ W 1646 roku, po śmierci Sapiehy, starostwo dostał dożywotnio Michał Karol R
 
 W 1664 roku lustratorzy zobaczyli zniszczony folwark i pola leżące odłogiem. Według gminnego omówienia pozostała jedna rodzina chłopska i jeden sołtys. Drugie gospodarstwo sołeckie otrzymał Maciej Okiński, związany też z Nadziejewem. To najpewniej ten sam człowiek co Okieński z 1641 roku. Opis stanu z 1664 roku nie pozwala ustalić daty zniszczenia każdej zagrody. Rękopis tej lustracji opisano w katalogu z 1917 roku, ale sami go nie czytaliśmy. [1](https://czarne.pl/solectwo-sokole.html) [137](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n222/mode/1up)
 
+29 marca 1670 roku król potwierdził zgodę starosty Weyhera na przekazanie sołectwa w Sokolu, w dokumencie „Falkenwold”. Chodziło o szlachcica, którego nazwisko odczytujemy niepewnie, może Laszkowskiego. [200](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2011/pages/PL_1_4_3-11_0087.htm)
+
 W rejestrze podatkowym z 1682 roku Ernst Bahr znalazł Falkenwalde obok wsi szlacheckich. Uznał, że wieś była wtedy zapewne nadana komuś z łaski króla. Nazwiska nie podał. [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up) W 1731 roku kancelaria królewska zapisała jednak Sokole w starostwie hamersztyńskim. [175](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2022/pages/PL_1_4_3-22_0101v.htm)
 
 ### Weyherowie na starostwie
@@ -104,7 +106,7 @@ W XVIII wieku starostwo hamersztyńskie długo trzymali Weyherowie. W 1714 rok
 
 ### Sołectwo dla Więckowskich
 
-O sołectwie słychać znowu w rejestrach królewskiej kancelarii. 22 grudnia 1731 roku król potwierdził przywilej na sołectwo, czyli dokument, który dawał sołtysowi ziemię i prawa. Chodziło o wieś „Falkenwalde” w starostwie hamersztyńskim. Potwierdził też umowę, którą spisali między sobą Fryderyk i Jerzy Schulzowie. Pisarz nazwał ich „uczciwymi”. Czego dotyczyła umowa, wpis nie mówi. [175](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2022/pages/PL_1_4_3-22_0101v.htm)
+O sołectwie rejestry królewskiej kancelarii mówią jeszcze kilka razy. 22 grudnia 1731 roku król potwierdził przywilej na sołectwo, czyli dokument, który dawał sołtysowi ziemię i prawa. Chodziło o wieś „Falkenwalde” w starostwie hamersztyńskim. Potwierdził też umowę, którą spisali między sobą Fryderyk i Jerzy Schulzowie. Pisarz nazwał ich „uczciwymi”. Czego dotyczyła umowa, wpis nie mówi. [175](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2022/pages/PL_1_4_3-22_0101v.htm)
 
 28 października 1758 roku król nadał sołectwo Janowi Schultzowi. Mógł być krewnym tamtych Schulzów, ale nazwisko było częste i dowodu nie mamy. Sołectwo było wolne po śmierci Jana Paszkowskiego i obciążone długami. Pisarz nazwał Schultza „uczciwym”, a tak pisano o ludziach spoza szlachty. Już 14 listopada kancelaria zapisała zgodę na odstąpienie sołectwa. Komu miał je oddać Schultz, wpis nie mówi. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm)
 
@@ -1670,6 +1672,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 199. [Königlich privilegirte Berlinische Zeitung z 11 V 1849 r.](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=859) · DE  
    Ogłoszenie o wekslach: „Amtsrath und Deputirten der 1sten Kammer George Livonius, Besitzer von Hammerstein”, obok jego odpowiedź z 10 maja. — Odczyt ze skanu · XII 2026
+
+200. [Metryka Koronna, Sigillata 11](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2011/pages/PL_1_4_3-11_0087.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. S. 87, 29 III 1670 (miesiąc i rok z sąsiednich stron), sołectwo we wsi „Falkenwold” w starostwie hamersztyńskim. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
