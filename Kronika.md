@@ -88,7 +88,11 @@ Listę zamykają Paul Schultz, Ludwig Utke, Christ. Wentzlaff i Mich. Werner. I
 
 W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miejscowości. *Falckenwalde* to w wykazie wieś królewska z filią katolickiej parafii w Czarnem. Są tu 22 dymy, czyli zamieszkane domostwa. Jako patrona podano króla. [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
 
-Część opisowa tej samej książki mówi co innego. Sokole należy w niej do dóbr hamersztyńskich. Dawniej była to królewska domena, a teraz ma je na własność hrabia von Unruh. Dobra liczą 17 miejscowości i 123 dymy. Przy Sokolu wymieniono folwark oddany w wieczystą dzierżawę. Nie wiemy, skąd ta różnica. Możliwe, że wykaz powstał z wcześniejszych danych. [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
+Część opisowa tej samej książki mówi co innego. Sokole należy w niej do dóbr hamersztyńskich. Dawniej była to królewska domena, a teraz ma je na własność hrabia von Unruh. Dobra liczą 17 miejscowości i 123 dymy. Przy Sokolu wymieniono folwark oddany w wieczystą dzierżawę. Goldbeck wyjaśnia to kilka stron wcześniej. Po rozbiorze w zamku w Czarnem urządzono urząd królewskich dóbr. W 1787 roku król pruski oddał zamek i kilka miejscowości Unruhowi, bo dawny starosta potrafił dowieść, że kupił je za własne pieniądze. Wykaz najpewniej powstał z danych sprzed tej zmiany. [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
+
+Mokrzenica, zapisana jako *Mukernitz*, miała wtedy innego pana. Razem z Heinrichsburgiem należała do miasta. Oba małe folwarki były w wieczystej dzierżawie i liczyły siedem dymów. [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
+
+O ziemi wokół Czarnego Goldbeck pisze, że jest piaszczysta i zła. Wielu wieśniaków żyło więc z wypalania smoły i z bartnictwa. Zamiast uli mieli drzewa bartne w królewskim lesie. [119](https://archive.org/details/10000859bsb/page/n201/mode/1up)
 
 ![Dobra hrabiego Unruha](assets/gold77.webp)
 
@@ -1136,7 +1140,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Falkenwalde transformator 10 kW, przy Marienhof 15 kW. — Odczyt ze skanu · XII 2026
 
 119. [Johann Friedrich Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n201/mode/1up) · DE  
-   Marienwerder 1789. Wykaz miejscowości, s. 52, wiersz Falckenwalde. [Część opisowa, s. 77](https://archive.org/details/10000859bsb/page/n92/mode/1up), punkt 5, dobra hamersztyńskie. — Odczyt ze skanu · XII 2026
+   Marienwerder 1789. Wykaz miejscowości, s. 52, wiersz Falckenwalde. [Część opisowa, s. 73–74](https://archive.org/details/10000859bsb/page/n88/mode/1up), zwrot dóbr Unruhowi w 1787 roku. [Tamże, s. 77](https://archive.org/details/10000859bsb/page/n92/mode/1up), punkt 5, dobra hamersztyńskie. — Odczyt ze skanu · XII 2026
 
 120. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 1](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up) · DE  
    Halle 1821, s. 360, poz. 136, Falkenwalde w powiecie Schlochau. — Odczyt ze skanu · XII 2026
