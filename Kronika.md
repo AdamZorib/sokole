@@ -60,6 +60,10 @@ W 1545 roku Knutów już tu nie było. Czarne trzymał Jan Kościelecki, wojewo
 
 Następny był Feliks Konarski. Zygmunt August oddał mu Czarne i Biały Bór prawem lennym, za służbę na dworze. W 1557 roku zgodził się, by Konarski zabezpieczył na tych dobrach posag żony, Barbary z Zelisławia. [150](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) [151](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) Później ustawy unieważniły takie darowizny. 3 lipca 1567 roku król dał więc małżonkom te same starostwa z wsiami na całe życie. Mieli co roku oddawać czwartą część dochodów, czyli kwartę. [151](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) To ten sam Konarski, który w 1570 roku rozliczał podatek z Sokola. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
+W maju 1577 roku Feliks już nie żył, a dobra trzymała wdowa po nim. Toczył się wtedy spór z pomorskim sąsiadem. Stefan Batory pisał do księcia szczecińskiego Jana Fryderyka, że wezwał wdowę do wytłumaczenia się ze swego postępku. Zakazał jej też wszelkich zmian. Miała trzymać ziemię tak jak dotąd, aż obie strony przyślą komisarzy do wytyczenia granicy. Co zrobiła i o który kawałek ziemi chodziło, list nie mówi. [153](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm)
+
+3 marca 1585 roku starostwa hamersztyńskie i białoborskie dostał Michał Konarski. Była to nagroda za walkę pod Pskowem, a wstawił się za nim Jan Zamoyski. W 1593 roku Zygmunt III potwierdził dożywocie Michałowi i jego żonie Dorocie z Rembowa. [154](http://www.agad.gov.pl/pomoce/MK_133.xml)
+
 Osobna zagadka pochodzi z czerwca 1526 roku. Król potwierdził wtedy szlachcicom Michałowi Copmanowi i Pawłowi Helwigowi siedem łanów we wsi *Falckenwole* w powiecie człuchowskim. Nazwa pasuje do Sokola. Wpis nie wspomina jednak o Czarnem ani o królewskiej własności, a tych nazwisk nie znamy z innych zapisów o wsi. Pewności więc nie mamy. [152](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0096.html)
 
 ## 1565–1664 · Miód do Gdańska, czynsz do zamku
@@ -583,6 +587,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1565** — Sokole w starostwie hamersztyńskim według lustracji. [116](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up)
 
 **1570** — Pobór od 41 łanów osiadłych i rzemieślników. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+
+**8 V 1577** — List Stefana Batorego o sporze granicznym wdowy po Feliksie Konarskim z Pomorzem. [153](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm)
+
+**3 III 1585** — Starostwo dla Michała Konarskiego za walkę pod Pskowem. [154](http://www.agad.gov.pl/pomoce/MK_133.xml)
 
 **1617** — Kościół w Sokolu podporządkowany parafii w Czarnem. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
 
@@ -1353,6 +1361,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 152. [Metryka Koronna, księga MK 40, s. 87](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0096.html) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. Siedem łanów w „Falckenwole” dla Michała Copmana i Pawła Helwiga, Gdańsk, 21 czerwca 1526 r. Tekst łaciński. Drukowane streszczenie, cz. 4, poz. 14627, podaje imię Nicolaus, w księdze stoi Michael. — Odczyt ze skanu · XII 2026
+
+153. [Metryka Koronna, Księgi Poselstw, LL 21, k. 8v](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. List Stefana Batorego do Jana Fryderyka, księcia szczecińskiego, Brodnica, 8 maja 1577 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+154. [Sumariusz Metryki Koronnej. Seria Nowa, t. II, MK 133](http://www.agad.gov.pl/pomoce/MK_133.xml) · PL  
+   Archiwum Główne Akt Dawnych. Poz. 345, k. 561v–562, Lublin, 10 maja 1593 r. Dożywocie Michała i Doroty Konarskich. W przypisie wydawcy nadanie z 3 marca 1585 r., k. 190v–191. — Streszczenie wpisu, bez oględzin rękopisu · XII 2026
 
 ## O opracowaniu
 
