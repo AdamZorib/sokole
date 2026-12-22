@@ -96,6 +96,18 @@ W 1664 roku lustratorzy zobaczyli zniszczony folwark i pola leżące odłogiem
 
 W 1646 roku, po śmierci Sapiehy, starostwo dostał dożywotnio Michał Karol Radziwiłł. Według streszczenia miał dbać o lasy i granice i nie uciskać poddanych. W rejestrze podatkowym z 1682 roku Ernst Bahr znalazł Falkenwalde obok wsi szlacheckich. Uznał, że wieś była wtedy zapewne nadana komuś z łaski króla. Nazwiska nie podał. [135](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141) [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up)
 
+### Sołectwo dla Więckowskich
+
+O sołectwie słychać znowu sto lat później, w rejestrach królewskiej kancelarii. 18 lutego 1766 roku król potwierdził przywilej na sołectwo we wsi „Falckenwalde”. Dla kogo, nie zapisano. 11 października 1767 roku wpisano dwie zgody naraz. Sołectwo miał przejąć Krzysztof Więckowski, a siedem włók lemańskich, czyli trzymanych prawem lennym, Jan Więckowski. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
+
+![Zgoda na odstąpienie sołectwa](assets/sig1767.webp)
+
+Początek wpisu z 11 października 1767 roku. W drugim wierszu nazwa wsi „Falkienvald”, niżej imiona pierwszej z trzech spadkobierczyń. Sigillata 30, k. 161. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
+
+Oba prawa odstępowały trzy kobiety z rodu Weyherów. Zofia Konstancja była wdową po Krzysztofie Somnitzu, podkomorzym księstwa pomorskiego. Franciszka Albertyna była żoną Franciszka Somnitza, starosty lęborskiego i bytowskiego. Małgorzata Weronika nie miała męża. Pisarz nazwał je spadkobierczyniami zmarłego Weyhera, starosty hamersztyńskiego. Starosta miał więc najpewniej w Sokolu także sołectwo. Czy Więckowscy tu zamieszkali, nie wiemy. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
+
+Starostą był wtedy Kazimierz Raczyński. Starostwo nadano mu 14 grudnia 1764 roku, po śmierci Weyhera. Na początku 1768 roku dostał zgodę, żeby odstąpić je Aleksandrowi Unruhowi. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [172](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
+
 ## 1617–1824 · Co drugą niedzielę z Czarnego
 
 Na obrazie w ołtarzu po bokach ukrzyżowanego Chrystusa stali Matka Boska Bolesna i święty Jan. Pod ścianą znajdowała się stara chrzcielnica. Takie szczegóły drewnianego kościoła świętego Mikołaja zachowały się w opisie księdza Jakuba Fankidejskiego, przytoczonym przez Łukasza Sikorrę. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
@@ -656,6 +668,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1727** — Martin George Dittmar z Sokola obywatelem Gdańska. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up)
 
+**18 II 1766** — Król potwierdza przywilej na sołectwo w Falckenwalde. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
+
+**11 X 1767** — Sołectwo i siedem włók mogą przejść na Więckowskich. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
+
 **1772–1773** — Pruski kataster, dwie pisownie nazwy wsi. [14](https://www.odessa3.org/collections/land/wprussia/) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
 
 **1774** — Na liście właścicieli Unruh ma Domisław, Sokola na niej nie ma. [122](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27)
@@ -845,6 +861,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Wawrzyniec Gembicki** — Arcybiskup · 1617
 
 **Maciej Okiński** — Gospodarstwo sołeckie
+
+**Krzysztof i Jan Więckowscy** — Sołectwo i siedem włók · 1767
+
+**Zofia Konstancja Somnitz** — Z domu Weyher · 1767
 
 **hrabia von Unruh** — Dawny starosta · 1774
 
@@ -1480,6 +1500,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 169. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
    Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. S. 27, projekt zagospodarowania terenu wokół stawu. — Odczyt ze skanu · XII 2026
+
+170. [Metryka Koronna, Sigillata 30, lata 1764–1767](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. K. 100, 18 II 1766, potwierdzenie przywileju na sołectwo. K. 161–161v, 11 X 1767, zgody na odstąpienie sołectwa i siedmiu włók. K. 4v, 14 XII 1764, starostwo dla Raczyńskiego. — Odczyt ze skanu · XII 2026
+
+171. [Metryka Koronna, Sigillata 31, lata 1764–1767](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. K. 55v, 7 II 1766, pozwolenie dla Kazimierza Raczyńskiego, starosty hamersztyńskiego, na wyrób towarów leśnych. — Odczyt ze skanu · XII 2026
+
+172. [Metryka Koronna, Sigillata 33, od 1767 roku](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. S. 7, 30 I 1768, zgoda na odstąpienie starostwa hamersztyńskiego przez Kazimierza Raczyńskiego Aleksandrowi Unruhowi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
