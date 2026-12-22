@@ -236,6 +236,8 @@ S. 159. Odszukaj 25 na końcu wiersza i przeczytaj liczby od lewej. Obok siebie
 
 Według gminy już w 1750 roku dzieci uczyły się w chacie pod strzechą. Pierwszym nauczycielem, którego znamy z nazwiska, jest Michael Friedrich Buth. Skończył seminarium i 25 marca 1837 roku dostał w Falkenwalde posadę na trzy lata. [99](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n377/mode/1up) W drukowanym spisie z 1887 roku spotykamy nauczyciela Karla Gehrkego, urodzonego 6 września 1856 roku. Do jednoklasowej szkoły ewangelickiej uczęszczało 64 dzieci. [1](https://czarne.pl/solectwo-sokole.html) [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
 
+Nauczyciel miał też inny obowiązek. W 1850 roku co dwa tygodnie i w święta rano prowadził w szkole nabożeństwo dla ewangelików. Wieś należała do parafii w Czarnem. [205](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=177)
+
 Między Buthem a Gehrkem uczył tu Orthmann. W styczniu 1857 roku rejencja wpisała go na listę ewangelickich nauczycieli, którzy mogli przygotowywać chłopców do seminarium nauczycielskiego. Imienia lista nie podaje. W pobliskim Sierpowie uczył wtedy Samuel Orthmann. Czy byli spokrewnieni, nie wiemy. [129](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
 
 W 1862 roku krawiec A. Hartwig z Falkenwalde poprosił pruski parlament o zapomogę na hodowlę jedwabników. Czy ją dostał, nie wiemy. [194](https://www.digitale-sammlungen.de/de/view/bsb10517784?page=290)
@@ -1696,6 +1698,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 204. [Walther Maas, Mittelalterliche und spätere Siedlungsräume. Dargestellt am Schlochauer Land, 1956](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383) · DE  
    „Zeitschrift für Ostforschung” 5, s. 369 i 374: „Neugründung 1564”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+205. [A. G. H. Lambeck, Geschichte der Begründung und des Wachsthums der Reformation in Westpreußen, 1850](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=177) · DE  
+   S. 165: nabożeństwa prowadzone przez nauczycieli w Hansfelde i Falkenwalde. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
