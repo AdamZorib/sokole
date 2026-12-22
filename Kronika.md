@@ -42,6 +42,8 @@ Po pokoju toruńskim z 1466 roku Sokole znalazło się w królewszczyznach sta
 
 W 1565 roku sołtysi mieli wozić miód do Gdańska. Karczmarzowi przydzielono do uprawy trzy morgi ziemi z folwarku. W opisie lustracji pojawia się piętnaście gospodarstw gburskich. Gbur był gospodarzem rolnym. Liczba gospodarzy nie mówi, ile osób siadało w ich domach do stołu. [1](https://czarne.pl/solectwo-sokole.html)
 
+Niemiecki historyk Ernst Bahr odtworzył z tej samej lustracji skład starostwa hamersztyńskiego. Oprócz miasta należały do niego Sokole, Nadziejewo, Domisław i opuszczona Dembienitz. [116](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up)
+
 ### Rachunek, który można powtórzyć
 
 W 1570 roku pisarz znów rozliczał osiemdziesiąt łanów. Cztery przypisał plebanowi, dwanaście miastu Hammerstein, dwadzieścia trzy folwarkowi razem z pustkami. Pozostałe czterdzieści jeden było osiadłych. Tym razem podział sumuje się do osiemdziesięciu. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
@@ -63,6 +65,8 @@ Na obrazie w ołtarzu po bokach ukrzyżowanego Chrystusa stali Matka Boska Bole
 ### Cztery funty wosku na Trzech Króli
 
 Do świadczeń miasta należały trzy guldeny i cztery funty wosku rocznie. W 1617 roku arcybiskup Wawrzyniec Gembicki podporządkował kościół w Sokolu parafii w Czarnem. Duchowny z miasta odprawiał tu nabożeństwo zwykle co drugą niedzielę. Odwróciła się zależność opisana w przywileju miejskim. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde)
+
+Max Toeppen wymienił w 1858 roku Sokole wśród czterech dawnych filii katolickiej parafii w Czarnem. Pozostałe to Nadziejewo, Domisław i Łoża. Dodał, że w wykazie z 1854 roku zostało z nich tylko Nadziejewo. [117](https://archive.org/details/bub_gb_rNvgBI0ualUC/page/n381/mode/1up)
 
 Opis sołectwa mówi o drewnianym zborze ewangelickim z 1754 roku, który spłonął w 1824 roku. Fankidejski podaje rok 1824 w historii katolickiego kościoła świętego Mikołaja, a w 1836 roku odnotowuje kościelną decyzję o włączeniu wspólnoty do Czarnego. Bez akt wizytacyjnych lub dokumentów pożaru nie sposób ustalić, czy oba opisy odnoszą się do tego samego budynku. Równie ostrożnie trzeba traktować gminną informację o braku kościoła już w drugiej połowie XVI wieku. [1](https://czarne.pl/solectwo-sokole.html) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
 
@@ -164,6 +168,12 @@ Poligon dawał się we znaki także mieszkańcom Sokola. 15 lipca 1899 roku 36. 
 
 Latem 1902 roku o Mokrzenicy przeczytano nawet w Ameryce. Niemiecka gazeta ze Scranton w Pensylwanii doniosła o wypadku parobka Molkenthina. Znalazł w miejskim lesie pocisk, który przyleciał z poligonu artylerii. Zabrał go do domu i próbował rozbroić. Wybuch ciężko go poranił. [82](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1902-07-10_1/page/n6/mode/1up)
 
+### Transformator na wschód od wsi
+
+Elektrownia Lottin nad Gwdą pracowała od 1 stycznia 1904 roku. Należała do spółdzielni założonej w maju 1902 roku. Na planie sieci, według stanu z 1 lipca 1906 roku, linia idzie z elektrowni na północ. Mija Mokrzenicę, dochodzi do Marienhof, a potem biegnie polami na wschód od Sokola w stronę Nadziejewa. Przy Falkenwalde stoi znak transformatora o mocy 10 kW. Narysowano go w polu, na wschód od zabudowań. [118](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
+
+Dnia, w którym włączono tu prąd, nie znamy. Plan nie mówi też, czy docierał do domów, czy napędzał tylko maszyny. [118](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
+
 ### Droga do mleczarni
 
 Na arkuszu Hammerstein tuż pod środkowym stawem widnieje skrót *Molk.* To mleczarnia, po niemiecku *Molkerei*. Położenie potwierdza gminna dokumentacja zabytków. Na południe od niej widać kolejne zbiorniki. Za polami leżał Marienhof, dalej Breitenfelde, dzisiejsze Sierpowo. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34)
@@ -206,11 +216,11 @@ We wrześniu 1914 roku kanonier Emil Schalow znalazł się w wykazie strat jako
 
 ### Falkenwalde na listach strat
 
-Niemieckie wojsko drukowało listy rannych, zaginionych, wziętych do niewoli i poległych. W indeksie tych list do Falkenwalde przypisano 58 wpisów z lat 1914–1919. Przy nazwisku podawano zwykle miejsce urodzenia, a nie adres. Data to dzień wydania listy, a nie dzień rany czy śmierci. Od grudnia 1916 do końca 1918 roku nie drukowano oddziałów. [115](https://des.genealogy.net/eingabe-verlustlisten/search)
+Niemieckie wojsko drukowało listy rannych, zaginionych, wziętych do niewoli i poległych. W indeksie tych list do Falkenwalde przypisano 58 wpisów z lat 1914–1919. Przy nazwisku podawano zwykle miejsce urodzenia, a nie adres. Data to dzień wydania listy, a nie dzień rany czy śmierci. Od grudnia 1916 do listopada 1918 roku nie drukowano oddziałów. [115](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 Wśród wpisów 37 dotyczy rannych, 8 zaginionych, 2 jeńców, a 11 poległych i zmarłych. To nie jest liczba ludzi. Kto był ranny trzy razy, trafił na listy trzy razy. Różnych osób jest około czterdziestu pięciu. Trzy wpisy są mniej pewne. Jeden podaje przy Falkenwalde tylko Marienwerder, drugi tylko Prusy Zachodnie, a w trzecim wydrukowano Frankenwalde. [115](https://des.genealogy.net/eingabe-verlustlisten/search)
 
-*Polegli i zmarli urodzeni w Falkenwalde, według list. Kolejność według daty listy.*
+*Polegli i zmarli, przy których listy podają Falkenwalde. Kolejność według daty listy.*
 
 | Nazwisko | Data listy | Co wydrukowano |
 |---|---|---|
@@ -472,6 +482,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1565** — Piętnaście gospodarstw gburskich i powinność wożenia miodu. [1](https://czarne.pl/solectwo-sokole.html)
 
+**1565** — Sokole w starostwie hamersztyńskim według lustracji. [116](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up)
+
 **1570** — Pobór od 41 łanów osiadłych i rzemieślników. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
 **1617** — Kościół w Sokolu podporządkowany parafii w Czarnem. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
@@ -484,9 +496,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1824** — Pożar świątyni. Dwa różne opisy budynku. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [1](https://czarne.pl/solectwo-sokole.html)
 
-**IX 1877** — Wieś na stałe włączona do parafii ewangelickiej w Czarnem. [93](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
-
 **25 III 1837** — Michael Friedrich Buth obejmuje szkołę na trzy lata. [99](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n377/mode/1up)
+
+**IX 1877** — Wieś na stałe włączona do parafii ewangelickiej w Czarnem. [93](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
 
 **IV 1885** — Pożar niszczy gospodarstwo Retzlaffa. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331254/page/n1/mode/1up)
 
@@ -501,6 +513,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1902** — Parobek z Mockernitz ranny przy rozbrajaniu pocisku. [82](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1902-07-10_1/page/n6/mode/1up)
 
 **XII 1902** — Nauczyciel Zill wybrany do szkoły w Toruniu. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357472/page/n1/mode/1up)
+
+**1 VII 1906** — Transformator przy Falkenwalde na planie sieci elektrycznej. [118](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
 **1910** — Spis obejmuje 408 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -1084,6 +1098,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 115. [Deutsche Verlustlisten 1914–1919, indeks i skany Verein für Computergenealogie](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
    Wpisy z miejscowością Falkenwalde w powiecie człuchowskim. Na skanach sprawdzono 21 z 58, w tym wszystkie o poległych i zmarłych. Baza na licencji CC0, doi 10.5281/zenodo.18330751. — Odczyt ze skanu · XII 2026
+
+116. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up) · DE  
+   „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938, s. 100. Skład starostwa hamersztyńskiego według lustracji z 1565 roku. Rękopisu nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+117. [Max Toeppen, Historisch-comparative Geographie von Preussen](https://archive.org/details/bub_gb_rNvgBI0ualUC/page/n381/mode/1up) · DE  
+   Gotha 1858. Kościoły katolickie powiatu człuchowskiego. Falkenwalde wśród filii Czarnego i porównanie z wykazem z 1854 roku. — Odczyt ze skanu · XII 2026
+
+118. [Adolf Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) · DE  
+   Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Falkenwalde transformator 10 kW, przy Marienhof 15 kW. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
