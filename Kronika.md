@@ -548,17 +548,37 @@ Na 14 lipca 2007 roku, na godzinę czternastą, zaproszono mieszkańców do nowo
 
 Latem 2001 roku dzieci w Sokolu i Sierpowie miały podobny tydzień. W środę, czwartek i piątek świetlice zapraszały od drugiej do czwartej po południu. W Wyczechach zabawy zaczynały się o godzinę wcześniej. Ośrodek w Czarnem proponował także wtorkowe spotkania w mieście. Ten krótki rozkład z gazety pokazuje, że już sześć lat przed zaproszeniem do nowego budynku planowano w Sokolu zajęcia na wakacje. [75](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8) [57](https://old.cerkiew.net.pl/index.php?glowna=wiadomosci_archiwalne_2007&limit=390)
 
+### Wieś w planie z 2010 roku
+
+15 października 2010 roku zebranie wiejskie przyjęło plan odnowy Sokola, a dwanaście dni później zatwierdziła go rada w Czarnem. Zastąpił starszy plan z marca 2005 roku. W dniu zebrania we wsi mieszkało 126 osób, 64 kobiety i 62 mężczyzn. [163](https://bip.czarne.pl/dokumenty/1705)
+
+Plan nazywa Sokole miejscowością „typowo popegeerowską”. Po likwidacji PGR większość mieszkańców straciła pracę. Część znalazła ją poza wsią, wielu wyjeżdżało za granicę. Agencja Nieruchomości Rolnych miała tu jeszcze 986,63 hektara. 65 gospodarstw indywidualnych liczyło razem 155 hektarów, średnio 2,39 hektara. [163](https://bip.czarne.pl/dokumenty/1705)
+
+Według planu przeważającą część mieszkańców stanowiła mniejszość ukraińska. Jej aktywność wymieniono wśród mocnych stron wsi, obok stawu, sklepu i maszyn rolniczych należących do sołectwa. Do słabych stron zaliczono bezrobocie, brak kanalizacji i dwa autobusy dziennie. Na tej samej liście jest „brak świetlicy”, chociaż nowa stała już od trzech lat. Listę najpewniej przepisano ze starszego planu. [163](https://bip.czarne.pl/dokumenty/1705)
+
+Kanalizacja przyszła dwanaście lat później. Końcowy odbiór robót w Kijnie, Sokolu i Sierpowie wyznaczono na 28 lutego 2022 roku. Zbudowano 18,1 kilometra sieci i 88 podłączeń za 8 116 555,19 zł. [165](https://bip.czarne.pl/pobierz/9964)
+
 ### Od wspólnej biesiady do Otrębus
 
 W 2014 roku powstało Koło Gospodyń Wiejskich w Sokolu. Pięć lat później uczestniczyło w projekcie „Kultura polsko-ukraińska moją kulturą”. Zakończyła go wspólna biesiada. Podczas Hulanki dzieci i dorośli poznawali sztukę robienia motanek i wyplatania z brzozowych witek. Dołączyli też nowi mieszkańcy, którzy przyjechali z powodu wojny w Ukrainie. [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56) [61](https://cckczarne.pl/hulanka-polsko-ukrainska-inicjatywa-kgw-sokole%2C698%2Cpl) [62](https://czluchowinfo.pl/pl/760_czarne/2663_11-sierpnia-hulanka-polsko-ukrainska-2024-spotkanie-kultury-muzyki-i-jedzenia-od-gospodyn.html)
 
 W lipcu 2023 roku w Otrębusach koło przedstawiło prace polowe od siewu do żniw. O zwycięstwie w ogólnopolskim konkursie o Nagrodę Małżonki Prezydenta RP mieszkańcy dowiedzieli się podczas dożynek w Warszawie. 3 lipca 2024 roku Agata Kornhauser-Duda odwiedziła ich w Sokolu. [60](https://weekendfm.pl/?n=109333&slug=koo-gospodyn-wiejskich-z-sokola-w-gminie-czarne-wygrao-konkurs-o-nagrode-mazonki-prezydenta-rp) [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56)
 
+Już w 2020 roku koło zajęło trzecie miejsce w wojewódzkim etapie konkursu „Koło ARiMR w sercu wsi”. [166](https://bip.czarne.pl/pobierz/9125)
+
 W 2025 roku Sokole zdobyło Grand Prix wojewódzkiego turnieju KGW w Bojanie. Dzięki temu 24 października 2026 roku finał odbył się w Czarnem. Wystąpiło czternaście zespołów. Tym razem wygrały Kaszubskie Białki z Pomieczyna. [65](https://weekendfm.pl/?n=129570&slug=mala-wies-z-wielkimi-sukcesami-sokole-sprawilo-ze-gmina-czarne-bedzie-gospodarzem-turnieju-kgw-wojewodztwa-pomorskiego-reportaz) [66](https://czluchowinfo.pl/pl/760_czarne/11682_14-kol-rywalizowalo-w-czarnem-grand-prix-zdobyly-kaszubskie-bialki.html)
+
+### Maszyny nad stawem
+
+23 maja 2025 roku gmina podpisała umowę na urządzenie terenu przy stawie. Kosztowało to 30 tysięcy złotych, z czego 20 tysięcy dało województwo. Mieszkańcy pracowali za darmo. Ogrodzili mały skansen i ustawili w nim maszyny i narzędzia rolnicze, które sami podarowali. Powstała też alejka z ławkami, oświetlenie i tablice o historii rolnictwa. [167](https://bip.czarne.pl/pobierz/13669)
+
+6 października 2025 roku Sokole odebrało nagrodę za trzecie miejsce w konkursie „Piękna Wieś Pomorska”, w kategorii „Wieś”. [167](https://bip.czarne.pl/pobierz/13669)
 
 ### Ile osób wraca tu ze szkoły?
 
 Na koniec 2025 roku w Sokolu było zameldowanych 127 osób, w Kijnie 105. We wrześniu z Sokola do szkoły im. Danuty Siedzikówny ps. „Inka” w Czarnem gmina dowoziła dziesięcioro dzieci, z Kijna czworo. Wykaz obejmuje tylko uczniów korzystających z tych dowozów. [64](https://bip.czarne.pl/pobierz/13669#page=14)
+
+Spis powszechny z marca 2011 roku, który liczy mieszkańców, a nie meldunki, wykazał w Sokolu 139 osób. [164](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
 ![Trzy osoby więcej](assets/gmina14.jpg)
 
@@ -764,9 +784,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2007** — Zaproszenie do nowej świetlicy. [57](https://old.cerkiew.net.pl/index.php?glowna=wiadomosci_archiwalne_2007&limit=390)
 
+**27 X 2010** — Rada zatwierdza plan odnowy. We wsi mieszka 126 osób. [163](https://bip.czarne.pl/dokumenty/1705)
+
+**31 III 2011** — Spis powszechny: 139 mieszkańców. [164](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
 **2014** — Powstaje koło gospodyń. [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56)
 
+**2020** — Trzecie miejsce koła gospodyń w konkursie wojewódzkim. [166](https://bip.czarne.pl/pobierz/9125)
+
+**28 II 2022** — Termin odbioru kanalizacji w trzech wsiach. [165](https://bip.czarne.pl/pobierz/9964)
+
 **2023** — Zwycięstwo w konkursie ogólnopolskim. [60](https://weekendfm.pl/?n=109333&slug=koo-gospodyn-wiejskich-z-sokola-w-gminie-czarne-wygrao-konkurs-o-nagrode-mazonki-prezydenta-rp)
+
+**2025** — Mały skansen nad stawem i trzecie miejsce w konkursie „Piękna Wieś Pomorska”. [167](https://bip.czarne.pl/pobierz/13669)
 
 **2025** — 127 osób zameldowanych w Sokolu. [64](https://bip.czarne.pl/pobierz/13669#page=14)
 
@@ -1427,6 +1457,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 162. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1848, dodatek z ogłoszeniami do nr 49](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1052/mode/1up) · DE  
    S. 653, poz. 43: „Der Hofbesitzer Burghalter zu Abbau Falkenwalde beabsicht […] eine Kartoffel-Stärke und Syrups-Fabrik”. Numer z 6 grudnia, pod ogłoszeniem data 27 stycznia 1848 r. — Odczyt ze skanu · XII 2026
+
+163. [Plan Odnowy Miejscowości Sokole na lata 2010–2017](https://bip.czarne.pl/dokumenty/1705) · PL  
+   Uchwała nr XLVII/298/10 Rady Miejskiej w Czarnem z 27 X 2010 r. Opis wsi na obrazie 9, mieszkańcy i grunty na obrazach 10 i 12, mocne i słabe strony na obrazach 22 i 24. — Odczyt ze skanu · XII 2026
+
+164. [Ludność w miejscowościach statystycznych, spis powszechny 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
+   Arkusz GUS, stan na 31 III 2011 r. Sokole, symbol 0742664: 139 osób, w tym 72 mężczyzn i 67 kobiet. — Odczyt danych · XII 2026
+
+165. [Raport o stanie Gminy Czarne za 2021 rok](https://bip.czarne.pl/pobierz/9964) · PL  
+   S. 27, obraz 31. Kanalizacja Kijna, Sokola i Sierpowa. — Odczyt ze skanu · XII 2026
+
+166. [Raport o stanie Gminy Czarne za 2020 rok](https://bip.czarne.pl/pobierz/9125) · PL  
+   Trzecie miejsce KGW „Sokole” w etapie wojewódzkim konkursu „Koło ARiMR w sercu wsi”. — Tekst cyfrowy · XII 2026
+
+167. [Raport o stanie Gminy Czarne za 2025 rok](https://bip.czarne.pl/pobierz/13669) · PL  
+   S. 65–66, obrazy 67–68, zagospodarowanie terenu przy stawie. S. 61, obraz 63, konkurs „Piękna Wieś Pomorska 2025”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
