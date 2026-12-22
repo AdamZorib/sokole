@@ -186,7 +186,7 @@ Kto uczył po Gehrkem? W grudniu 1899 roku posada w Falkenwalde była wolna. T
 
 Kto gospodarował we wsi na większą skalę? Ogólnoniemiecka książka adresowa z 1906 roku wymienia w Falkenwalde dwóch rolników, Gampa i Henneckego. Imion ani wielkości gospodarstw nie podaje. [121](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
-Nazwisko Gamp pojawia się przy Falkenwalde już dziewięć lat wcześniej. W czerwcu 1897 roku w Toruniu zmarł Erich Neidel, powiatowy inspektor szkolny z Schönsee. Nekrolog podpisała wdowa, Bertha Neidel z domu Gamp. Pogrzeb zapowiedziano na 25 czerwca o siódmej wieczorem „in Hammerstein bezw. Falkenwalde”. Bertha pochodziła więc może z tutejszej rodziny Gampów. Gazeta tego nie mówi. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
+Nazwisko Gamp pojawia się przy Falkenwalde już dziewięć lat wcześniej. W czerwcu 1897 roku w Toruniu zmarł Erich Neidel, powiatowy inspektor szkolny z Schönsee. Nekrolog podpisała wdowa, Bertha Neidel z domu Gamp. Pogrzeb zapowiedziano na 25 czerwca o siódmej wieczorem „in Hammerstein bezw. Falkenwalde”. Bertha pochodziła więc może z tutejszej rodziny Gampów. Gazeta tego nie mówi. W sąsiednim Marienhof, dzisiejszym [Kijnie](https://adamzorib.github.io/kijno/#gamp), Gamp miał majątek już w 1894 roku. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
 
 ### Marienhof i Mockernitz
 
