@@ -62,7 +62,7 @@ W 1545 roku Czarne trzymał już Jan Kościelecki, wojewoda łęczycki. W marc
 
 ### Siedem łanów w 1526 roku
 
-W czerwcu 1526 roku król potwierdził szlachcicom Michałowi Copmanowi i Pawłowi Helwigowi siedem łanów we wsi *Falckenwole* w powiecie człuchowskim. Nazwa pasuje do Sokola. Wpis nie wspomina jednak o Czarnem ani o królewskiej własności, a tych nazwisk nie znamy z innych zapisów o wsi. Pewności więc nie mamy. [152](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0096.html)
+W czerwcu 1526 roku król potwierdził szlachcicom Michałowi Copmanowi i Pawłowi Helwigowi siedem łanów we wsi *Falckenwole* w powiecie człuchowskim. Nazwa pasuje do Sokola. Potwierdza to lustracja z 1664 roku. Przy Sokolu zapisano siedem włók lemańskich, które król Zygmunt nadał w Gdańsku Michałowi Kopmanowi i Pawłowi Helwigkowi. Jest tam rok 1506, najpewniej przez pomyłkę. [218](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [152](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0096.html)
 
 ### Konarscy na starostwie
 
@@ -94,11 +94,21 @@ Starosta Feliks Konarski odprowadził z 41 łanów po 20 groszy. Trzej krawcy w
 
 W lustracji z 1624 roku wieś można odnaleźć pod nazwą *Walkenfelt*. Potem przyszła wojna ze Szwecją z lat 1626–1629. 14 marca 1633 roku Władysław IV oddał starostwo hamersztyńskie na 24 lata staroście Andrzejowi Stanisławowi Sapieże. Sapieha miał osadzić w nim trzydziestu gburów, czterech zagrodników i ludzi innych zawodów. Podziału na wsie streszczenie dokumentu nie podaje. [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [134](https://www.agad.gov.pl/inwentarze/1SumariuszMK180.pdf#page=164)
 
-3 października 1641 roku król zatwierdził Macieja Waleriana Okieńskiego w posiadaniu czterech włók sołeckich we wsi „Falkenwold”. Włóki były opuszczone, a Okieński kupił je od Sapiehy. Razem z nimi nabył trzy puste włóki w „Mansfeld”, najpewniej w Hansfelde, czyli w Nadziejewie. Te włóki leżały więc puste już czternaście lat przed potopem szwedzkim. [133](https://www.agad.gov.pl/inwentarze/7SumariuszMK185.pdf#page=139)
+3 października 1641 roku król zatwierdził Macieja Waleriana Okieńskiego w posiadaniu czterech włók sołeckich we wsi „Falkenwold”. Włóki były opuszczone, a Okieński kupił je od Sapiehy. Razem z nimi nabył trzy puste włóki w „Mansfeld”, czyli w Hansfelde, dzisiejszym Nadziejewie. Te włóki leżały więc puste już czternaście lat przed potopem szwedzkim. [133](https://www.agad.gov.pl/inwentarze/7SumariuszMK185.pdf#page=139)
 
 W 1646 roku, po śmierci Sapiehy, starostwo dostał dożywotnio Michał Karol Radziwiłł. Według streszczenia miał dbać o lasy i granice i nie uciskać poddanych. [135](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141)
 
-W 1664 roku lustratorzy zobaczyli zniszczony folwark i pola leżące odłogiem. Według gminnego omówienia pozostała jedna rodzina chłopska i jeden sołtys. Drugie gospodarstwo sołeckie otrzymał Maciej Okiński, związany też z Nadziejewem. To najpewniej ten sam człowiek co Okieński z 1641 roku. Opis stanu z 1664 roku nie pozwala ustalić daty zniszczenia każdej zagrody. Rękopis tej lustracji opisano w katalogu z 1917 roku, ale sami go nie czytaliśmy. [1](https://czarne.pl/solectwo-sokole.html) [137](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n222/mode/1up)
+### Z czternastu gospodarzy został jeden
+
+10 listopada 1664 roku starostwo opisali lustratorzy, czyli kontrolerzy królewskich dóbr. Przed potopem w „Falkienwoldt” gospodarowało czternastu gburów. Lustratorzy znaleźli jednego, i to „półgburka”, który pracował dla zamku w Czarnem za połowę gospodarza. Czynszu ani zboża jeszcze nie dawał. Oprócz niego było dwóch ogrodników. Przez trzy dni w tygodniu pracowali rękami dla zamku, o własnym jedzeniu. Folwark zniknął, a jego pola leżały pusto. [218](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Wieś nie była jednak bezludna. Różni ludzie, którzy tu mieszkali, brali puste pola w dzierżawę i płacili za nie razem 75 złotych. Ilu ich było, nie zapisano. Sołtys nazywał się Matyasz Bettin. Drugą połowę sołectwa, cztery włóki, trzymał Maciej Okiński na mocy dokumentu z 3 października 1641 roku. To ten sam człowiek co Okieński. Siedem włók lemańskich należało do spadkobierców Pawła Helwigka. [218](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![Falkienwoldt w 1664 roku](assets/lus1664s.webp)
+
+Początek opisu wsi w wydaniu z 1938 roku. „Zahlenangabe fehlt” to uwaga wydawcy, że brakuje liczby. S. 467. [218](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Kościół miał cztery włóki i zboże od gospodarzy. Czarne płaciło mu trzy złote rocznie z gruntu przy karczmie. Lustratorzy wyjaśnili dlaczego: był „matką kościoła Hamersztyńskiego”. Ile razem włók miała wieś, nie wiadomo, bo w rękopisie zostawiono w tym miejscu lukę. [218](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 29 marca 1670 roku król potwierdził zgodę starosty Weyhera na przekazanie sołectwa w Sokolu, w dokumencie „Falkenwold”. Chodziło o szlachcica, którego nazwisko odczytujemy niepewnie, może Laszkowskiego. [200](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2011/pages/PL_1_4_3-11_0087.htm)
 
@@ -124,7 +134,7 @@ Oba prawa odstępowały trzy kobiety z rodu Weyherów. Zofia Konstancja była w
 
 ## 1617–1824 · Co drugą niedzielę z Czarnego
 
-Na obrazie w ołtarzu po bokach ukrzyżowanego Chrystusa stali Matka Boska Bolesna i święty Jan. Pod ścianą znajdowała się stara chrzcielnica. Takie szczegóły drewnianego kościoła świętego Mikołaja zachowały się w opisie księdza Jakuba Fankidejskiego, przytoczonym przez Łukasza Sikorrę. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
+Na obrazie w ołtarzu po bokach ukrzyżowanego Chrystusa stali Matka Boska Bolesna i święty Jan. Pod ścianą znajdowała się stara chrzcielnica. Takie szczegóły drewnianego kościoła świętego Mikołaja zachowały się w opisie księdza Jakuba Fankidejskiego, z 1880 roku. [219](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
 
 ### Kościół pod opieką Czarnego
 
@@ -736,7 +746,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1646** — Starostwo hamersztyńskie przechodzi na Michała Karola Radziwiłła. [135](https://www.agad.gov.pl/inwentarze/11SumariuszMK189.pdf#page=141)
 
-**1664** — Lustratorzy odnotowują zniszczony folwark. [1](https://czarne.pl/solectwo-sokole.html)
+**10 XI 1664** — Lustratorzy znajdują jednego gbura na połowie gospodarstwa. Przed potopem było czternastu. [218](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Folwark zniszczony. [1](https://czarne.pl/solectwo-sokole.html)
 
 **1682** — Falkenwalde w rejestrze podatkowym obok wsi szlacheckich. [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up)
 
@@ -1779,6 +1789,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 217. [Karl Kaerger, Die Sachsengängerei](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
    Berlin (Parey) 1890, tabela XVI, s. 263–264. Falkenwalde: 364 mieszkańców, 5 wyjeżdżających, dochód gruntowy 25,9 marki na osobę. Roku tabela nie podaje. Najnowsze liczby dla powiatu w tekście są z 1888 r. — Odczyt ze skanu · XII 2026
+
+218. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   Toruń 1938, s. 464–468, „Wieś Falkienwoldt”. Lustracja dzierżawy hamersztyńskiej z 10 listopada 1664 roku. W miejscu liczby włók rękopis ma lukę. Rok przywileju Zygmunta wydrukowano jako 1506. — Odczyt ze skanu · XII 2026
+
+219. [Ks. Jakub Fankidejski, Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) · PL  
+   Pelplin 1880, s. 335, „Kościół w Falkenwalde”. Autor powołuje się na przywilej Czarnego i wizytację Trebnica z 1653 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
