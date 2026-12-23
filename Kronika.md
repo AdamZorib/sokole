@@ -280,9 +280,9 @@ W 1862 roku krawiec A. Hartwig z Falkenwalde poprosił pruski parlament o zapomo
 
 Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei, która miała przejść przez Czarne. Z Falkenwalde zapisało się sześciu gospodarzy: Doemicke, Retzlaff, Braun, Henneke, Schimmelpfennig i Herzberg. Z Mokrzenicy zapisali się dwaj Karstenowie. Przy każdym stoi 200 talarów. Lista nie podaje powiatu, ale obok są sąsiednie wsie, a kilka nazwisk powtarza się później w Sokolu. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [191](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
-Na Wielkanoc 1889 roku maturę w gimnazjum w Pile zdał Leo Herzberg. Urodził się w Falkenwalde 28 lipca 1867 roku, a jego ojciec miał tu dobra. Leo chciał pracować w urzędzie podatkowym. Czy jego ojciec to Herzberg z listy kolejowej, nie wiemy. [215](https://archive.org/details/quaestionesdemo00thalgoog/page/n39/mode/2up)
-
 12 lutego 1871 roku w Dijon we Francji pochowano Karla Kottkego z Falkenwalde, żołnierza 21. pułku. Wojna Prus z Francją właśnie się kończyła. Przyczyny śmierci lista pogrzebów nie podaje. [195](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=156)
+
+Na Wielkanoc 1889 roku maturę w gimnazjum w Pile zdał Leo Herzberg. Urodził się w Falkenwalde 28 lipca 1867 roku, a jego ojciec miał tu dobra. Leo chciał pracować w urzędzie podatkowym. Czy jego ojciec to Herzberg z listy kolejowej, nie wiemy. [215](https://archive.org/details/quaestionesdemo00thalgoog/page/n39/mode/2up)
 
 Na początku XX wieku wieś miała także majątek ziemski. W 1903 roku należał do Carla Retzlaffa i obejmował 172 hektary, prawie same pola. Retzlaff trzymał 8 koni, 40 sztuk bydła, 100 owiec i 20 świń. [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) Dwa lata później w całej gminie wiejskiej spisano 417 osób. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html)
 
