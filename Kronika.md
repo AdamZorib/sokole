@@ -280,6 +280,8 @@ W 1862 roku krawiec A. Hartwig z Falkenwalde poprosił pruski parlament o zapomo
 
 Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei, która miała przejść przez Czarne. Z Falkenwalde zapisało się sześciu gospodarzy: Doemicke, Retzlaff, Braun, Henneke, Schimmelpfennig i Herzberg. Z Mokrzenicy zapisali się dwaj Karstenowie. Przy każdym stoi 200 talarów. Lista nie podaje powiatu, ale obok są sąsiednie wsie, a kilka nazwisk powtarza się później w Sokolu. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [191](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
+Na Wielkanoc 1889 roku maturę w gimnazjum w Pile zdał Leo Herzberg. Urodził się w Falkenwalde 28 lipca 1867 roku, a jego ojciec miał tu dobra. Leo chciał pracować w urzędzie podatkowym. Czy jego ojciec to Herzberg z listy kolejowej, nie wiemy. [215](https://archive.org/details/quaestionesdemo00thalgoog/page/n39/mode/2up)
+
 12 lutego 1871 roku w Dijon we Francji pochowano Karla Kottkego z Falkenwalde, żołnierza 21. pułku. Wojna Prus z Francją właśnie się kończyła. Przyczyny śmierci lista pogrzebów nie podaje. [195](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=156)
 
 Na początku XX wieku wieś miała także majątek ziemski. W 1903 roku należał do Carla Retzlaffa i obejmował 172 hektary, prawie same pola. Retzlaff trzymał 8 koni, 40 sztuk bydła, 100 owiec i 20 świń. [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) Dwa lata później w całej gminie wiejskiej spisano 417 osób. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html)
@@ -287,6 +289,8 @@ Na początku XX wieku wieś miała także majątek ziemski. W 1903 roku należa
 Nazwisko Retzlaff pojawia się we wsi dużo wcześniej. W kwietniu 1885 roku u właściciela ziemskiego Retzlaffa wybuchł pożar. W kilka godzin spłonęły dom, przylegające do niego stajnie i dwie stodoły ze zbożem. Zginęło około stu owiec, krowa, dwie jałówki i konie. Płonąca słoma z dachu podpaliła jeszcze stojący osobno dom robotnika dniówkowego. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331254/page/n1/mode/1up)
 
 Gospodarstwo podniosło się z popiołów. W maju 1893 roku Retzlaff podpisywał w Falkenwalde obwieszczenia jako naczelnik okręgu. W 1900 roku był komisarzem ziemskiego towarzystwa kredytowego i zapraszał jego członków na wybory do hotelu w Człuchowie. W czerwcu 1901 roku mianowano go naczelnikiem okręgu urzędowego Krummensee, dzisiejszego Krzemieniewa. [211](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) Imię Carl podaje dopiero księga z 1903 roku. Nie wiemy, czy za każdym razem chodzi o tę samą osobę. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up) [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_044_260143/page/n3/mode/1up) [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
+
+W czerwcu 1895 roku Böttcher z Falkenwalde dostał dyplom za krowy na wystawie zwierząt w Człuchowie. [216](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374/page/n13/mode/2up)
 
 W maju 1927 roku znów się paliło. W poniedziałek po południu ogień objął dom robotników majątku Falkenwalde. Spłonął razem z oborą, a w niej krowa. Gazeta pisała, że pożar miały wywołać dzieci bawiące się zapałkami. Daty dziennej nie podała. Z wydania wynika, że był to najpewniej 2 maja. [213](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74339305/page/n3/mode/1up)
 
@@ -795,6 +799,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1887** — Karl Gehrke uczy 64 dzieci. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
 
 **VIII 1888** — Upadłość gospodarza Mockernitz. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205208/page/n1/mode/1up)
+
+**1889** — Leo Herzberg z Falkenwalde zdaje maturę w Pile. [215](https://archive.org/details/quaestionesdemo00thalgoog/page/n39/mode/2up)
+
+**VI 1895** — Böttcher nagrodzony za krowy na wystawie w Człuchowie. [216](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374/page/n13/mode/2up)
 
 **25 VI 1897** — Zapowiedziany pogrzeb inspektora szkolnego Ericha Neidla, w Hammerstein lub Falkenwalde. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
 
@@ -1758,6 +1766,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 214. [Tomasz Fiałkowski, Struktura parafialna dekanatu chojnickiego do 1945 roku, „Zeszyty Chojnickie” 40, 2024](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) · PL  
    S. 24. Parafie dekanatu według danych z 1578 roku, za tabelą w książce A. Mietza, której nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+215. [Sprawozdanie gimnazjum w Pile, 1889](https://archive.org/details/quaestionesdemo00thalgoog/page/n39/mode/2up) · DE  
+   S. 21, matura na Wielkanoc 1889 r.: „Leo Herzberg, geb. den 28. Juli 1867 zu Falkenwalde Kr. Schlochau”. — Odczyt ze skanu · XII 2026
+
+216. [„Der Gesellige” nr 133, 9 VI 1895 · wystawa zwierząt w Człuchowie](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374/page/n13/mode/2up) · DE  
+   Lista nagród: „Böttcher-Falkenwalde”, „Bernsten-Domslaff 40 Mk.”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
