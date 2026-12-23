@@ -68,6 +68,8 @@ W 1545 roku Czarne trzymał już Jan Kościelecki, wojewoda łęczycki. W marc
 
 W czerwcu 1526 roku król potwierdził szlachcicom Michałowi Copmanowi i Pawłowi Helwigowi siedem łanów we wsi *Falckenwole* w powiecie człuchowskim. Nazwa pasuje do Sokola. Potwierdza to lustracja z 1664 roku. Przy Sokolu zapisano siedem włók lemańskich, które król Zygmunt nadał w Gdańsku Michałowi Kopmanowi i Pawłowi Helwigkowi. Jest tam rok 1506, najpewniej przez pomyłkę. [218](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [152](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0096.html)
 
+Z tych samych lat pochodzi spis dziesięcin arcybiskupa gnieźnieńskiego. Około 1510 roku wieś „Valkenwelt” płaciła od dziewiętnastu łanów, po sześć groszy, razem 114 groszy. To dużo jak na tę okolicę. Miasto Czarne płaciło od jedenastu łanów, Nadziejewo i Domisław po osiem. [258](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109)
+
 ### Konarscy na starostwie
 
 Następny był Feliks Konarski. Zygmunt August oddał mu Czarne i Biały Bór za służbę na dworze. 3 lipca 1567 roku król zapisał te starostwa z wsiami jemu i jego żonie Barbarze na całe życie. Mieli co roku oddawać czwartą część dochodów, czyli kwartę. [150](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) [151](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) To ten sam Konarski, który w 1570 roku rozliczał podatek z Sokola. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
@@ -247,6 +249,8 @@ Ewangelicy z Sokola długo chodzili do kościoła w Czarnem jako goście, na p
 1 grudnia 1885 roku spisano dokładnie tyle samo kobiet co mężczyzn. W 42 domach mieszkalnych żyły 364 osoby. W rubrykach wyznaniowych odnotowano 360 ewangelików i czterech katolików. Dla obu wyznań jako siedzibę parafii podano Hammerstein. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 Po pięciu latach mieszkańców było 398, o 34 więcej. Wieś rosła, gdy w sąsiednim Nadziejewie ludzi ubywało. W 1890 roku spisano 393 ewangelików, czworo katolików i jedną osobę wyznania mojżeszowego. [220](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
+W grudniu 1895 roku naliczono już 425 osób, najwięcej ze znanych nam spisów z XIX wieku. Katolik był tylko jeden. Do tej liczby wliczono dwie osady: Marienhof, czyli Kijno, z 77 mieszkańcami, i Mokrzenicę z 56. W samej wsi mieszkały więc 292 osoby. [257](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 ![Numer 25, okręg Krummensee](assets/s167.jpg)
 
@@ -806,6 +810,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 II 1507** — Zygmunt Stary potwierdza prawa Knutów do Czarnego i trzech wsi. [144](http://agadd2.home.net.pl/metrykalia/MK/0023/PL_1_4_1-023_0030.html)
 
+**1510–1511** — „Valkenwelt” płaci arcybiskupowi dziesięcinę od dziewiętnastu łanów. [258](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109)
+
 **1526–1533** — Tuczyński i Joachim z Drahimia dostają zgody na wykup, Knutowie się utrzymują. [145](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0152.html) [146](http://agadd2.home.net.pl/metrykalia/MK/0043/PL_1_4_1-043_0112.html) [147](http://agadd2.home.net.pl/metrykalia/MK/0047/PL_1_4_1-047_0130.html) [148](http://agadd2.home.net.pl/metrykalia/MK/0048/PL_1_4_1-048_0657.html)
 
 **4 VII 1526** — Nowy przywilej Czarnego nadal nazywa kościół w Sokolu parafialnym. [155](http://agadd2.home.net.pl/metrykalia/MK/0042/PL_1_4_1-042_0152.html)
@@ -913,6 +919,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1890** — Spis: 398 mieszkańców, o 34 więcej niż pięć lat wcześniej. [220](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 **VI 1895** — Böttcher nagrodzony za krowy na wystawie w Człuchowie. [216](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374/page/n13/mode/2up)
+
+**2 XII 1895** — Spis: 425 osób, w tym 77 w Kijnie i 56 w Mokrzenicy. [257](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 **25 VI 1897** — Zapowiedziany pogrzeb inspektora szkolnego Ericha Neidla, w Hammerstein lub Falkenwalde. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
 
@@ -1081,6 +1089,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1868 | 271 | Rok wydania informatora. Wieś, 32 budynki mieszkalne. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1885 | 364 | Spis 1 grudnia, 42 budynki mieszkalne, 1934 ha. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 398 | Spis 1 grudnia. 393 ewangelików, czworo katolików, jedna osoba wyznania mojżeszowego. [220](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
+| 1895 | 425 | Spis 2 grudnia, razem z Kijnem (77) i Mokrzenicą (56). [257](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 417 | Według omówienia leksykonu gmin, w tym 411 ewangelików. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html) |
 | 1910 | 408 | Spis 1 grudnia. Obszar 1941,3 ha. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 440 | Gmina wiejska z Marienhof i Mockernitz. [32](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) |
@@ -2027,6 +2036,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 256. [„Konitzer Tageblatt”, Ławnicy sądu w Czarnem na 1890 rok](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) · DE  
    13 XI 1889, nr 266, s. 3. Wyniki losowania ławników. — Odczyt ze skanu · XII 2026
+
+257. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+   Berlin 1898, powiat Schlochau. Gmina nr 25, s. 156–157, i przypis z nazwami osad. — Odczyt ze skanu · XII 2026
+
+258. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) · PL  
+   Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511. Valkenwelt, 19 łanów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
