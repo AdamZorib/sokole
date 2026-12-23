@@ -832,13 +832,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1939–1942** — Jeńcy ze Stalagu II B skierowani do pracy. [1](https://czarne.pl/solectwo-sokole.html)
 
+**1942** — Siedem telefonów we wsi, jeden w mleczarni. [105](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
+
 **10 VII 1946** — Klementyna Dominas przyjeżdża do Czarnego. Wkrótce wybiera Sokolą Dąbrowę. [68](https://bibliotekacyfrowa.eu/Content/80/PDF/Gryf%201988%2003%200001.pdf#page=26)
 
 **Lato 1946** — Gospodarze dzielą między siebie prace przy szkole. [70](https://bibliotekacyfrowa.eu/Content/82/PDF/gryf8805_001.pdf#page=28)
 
 **ok. 20 VIII 1946** — Zapisy osiemnaściorga dzieci ze wsi i majątku. [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
-
-**1942** — Siedem telefonów we wsi, jeden w mleczarni. [105](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
 
 **1 IX 1946** — Uroczystość rozpoczęcia roku szkolnego 1946/47. [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
@@ -951,9 +951,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Konrad von Jungingen** — Przywilej Czarnego · 1395
 
-**Kasper i Piotr Knutowie** — Dzierżawcy · 1499–1504
+**Kasper i Piotr Knutowie** — Dzierżawcy · od 1499, co najmniej do 1507
 
-**Jerzy Tworkowski** — Zapis na Czarnem · 1484–1499
+**Jerzy Tworkowski** — Zapis na Czarnem · 1478–1499
 
 **Piotr Górski** — Dzierżawca Człuchowa · 1503
 
