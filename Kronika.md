@@ -36,6 +36,8 @@ S. 96. Po formule o pieczęci zmienia się język. Po niemiecku wydawca komentu
 
 Prawa miejskie dostało w 1395 roku Czarne. W przywileju Konrada von Jungingena kościół w Sokolu zachował rangę parafialnego. Kościół w mieście miał być jego filią. Oba obsługiwał ten sam duchowny. W dawnym słowniku geograficznym wydrukowano 1345. Wydanie dokumentów i opracowania historyczne wskazują na 1395 rok. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
 
+W XIV wieku trzy wiejskie kościoły stały tu bardzo blisko siebie. Z Sokola do Sierpowa liczono trzy kilometry, do Nadziejewa cztery. Ksiądz Stanisław Kujot, który w 1903 roku badał, kto zakładał parafie, zastanawiał się, który z nich był pierwszy i służył kiedyś całej okolicy. Z przywileju z 1395 roku wiedział tylko, że kościół w Sokolu miał swoje dochody „z dawna”. Na pytanie o najstarszy napisał: „odpowiedzieć nie możemy”. [221](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70)
+
 Tak samo zapisano to 131 lat później. Czarne straciło stary przywilej w czasie wojny i 4 lipca 1526 roku dostało od Zygmunta Starego nowy, przepisany z dawnych ksiąg. Pleban z miasta ma według niego prowadzić na zawsze kościół parafialny we wsi *Walkenwald*. Może korzystać z jego pól, dochodów i ofiar. To kościół w Sokolu ma być prawdziwą farą, a kościół w Czarnem jego filią. Czy w 1526 roku tak było naprawdę, czy tylko powtórzono dawne słowa, nie wiemy. [155](http://agadd2.home.net.pl/metrykalia/MK/0042/PL_1_4_1-042_0152.html)
 
 W Sokolu był też folwark samego zakonu. Historyk Karl Kasiske wymienia cztery takie gospodarstwa w komturii człuchowskiej i dodaje, że tutejsze działało przez pewien czas. Max Töppen, który wcześniej czytał rachunki zakonu, był ostrożniejszy. Znalazł tu w 1377 i 1382 roku duże zapasy zboża, takie jak później w Czarnem, ale żadnego śladu inwentarza. [210](https://www.digitale-sammlungen.de/de/view/bsb11039364?page=473) Może był to więc przede wszystkim spichlerz. Potem przyszła wojna. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię. W Sokolu z 49 włók pustką leżały 42. Przywilej z 1363 roku mówił o 61 włókach czynszowych. Skąd ta różnica, nie wiemy. [132](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -1803,6 +1805,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 220. [Stefan Ramułt, Statystyka ludności kaszubskiej](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
    Kraków 1899, s. 173 i 178. Falkenwalde, liczby ze spisu z 1 grudnia 1890 roku. — Odczyt ze skanu · XII 2026
+
+221. [Ks. Stanisław Kujot, Kto założył parafie w dzisiejszej dyecezyi chełmińskiej?, cz. 1](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) · PL  
+   1903, s. 312–313. Kościoły w Falkenwalde, Breitenfelde i Hannsfelde. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
