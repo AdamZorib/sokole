@@ -60,6 +60,10 @@ Knutów próbowano potem kilka razy wykupić lub odsunąć. Wpisy z lat 1526, 1
 
 W 1545 roku Czarne trzymał już Jan Kościelecki, wojewoda łęczycki. W marcu 1546 roku Janusz Kościelecki oddał królowi stare zapisy długów na dobrach człuchowskich, jeszcze z czasów Kazimierza Jagiellończyka. Wpis powtarza z nich listę ponad trzydziestu wsi. Sokole nosi na niej nazwę *Valquolt*, a stronę dalej *Walquot*. Taka lista nie dowodzi, kto trzymał te wsie w 1546 roku. [149](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html)
 
+### Siedem łanów w 1526 roku
+
+W czerwcu 1526 roku król potwierdził szlachcicom Michałowi Copmanowi i Pawłowi Helwigowi siedem łanów we wsi *Falckenwole* w powiecie człuchowskim. Nazwa pasuje do Sokola. Wpis nie wspomina jednak o Czarnem ani o królewskiej własności, a tych nazwisk nie znamy z innych zapisów o wsi. Pewności więc nie mamy. [152](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0096.html)
+
 ### Konarscy na starostwie
 
 Następny był Feliks Konarski. Zygmunt August oddał mu Czarne i Biały Bór za służbę na dworze. 3 lipca 1567 roku król zapisał te starostwa z wsiami jemu i jego żonie Barbarze na całe życie. Mieli co roku oddawać czwartą część dochodów, czyli kwartę. [150](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) [151](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) To ten sam Konarski, który w 1570 roku rozliczał podatek z Sokola. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
@@ -69,8 +73,6 @@ W czerwcu 1576 roku Stefan Batory chciał odebrać Konarskim starostwo, bo nie 
 Wiosną 1577 roku ziemią zarządzała wdowa po Feliksie. Pomorski książę Kazimierz oskarżył ją wtedy o zajęcie gruntu Linow w okolicy Bobolic. [159](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm) [160](https://archive.org/details/10000743bsb/page/n91) Król zakazał jej zmian do czasu wytyczenia granicy. [153](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm) Spór nie dotyczył Sokola. Opisuje go [kronika Domisławia](https://adamzorib.github.io/domislaw/#wdowa).
 
 Następnym starostą był Michał Konarski. Dostał starostwo na całe życie za walkę przy oblężeniu Pskowa. Daty nadania nie znamy. 3 marca 1585 roku Batory rozszerzył dożywocie na żonę Michała, Dorotę z Rembowa. [154](http://agadd2.home.net.pl/metrykalia/MK/0133/PL_1_4_1-133_0385.html)
-
-Osobna zagadka pochodzi z czerwca 1526 roku. Król potwierdził wtedy szlachcicom Michałowi Copmanowi i Pawłowi Helwigowi siedem łanów we wsi *Falckenwole* w powiecie człuchowskim. Nazwa pasuje do Sokola. Wpis nie wspomina jednak o Czarnem ani o królewskiej własności, a tych nazwisk nie znamy z innych zapisów o wsi. Pewności więc nie mamy. [152](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0096.html)
 
 ## 1565–1664 · Miód do Gdańska, czynsz do zamku
 
@@ -124,9 +126,9 @@ Oba prawa odstępowały trzy kobiety z rodu Weyherów. Zofia Konstancja była w
 
 Na obrazie w ołtarzu po bokach ukrzyżowanego Chrystusa stali Matka Boska Bolesna i święty Jan. Pod ścianą znajdowała się stara chrzcielnica. Takie szczegóły drewnianego kościoła świętego Mikołaja zachowały się w opisie księdza Jakuba Fankidejskiego, przytoczonym przez Łukasza Sikorrę. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
 
-### Cztery funty wosku na Trzech Króli
+### Kościół pod opieką Czarnego
 
-Do świadczeń miasta należały trzy guldeny i cztery funty wosku rocznie. W 1617 roku arcybiskup Wawrzyniec Gembicki podporządkował kościół w Sokolu parafii w Czarnem. Zaliczył go też do nowego dekanatu czarneńskiego. [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up) Duchowny z miasta odprawiał tu nabożeństwo zwykle co drugą niedzielę. Odwróciła się zależność opisana w przywileju miejskim. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde)
+W 1617 roku arcybiskup Wawrzyniec Gembicki podporządkował kościół w Sokolu parafii w Czarnem. Zaliczył go też do nowego dekanatu czarneńskiego. [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up) Duchowny z miasta odprawiał tu nabożeństwo zwykle co drugą niedzielę. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde)
 
 Max Toeppen wymienił w 1858 roku Sokole wśród czterech dawnych filii katolickiej parafii w Czarnem. Pozostałe to Nadziejewo, Domisław i Łoża. Dodał, że w wykazie z 1854 roku zostało z nich tylko Nadziejewo. [117](https://archive.org/details/bub_gb_rNvgBI0ualUC/page/n381/mode/1up)
 
@@ -138,17 +140,17 @@ W 1727 roku prawo miejskie w Gdańsku otrzymał Martin George Dittmar z Falke
 
 ### Dziewiętnaście wpisów z lat 1772–1773
 
-Najlepszym hasłem do szukania w indeksie pruskiego katastru jest *Falckenwalde*, z dodatkowym c. Po wskazaniu okręgu Hammerstein i powiatu Schlochau zostaje dziewiętnaście pozycji z tą samą końcówką numeru mikrofilmu i oznaczeniami 6041, 46, 21. W serii 6039 pojawia się też skrót *Falckenwal*. Dopisanie drugiej serii jako nowych rodzin prowadziłoby do powtórzeń. [14](https://www.odessa3.org/collections/land/wprussia/) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
+Po rozbiorze pruscy urzędnicy spisali gospodarzy i ich ziemię. Taki spis to kataster. W zapisach z lat 1772–1773 przy *Falckenwalde* w powiecie Schlochau, czyli człuchowskim, jest dziewiętnaście wpisów. Druga seria powtarza te same rodziny. [14](https://www.odessa3.org/collections/land/wprussia/) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
 
 Pierwszą część listy tworzą Christ. Adam, wdowa Bartelsche, Daniel Franck, Johan Franck i Christ. Greger. Przy nazwisku Heller imię zastępuje znak zapytania. Następni są Johan Ingwer i Mich. Jacob. [15](https://www.odessa3.org/collections/land/wprussia/link/kk-a.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) [17](https://www.odessa3.org/collections/land/wprussia/link/kk-e.txt) [18](https://www.odessa3.org/collections/land/wprussia/link/kk-g.txt) [19](https://www.odessa3.org/collections/land/wprussia/link/kk-h.txt)
 
-Dalej zapisano Johana Ketzella, Martina Koniga, Ludwiga Krausego, Johana Putzwaldta, wdowę Richterin, Johana Ruskj i Johana Rutza. W przypisach zachowano oryginalną kolejność nazwiska i imienia. [20](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) [21](https://www.odessa3.org/collections/land/wprussia/link/kk-k2.txt) [22](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
+Dalej zapisano Johana Ketzella, Martina Koniga, Ludwiga Krausego, Johana Putzwaldta, wdowę Richterin, Johana Ruskj i Johana Rutza. [20](https://www.odessa3.org/collections/land/wprussia/link/kk-k1.txt) [21](https://www.odessa3.org/collections/land/wprussia/link/kk-k2.txt) [22](https://www.odessa3.org/collections/land/wprussia/link/kk-p.txt) [23](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt)
 
 Listę zamykają Paul Schultz, Ludwig Utke, Christ. Wentzlaff i Mich. Werner. Indeks wymienia głowy gospodarstw. W odpisach, które posłużyły do jego sporządzenia, można także szukać liczb dzieci i zatrudnionych pracowników. Dziewiętnaście wpisów nie oznacza dziewiętnastu mieszkańców. [24](https://www.odessa3.org/collections/land/wprussia/link/kk-s1.txt) [25](https://www.odessa3.org/collections/land/wprussia/link/kk-t.txt) [26](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [14](https://www.odessa3.org/collections/land/wprussia/)
 
 Johan Ingwer z tej listy to być może sołtys. Według Maasa król potwierdził sołectwo Johannesowi Engwerowi w 1731 i 1766 roku. W rejestrach kancelarii tego nazwiska nie znaleźliśmy. Pod 1731 rokiem są tam Schulzowie, a w 1766 roku nazwiska nie wpisano. [203](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=86)
 
-Ilu ludzi kryło się za tymi nazwiskami? Georg Dabinnus policzył z odpisów katastru, że w Sokolu mieszkały 102 osoby. Wieś miała 15 włók i jednego sołtysa. W Mokrzenicy, folwarku należącym do miasta, było 10 włók i 24 mieszkańców. [202](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141)
+Ilu ludzi kryło się za tymi nazwiskami? Georg Dabinnus policzył z odpisów katastru, że w Sokolu mieszkały 102 osoby. Wieś miała 15 włók i jednego sołtysa. Inny badacz, Walther Maas, pisał o dziewięciu włókach i pięciu chłopach. Skąd różnica, nie wiemy. W Mokrzenicy, folwarku należącym do miasta, było 10 włók i 24 mieszkańców. [202](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141)
 
 ### Dwa stare spisy, 1789 i 1821
 
@@ -178,7 +180,7 @@ Co się stało z dobrami po Unruhu? Najpóźniej na początku 1828 roku miały 
 
 W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część majątku zadłużonego landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Kiedy Gerdes je kupił i od kogo, nie wiemy. [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
-Gerdes najpewniej już wtedy nie żył. We wrześniu 1823 roku ogłoszono licytację rzeczy po zmarłym landracie Gerdesie. Miała się zacząć 7 października w Niewieścinie koło Świecia. Na sprzedaż były między innymi meble, porcelana, książki i powóz na resorach. [179](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) W kwietniu 1825 roku kurator szukał dzierżawcy dla Łoży i Wyczech z majątku po zmarłym landracie Gerdesie. Chętni mieli przyjść 16 maja do dworu w Hammersteinie. [180](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) Nazwisko i tytuł są te same co w ogłoszeniu z 1833 roku, a majątek z 1825 roku obejmował sąsiednie dobra. Chodzi więc najpewniej o jednego człowieka. Jeśli tak, dobra Hammerstein licytowano co najmniej dziewięć lat po jego śmierci.
+Gerdes najpewniej już wtedy nie żył. Rzeczy po zmarłym landracie Gerdesie licytowano już jesienią 1823 roku. [179](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) Dwa lata później kurator szukał dzierżawcy dla Łoży i Wyczech z majątku po nim. [180](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) Tytuł i nazwisko są te same, chodzi więc najpewniej o jednego człowieka. Jeśli tak, dobra Hammerstein licytowano co najmniej dziewięć lat po jego śmierci.
 
 W lipcu 1834 roku dobra miał już w rękach Landschaft, czyli ziemskie towarzystwo kredytowe Prus Zachodnich. Jego dyrekcja w Bydgoszczy ogłosiła, że dobra Hammerstein przysądzono jej i że chce je sprzedać dalej. Najpewniej przejęła je za niespłacony dług. Dłużnikiem był najpewniej Gerdes. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
@@ -244,27 +246,9 @@ Nauczyciel miał też inny obowiązek. W 1850 roku co dwa tygodnie i w święta 
 
 Między Buthem a Gehrkem uczył tu Orthmann. W styczniu 1857 roku rejencja wpisała go na listę ewangelickich nauczycieli, którzy mogli przygotowywać chłopców do seminarium nauczycielskiego. Imienia lista nie podaje. W pobliskim Sierpowie uczył wtedy Samuel Orthmann. Czy byli spokrewnieni, nie wiemy. [129](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
 
-W 1862 roku krawiec A. Hartwig z Falkenwalde poprosił pruski parlament o zapomogę na hodowlę jedwabników. Czy ją dostał, nie wiemy. [194](https://www.digitale-sammlungen.de/de/view/bsb10517784?page=290)
-
-Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei, która miała przejść przez Czarne. Z Falkenwalde zapisało się sześciu gospodarzy: Doemicke, Retzlaff, Braun, Henneke, Schimmelpfennig i Herzberg. Z Mokrzenicy zapisali się dwaj Karstenowie. Przy każdym stoi 200 talarów. Lista nie podaje powiatu, ale obok są sąsiednie wsie, a kilka nazwisk powtarza się później w Sokolu. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [191](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
-
-12 lutego 1871 roku w Dijon we Francji pochowano Karla Kottkego z Falkenwalde, żołnierza 21. pułku. Wojna Prus z Francją właśnie się kończyła. Przyczyny śmierci lista pogrzebów nie podaje. [195](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=156)
-
 ![Nauczyciel Karl Gehrke](assets/pom132.jpg)
 
 B. Pompecki, s. 124, pozycja 17. Po nazwie wsi typ szkoły, liczba nauczycieli i uczniów. W ostatnich dwóch liniach dane nauczyciela. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
-
-Na początku XX wieku wieś miała także majątek ziemski. W 1903 roku należał do Carla Retzlaffa i obejmował 172 hektary, prawie same pola. Retzlaff trzymał 8 koni, 40 sztuk bydła, 100 owiec i 20 świń. [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) Dwa lata później w całej gminie wiejskiej spisano 417 osób. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html)
-
-Nazwisko Retzlaff pojawia się we wsi dużo wcześniej. W kwietniu 1885 roku u właściciela ziemskiego Retzlaffa wybuchł pożar. W kilka godzin spłonęły dom, przylegające do niego stajnie i dwie stodoły ze zbożem. Zginęło około stu owiec, krowa, dwie jałówki i konie. Płonąca słoma z dachu podpaliła jeszcze stojący osobno dom robotnika dniówkowego. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331254/page/n1/mode/1up)
-
-Gospodarstwo podniosło się z popiołów. W maju 1893 roku Retzlaff podpisywał w Falkenwalde obwieszczenia jako naczelnik okręgu. W 1900 roku był komisarzem ziemskiego towarzystwa kredytowego i zapraszał jego członków na wybory do hotelu w Człuchowie. W czerwcu 1901 roku mianowano go naczelnikiem okręgu urzędowego Krummensee, dzisiejszego Krzemieniewa. [211](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) Imię Carl podaje dopiero księga z 1903 roku. Nie wiemy, czy za każdym razem chodzi o tę samą osobę. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up) [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_044_260143/page/n3/mode/1up) [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
-
-Kto gospodarował we wsi na większą skalę? Ogólnoniemiecka książka adresowa z 1906 roku wymienia w Falkenwalde dwóch rolników, Gampa i Henneckego. Imion ani wielkości gospodarstw nie podaje. [121](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
-
-Nazwisko Gamp pojawia się przy Falkenwalde już dziewięć lat wcześniej. W czerwcu 1897 roku w Toruniu zmarł Erich Neidel, powiatowy inspektor szkolny z Schönsee. Nekrolog podpisała wdowa, Bertha Neidel z domu Gamp. Pogrzeb zapowiedziano na 25 czerwca o siódmej wieczorem „in Hammerstein bezw. Falkenwalde”. Bertha pochodziła więc może z tutejszej rodziny Gampów. Gazeta tego nie mówi. W sąsiednim Marienhof, dzisiejszym [Kijnie](https://adamzorib.github.io/kijno/#gamp), Gamp miał majątek już w 1894 roku. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
-
-W październiku 1911 roku gazeta z Torunia podała, że właściciel ziemski Schewe sprzedał swoje gospodarstwo w Falkenwalde. Dostał 160 000 marek. Około trzech lat wcześniej sam kupił je za 90 000. Nabywcą był Hoffmann z Mossin, [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) czyli z dzisiejszych Mosin. [182](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) Wielkości gospodarstwa gazeta nie podaje. Nie wiemy też, czy wcześniej należało do Retzlaffa.
 
 Kto uczył po Gehrkem? W grudniu 1899 roku posada w Falkenwalde była wolna. Trzy lata później odchodził stąd nauczyciel Zill. Rada miejska Torunia wybrała go do pierwszej szkoły gminnej w mieście. Ani daty jego przyjazdu do Sokola, ani imienia gazeta nie podała. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463401/page/n1/mode/1up) [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357472/page/n1/mode/1up)
 
@@ -286,7 +270,27 @@ Okładka siódmego rocznika almanachu wydawanego w Gdańsku. Na dole reklama pr
 
 S. 91. W części Kreis Schlochau wieś Falkenwalde występuje w pierwszej grupie, szkół z jednym nauczycielem. [31](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
-W 1927 roku uczyły już dwie osoby. Klasy były dwie, uczniów 69. Obok położonej w powiecie Schlochau szkoły wydrukowano szkołę o identycznej nazwie w powiecie Schwerin. Łatwo w ten sposób odjąć wsi dwadzieścioro dwoje dzieci. Nowy budynek szkolny gmina datuje na 1929 rok. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up) [1](https://czarne.pl/solectwo-sokole.html) [34](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+W 1927 roku uczyły już dwie osoby. Klasy były dwie, uczniów 69. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up) Nowy budynek szkolny gmina datuje na 1929 rok. [1](https://czarne.pl/solectwo-sokole.html) [34](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=25&_Seria_delta=100&_Seria_id_serii=486204&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+### Krawiec, żołnierz i gospodarze
+
+W 1862 roku krawiec A. Hartwig z Falkenwalde poprosił pruski parlament o zapomogę na hodowlę jedwabników. Czy ją dostał, nie wiemy. [194](https://www.digitale-sammlungen.de/de/view/bsb10517784?page=290)
+
+Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei, która miała przejść przez Czarne. Z Falkenwalde zapisało się sześciu gospodarzy: Doemicke, Retzlaff, Braun, Henneke, Schimmelpfennig i Herzberg. Z Mokrzenicy zapisali się dwaj Karstenowie. Przy każdym stoi 200 talarów. Lista nie podaje powiatu, ale obok są sąsiednie wsie, a kilka nazwisk powtarza się później w Sokolu. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [191](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
+
+12 lutego 1871 roku w Dijon we Francji pochowano Karla Kottkego z Falkenwalde, żołnierza 21. pułku. Wojna Prus z Francją właśnie się kończyła. Przyczyny śmierci lista pogrzebów nie podaje. [195](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=156)
+
+Na początku XX wieku wieś miała także majątek ziemski. W 1903 roku należał do Carla Retzlaffa i obejmował 172 hektary, prawie same pola. Retzlaff trzymał 8 koni, 40 sztuk bydła, 100 owiec i 20 świń. [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) Dwa lata później w całej gminie wiejskiej spisano 417 osób. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html)
+
+Nazwisko Retzlaff pojawia się we wsi dużo wcześniej. W kwietniu 1885 roku u właściciela ziemskiego Retzlaffa wybuchł pożar. W kilka godzin spłonęły dom, przylegające do niego stajnie i dwie stodoły ze zbożem. Zginęło około stu owiec, krowa, dwie jałówki i konie. Płonąca słoma z dachu podpaliła jeszcze stojący osobno dom robotnika dniówkowego. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331254/page/n1/mode/1up)
+
+Gospodarstwo podniosło się z popiołów. W maju 1893 roku Retzlaff podpisywał w Falkenwalde obwieszczenia jako naczelnik okręgu. W 1900 roku był komisarzem ziemskiego towarzystwa kredytowego i zapraszał jego członków na wybory do hotelu w Człuchowie. W czerwcu 1901 roku mianowano go naczelnikiem okręgu urzędowego Krummensee, dzisiejszego Krzemieniewa. [211](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) Imię Carl podaje dopiero księga z 1903 roku. Nie wiemy, czy za każdym razem chodzi o tę samą osobę. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up) [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_044_260143/page/n3/mode/1up) [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
+
+Kto gospodarował we wsi na większą skalę? Ogólnoniemiecka książka adresowa z 1906 roku wymienia w Falkenwalde dwóch rolników, Gampa i Henneckego. Imion ani wielkości gospodarstw nie podaje. [121](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
+
+Nazwisko Gamp pojawia się przy Falkenwalde już dziewięć lat wcześniej. W czerwcu 1897 roku w Toruniu zmarł Erich Neidel, powiatowy inspektor szkolny z Schönsee. Nekrolog podpisała wdowa, Bertha Neidel z domu Gamp. Pogrzeb zapowiedziano na 25 czerwca o siódmej wieczorem „in Hammerstein bezw. Falkenwalde”. Bertha pochodziła więc może z tutejszej rodziny Gampów. Gazeta tego nie mówi. W sąsiednim Marienhof, dzisiejszym [Kijnie](https://adamzorib.github.io/kijno/#gamp), Gamp miał majątek już w 1894 roku. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
+
+W październiku 1911 roku gazeta z Torunia podała, że właściciel ziemski Schewe sprzedał swoje gospodarstwo w Falkenwalde. Dostał 160 000 marek. Około trzech lat wcześniej sam kupił je za 90 000. Nabywcą był Hoffmann z Mossin, [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) czyli z dzisiejszych Mosin. [182](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) Wielkości gospodarstwa gazeta nie podaje. Nie wiemy też, czy wcześniej należało do Retzlaffa.
 
 ![Dwa razy Falkenwalde](assets/klasa.jpg)
 
@@ -306,7 +310,9 @@ S. 18. Pierwszy wycinek pokazuje gminę nr 25, drugi objaśnienie u dołu stron
 
 Latem 1888 roku gospodarz Mockernitz zbankrutował. Prasa ukryła go pod literą K. i nie rozstrzygnęła, czy był właścicielem, czy dzierżawcą. W lipcu 1896 roku był tu już Berg. Szukał wychowawczyni z egzaminem, bez wymogu nauki muzyki. Wieczorem 21 października 1899 roku zapaliła się jego stodoła. Spłonęły wszystkie budynki gospodarcze i dom robotników, a w nich zboże, pasza, cztery jałówki i świnia. Budynki były ubezpieczone bardzo nisko, a to, co w nich stało, wcale. [192](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_251_259495/page/n1/mode/1up) W czerwcu 1910 roku majątek porucznika Vogta kupił za 103 tysiące marek Zühlsdorf, gospodarz spod Pasłęka. [193](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_I_140_165257/page/n5/mode/1up) W grudniu 1915 roku Zühlsdorff nadal był tu właścicielem. Potrzebował nieżonatego stangreta i godził się na inwalidę wojennego, byle ten mógł pracować także w polu. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205208/page/n1/mode/1up) [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_164_257727/page/n7/mode/1up) [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.288.16908025/page/n9/mode/1up)
 
-Poligon dawał się we znaki także mieszkańcom Sokola. 15 lipca 1899 roku 36. pułk artylerii polowej strzelał ostrą amunicją między Trabehn, Hammerstein, Falkenwalde a Marienhof. Od szóstej do dziewiątej rano drogi i pola w tej okolicy były zamknięte. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
+### Obok poligonu
+
+Pod Czarnem był poligon artylerii. Dawał się we znaki mieszkańcom okolicy. 15 lipca 1899 roku 36. pułk artylerii polowej strzelał ostrą amunicją między Trabehn, Hammerstein, Falkenwalde a Marienhof. Od szóstej do dziewiątej rano drogi i pola w tej okolicy były zamknięte. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
 
 Latem 1902 roku o Mokrzenicy przeczytano nawet w Ameryce. Niemiecka gazeta ze Scranton w Pensylwanii doniosła o wypadku parobka Molkenthina. Znalazł w miejskim lesie pocisk, który przyleciał z poligonu artylerii. Zabrał go do domu i próbował rozbroić. Wybuch ciężko go poranił. [82](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1902-07-10_1/page/n6/mode/1up)
 
@@ -330,17 +336,17 @@ Program opieki nad zabytkami, s. 34. Punkt 7 opisuje zachowaną formę wsi i ni
 
 ### Hugo Kuntz i formy do sera
 
-Znak na mapie nie podaje nazwiska mleczarza, ale podaje je pismo branżowe. Na początku 1914 roku H. Kuntz z parowej mleczarni w Falkenwalde zrezygnował z wyrobu sera. Tanio sprzedawał 350 prawie nowych form do małych serków śniadaniowych, razem ze skrzynkami do odwracania i lejkiem. [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up)
+Znak na mapie nie podaje nazwiska mleczarza, ale podaje je pismo branżowe. Najpierw, latem 1911 roku, jest tam tylko oferta pracy: młodemu pomocnikowi proponowano 30 marek miesięcznie i utrzymanie. [100](https://archive.org/details/molkereizeitung252unse/page/n98/mode/1up) Na początku 1914 roku H. Kuntz z parowej mleczarni w Falkenwalde zrezygnował z wyrobu sera. Tanio sprzedawał 350 prawie nowych form do małych serków śniadaniowych, razem ze skrzynkami do odwracania i lejkiem. [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up)
 
 ![Formy do sera tanio sprzedam](assets/kuntz.webp)
 
 „Molkerei-Zeitung”, nr 11 z 1914 r. Podpisał H. Kuntz, właściciel parowej mleczarni w Falkenwalde. [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up)
 
-We wrześniu 1915 roku to samo pismo wymieniło Hugona Kuntza, właściciela mleczarni, wśród odznaczonych Krzyżem Żelaznym. Służył jako zastępca oficera. Na przełomie 1923 i 1924 roku mleczarnia pozbywała się urządzeń do sera harceńskiego. W styczniu 1929 roku pracy szukał jej maślarz. [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up) [89](https://archive.org/details/molkereizeitung372unse/page/n731/mode/1up) [90](https://archive.org/details/molkereizeitung431unse/page/n61/mode/1up)
+We wrześniu 1915 roku to samo pismo wymieniło Hugona Kuntza, właściciela mleczarni, wśród odznaczonych Krzyżem Żelaznym. Służył jako zastępca oficera. [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up)
 
-Kuntz wrócił z wojny do mleczarstwa, a z czasem także do serów. W sierpniu 1921 roku miał co tydzień do sprzedania kilka cetnarów pełnotłustego sera limburskiego. Skrzynie musiał przysłać kupujący. W grudniu szukał pomocnika do każdej pracy. Kandydat miał też zajmować się koniem, a najlepiej, żeby znał się na wyrobie sera harceńskiego. [106](https://archive.org/details/molkereizeitung352unse/page/n313/mode/1up) [107](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up)
+Kuntz wrócił z wojny do mleczarstwa. W 1919 roku zakład nazywał się już mleczarnią i serowarnią serów miękkich. Szukał samodzielnego fachowca od sera harceńskiego i obiecywał wysoką płacę. [101](https://archive.org/details/molkereizeitung332unse/page/n58/mode/1up) W sierpniu 1921 roku miał co tydzień do sprzedania kilka cetnarów pełnotłustego sera limburskiego. Skrzynie musiał przysłać kupujący. W grudniu szukał pomocnika do każdej pracy. Kandydat miał też zajmować się koniem, a najlepiej, żeby znał się na wyrobie sera harceńskiego. [106](https://archive.org/details/molkereizeitung352unse/page/n313/mode/1up) [107](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up)
 
-W marcu 1923 roku mleczarnia sprzedawała wyposażenie do sera harceńskiego. W ogłoszeniu wymieniła maszynę „Lübbers Automat”, około 600 ram do układania serów i 27 wózków. Pod spodem dodała samochód: sześcioosobowego opla z 1912 roku, ze skórzanymi siedzeniami, po pełnym remoncie. Chętni do korespondencji mieli dołączyć znaczek na odpowiedź. Czy sprzedaż doszła do skutku, nie wiemy. [108](https://archive.org/details/molkereizeitung371unse/page/n394/mode/1up)
+W marcu 1923 roku mleczarnia sprzedawała wyposażenie do sera harceńskiego. W ogłoszeniu wymieniła maszynę „Lübbers Automat”, około 600 ram do układania serów i 27 wózków. Pod spodem dodała samochód: sześcioosobowego opla z 1912 roku, ze skórzanymi siedzeniami, po pełnym remoncie. Chętni do korespondencji mieli dołączyć znaczek na odpowiedź. Czy auto znalazło kupca, nie wiemy. [108](https://archive.org/details/molkereizeitung371unse/page/n394/mode/1up) Na przełomie 1923 i 1924 roku mleczarnia znów pozbywała się urządzeń do sera harceńskiego. [89](https://archive.org/details/molkereizeitung372unse/page/n731/mode/1up)
 
 ![Serownia i opel w jednym ogłoszeniu](assets/opel23.webp)
 
@@ -348,9 +354,11 @@ W marcu 1923 roku mleczarnia sprzedawała wyposażenie do sera harceńskiego. W
 
 W styczniu 1926 roku pismo wymieniło firmę „Molkerei und Weichkäserei Hugo Kuntz” i jej właściciela. Kilka miesięcy później Kuntz wysłał sery na 32. wystawę wędrowną Niemieckiego Towarzystwa Rolniczego we Wrocławiu. Na liście z 1 czerwca ma dwa wyróżnienia w klasie serów typu limburskiego: za ser steinbuski i za romadur. Nie były to nagrody. Pierwsze i drugie miejsca wydrukowano osobno. [109](https://archive.org/details/molkereizeitung401unse/page/n193/mode/1up) [110](https://archive.org/details/molkereizeitung401unse/page/n1154/mode/1up)
 
+Wiosną 1927 roku można się tu było uczyć wyrobu miękkich serów algowskich. [102](https://archive.org/details/molkereizeitung411unse/page/n953/mode/1up)
+
 Kupców trzeba było jednak szukać. Na początku 1928 roku mleczarnia szukała wypłacalnego stałego odbiorcy na dwudziestoprocentowy romadur. W tym samym numerze pytała o używany wóz do sprzedaży mleka, na 300 do 500 litrów. Jeszcze w styczniu proponowała też ser limburski, prosto ze stołu do solenia. [111](https://archive.org/details/molkereizeitung421unse/page/n19/mode/1up) [112](https://archive.org/details/molkereizeitung421unse/page/n71/mode/1up)
 
-Z ogłoszeń o pracę widać, jak zmieniał się wyrób. Latem 1911 roku młodemu pomocnikowi proponowano 30 marek miesięcznie i utrzymanie. W 1919 roku zakład nazywał się już mleczarnią i serowarnią serów miękkich. Szukał samodzielnego fachowca od sera harceńskiego i obiecywał wysoką płacę. Wiosną 1927 roku można się tu było uczyć wyrobu miękkich serów algowskich, a latem 1929 roku potrzebny był maślarz, który potrafi zrobić masło najlepszej jakości. [100](https://archive.org/details/molkereizeitung252unse/page/n98/mode/1up) [101](https://archive.org/details/molkereizeitung332unse/page/n58/mode/1up) [102](https://archive.org/details/molkereizeitung411unse/page/n953/mode/1up) [103](https://archive.org/details/molkereizeitung432unse/page/n125/mode/1up)
+W styczniu 1929 roku pracy szukał tutejszy maślarz, a latem mleczarnia szukała maślarza, który potrafi zrobić masło najlepszej jakości. [90](https://archive.org/details/molkereizeitung431unse/page/n61/mode/1up) [103](https://archive.org/details/molkereizeitung432unse/page/n125/mode/1up)
 
 ### Dwaj żołnierze z Falkenwalde
 
@@ -412,9 +420,11 @@ W wykazie zespołu Ost-Dok 3 pod pozycją 22 dla powiatu Schlochau odnotowano j
 
 W niemieckiej księdze gości dawnego powiatu 30 maja 2006 roku ktoś podpisany nazwiskiem Buchholz pytał o rodziców Karla Dumkego, urodzonego według tego wpisu w listopadzie 1885 roku w Falkenwalde. W jednym zdaniu pojawia się też Barkenfelde, dzisiejsze Barkowo. Wpis jest początkiem poszukiwań. Nie rozstrzyga, czy rodzina mieszkała w Sokolu jeszcze w 1945 roku. [40](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
+### Nowi sąsiedzi
+
 Po wojnie do domów w Sokolu wprowadzały się rodziny z innych części Polski. W publikacji przygotowanej z udziałem miejscowego koła gospodyń opisano, jak w nowym miejscu przetrwały dawne więzi krewnych i sąsiadów. Wśród przybyłych było wiele rodzin ukraińskich. Publikacja nie podaje dróg przyjazdu poszczególnych rodzin. [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56)
 
-Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [206](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [207](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+Ile gospodarstw zajęli osadnicy w samej wsi i ilu Niemców stąd wysiedlono, nie wiemy. Znamy liczby dla całego powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [206](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [207](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
 
 W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Sokolu były 24 rodziny polskie i 8 ukraińskich. Ukraińska była więc co czwarta rodzina we wsi. Liczby osób tabela nie podaje. [183](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
 
@@ -532,11 +542,11 @@ Do 1995 roku jedno sołectwo obejmowało Sokole i Kijno. Wiosną mieszkańcy Ki
 
 Przez kilkanaście lat wiejskie sprawy Sokola trafiały do urzędu, którego nazwa nie zawierała słowa Sokole. Dokumentacja Prezydium Gromadzkiej Rady Narodowej w Sierpowie zachowała się w słupskim oddziale Archiwum Państwowego w Koszalinie. Zespół 27/769/0 obejmuje 115 jednostek z lat 1955–1972. Tam warto szukać śladów remontu szkoły, o którym w 1971 roku pisała prasa. Na razie znamy opis zespołu. Same dokumenty wymagają odczytania. [76](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [47](https://bibliotekacyfrowa.eu/Content/71093/PDF/77322-0002.pdf#page=3) [77](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=3)
 
-### Druga karta, obręb 53
+### Kawałek pól dla Szczecinka
 
-W sierpniu 1953 roku nazwa Sokole wystąpiła w rozporządzeniu zmieniającym granice powiatów. Dwa sąsiednie punkty łatwo połączyć. Jeden dotyczy gruntów wydzielanych z miasta Czarne, wśród nich Sokola Leśnego. W następnym mowa już o gminie Cierznie i obrębach Sokole, Sierpowo oraz Krzemieniewo. Przy Sokolu widnieje numer 53. [73](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
+W sierpniu 1953 roku kawałek gruntów z obrębu Sokole przeszedł do gminy Szczecinek. Podobnie stało się z częścią pól Sierpowa i Krzemieniewa. Osobny punkt dotyczył Sokola Leśnego, które wydzielano z miasta Czarne. [73](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
 
-Do gminy Szczecinek przechodził wskazany w rozporządzeniu południowo-zachodni fragment karty 2. Rok później w wykazie gromady Sierpowo nadal występuje wieś Sokole. Oba dokumenty dają się czytać razem, jeśli zachowa się rozróżnienie między fragmentem gruntów a wsią. [73](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2) [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+Sama wieś została na miejscu. Rok później należała do gromady Sierpowo. [73](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2) [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 ![Sokole i Sokole Leśne w sąsiednich punktach](assets/granica53.jpg)
 
@@ -622,11 +632,11 @@ Kanalizacja przyszła dwanaście lat później. Końcowy odbiór robót w Kijnie
 
 ### Od wspólnej biesiady do Otrębus
 
-W 2014 roku powstało Koło Gospodyń Wiejskich w Sokolu. Pięć lat później uczestniczyło w projekcie „Kultura polsko-ukraińska moją kulturą”. Zakończyła go wspólna biesiada. Podczas Hulanki dzieci i dorośli poznawali sztukę robienia motanek i wyplatania z brzozowych witek. Dołączyli też nowi mieszkańcy, którzy przyjechali z powodu wojny w Ukrainie. [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56) [61](https://cckczarne.pl/hulanka-polsko-ukrainska-inicjatywa-kgw-sokole%2C698%2Cpl) [62](https://czluchowinfo.pl/pl/760_czarne/2663_11-sierpnia-hulanka-polsko-ukrainska-2024-spotkanie-kultury-muzyki-i-jedzenia-od-gospodyn.html)
+W 2014 roku powstało Koło Gospodyń Wiejskich w Sokolu. Pięć lat później uczestniczyło w projekcie „Kultura polsko-ukraińska moją kulturą”. Zakończyła go wspólna biesiada. Podczas Hulanki Polsko-Ukraińskiej, wiejskiego spotkania, dzieci i dorośli poznawali sztukę robienia motanek, czyli lalek z tkanin, i wyplatania z brzozowych witek. Dołączyli też nowi mieszkańcy, którzy przyjechali z powodu wojny w Ukrainie. [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56) [61](https://cckczarne.pl/hulanka-polsko-ukrainska-inicjatywa-kgw-sokole%2C698%2Cpl) [62](https://czluchowinfo.pl/pl/760_czarne/2663_11-sierpnia-hulanka-polsko-ukrainska-2024-spotkanie-kultury-muzyki-i-jedzenia-od-gospodyn.html)
+
+W 2020 roku koło zajęło trzecie miejsce w wojewódzkim etapie konkursu „Koło ARiMR w sercu wsi”. [166](https://bip.czarne.pl/pobierz/9125)
 
 W lipcu 2023 roku w Otrębusach koło przedstawiło prace polowe od siewu do żniw. O zwycięstwie w ogólnopolskim konkursie o Nagrodę Małżonki Prezydenta RP mieszkańcy dowiedzieli się podczas dożynek w Warszawie. 3 lipca 2024 roku Agata Kornhauser-Duda odwiedziła ich w Sokolu. [60](https://weekendfm.pl/?n=109333&slug=koo-gospodyn-wiejskich-z-sokola-w-gminie-czarne-wygrao-konkurs-o-nagrode-mazonki-prezydenta-rp) [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56)
-
-Już w 2020 roku koło zajęło trzecie miejsce w wojewódzkim etapie konkursu „Koło ARiMR w sercu wsi”. [166](https://bip.czarne.pl/pobierz/9125)
 
 W 2025 roku Sokole zdobyło Grand Prix wojewódzkiego turnieju KGW w Bojanie. Dzięki temu 24 października 2026 roku finał odbył się w Czarnem. Wystąpiło czternaście zespołów. Tym razem wygrały Kaszubskie Białki z Pomieczyna. [65](https://weekendfm.pl/?n=129570&slug=mala-wies-z-wielkimi-sukcesami-sokole-sprawilo-ze-gmina-czarne-bedzie-gospodarzem-turnieju-kgw-wojewodztwa-pomorskiego-reportaz) [66](https://czluchowinfo.pl/pl/760_czarne/11682_14-kol-rywalizowalo-w-czarnem-grand-prix-zdobyly-kaszubskie-bialki.html)
 
