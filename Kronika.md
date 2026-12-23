@@ -38,7 +38,7 @@ Prawa miejskie dostało w 1395 roku Czarne. W przywileju Konrada von Jungingen
 
 Tak samo zapisano to 131 lat później. Czarne straciło stary przywilej w czasie wojny i 4 lipca 1526 roku dostało od Zygmunta Starego nowy, przepisany z dawnych ksiąg. Pleban z miasta ma według niego prowadzić na zawsze kościół parafialny we wsi *Walkenwald*. Może korzystać z jego pól, dochodów i ofiar. To kościół w Sokolu ma być prawdziwą farą, a kościół w Czarnem jego filią. Czy w 1526 roku tak było naprawdę, czy tylko powtórzono dawne słowa, nie wiemy. [155](http://agadd2.home.net.pl/metrykalia/MK/0042/PL_1_4_1-042_0152.html)
 
-W Sokolu był też folwark samego zakonu. Historyk Karl Kasiske wymienia cztery takie gospodarstwa w komturii człuchowskiej i dodaje, że tutejsze działało przez pewien czas. Potem przyszła wojna. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię. W Sokolu z 49 włók pustką leżały 42. Przywilej z 1363 roku mówił o 61 włókach czynszowych. Skąd ta różnica, nie wiemy. [132](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+W Sokolu był też folwark samego zakonu. Historyk Karl Kasiske wymienia cztery takie gospodarstwa w komturii człuchowskiej i dodaje, że tutejsze działało przez pewien czas. Max Töppen, który wcześniej czytał rachunki zakonu, był ostrożniejszy. Znalazł tu w 1377 i 1382 roku duże zapasy zboża, takie jak później w Czarnem, ale żadnego śladu inwentarza. [210](https://www.digitale-sammlungen.de/de/view/bsb11039364?page=473) Może był to więc przede wszystkim spichlerz. Potem przyszła wojna. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię. W Sokolu z 49 włók pustką leżały 42. Przywilej z 1363 roku mówił o 61 włókach czynszowych. Skąd ta różnica, nie wiemy. [132](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 Geograf Walther Maas przypuszczał, że wieś potem całkiem opustoszała i że założono ją drugi raz w XVI wieku. W spisie z 1564 roku był tu folwark i piętnastu chłopów na 30 włókach. W 1772 roku zostało pięciu chłopów na dziewięciu włókach. [203](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=86) [204](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383)
 
@@ -258,7 +258,7 @@ Na początku XX wieku wieś miała także majątek ziemski. W 1903 roku należa
 
 Nazwisko Retzlaff pojawia się we wsi dużo wcześniej. W kwietniu 1885 roku u właściciela ziemskiego Retzlaffa wybuchł pożar. W kilka godzin spłonęły dom, przylegające do niego stajnie i dwie stodoły ze zbożem. Zginęło około stu owiec, krowa, dwie jałówki i konie. Płonąca słoma z dachu podpaliła jeszcze stojący osobno dom robotnika dniówkowego. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331254/page/n1/mode/1up)
 
-Gospodarstwo podniosło się z popiołów. W maju 1893 roku Retzlaff podpisywał w Falkenwalde obwieszczenia jako naczelnik okręgu. W 1900 roku był komisarzem ziemskiego towarzystwa kredytowego i zapraszał jego członków na wybory do hotelu w Człuchowie. Imię Carl podaje dopiero księga z 1903 roku. Nie wiemy, czy za każdym razem chodzi o tę samą osobę. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up) [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_044_260143/page/n3/mode/1up) [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
+Gospodarstwo podniosło się z popiołów. W maju 1893 roku Retzlaff podpisywał w Falkenwalde obwieszczenia jako naczelnik okręgu. W 1900 roku był komisarzem ziemskiego towarzystwa kredytowego i zapraszał jego członków na wybory do hotelu w Człuchowie. W czerwcu 1901 roku mianowano go naczelnikiem okręgu urzędowego Krummensee, dzisiejszego Krzemieniewa. [211](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) Imię Carl podaje dopiero księga z 1903 roku. Nie wiemy, czy za każdym razem chodzi o tę samą osobę. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up) [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_044_260143/page/n3/mode/1up) [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
 Kto gospodarował we wsi na większą skalę? Ogólnoniemiecka książka adresowa z 1906 roku wymienia w Falkenwalde dwóch rolników, Gampa i Henneckego. Imion ani wielkości gospodarstw nie podaje. [121](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
@@ -667,6 +667,8 @@ Przy świetlicy zaczyna się rodzinna gra terenowa „Z bajkową wizytą w Krai
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1363** — Johannes otrzymuje przywilej na urządzenie wsi. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**1377 i 1382** — Zakon trzyma w Falkenwalde duże zapasy zboża. [210](https://www.digitale-sammlungen.de/de/view/bsb11039364?page=473)
 
 **1395** — Kościół w Czarnem filią parafii w Sokolu. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
@@ -1704,25 +1706,31 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 131, poz. 548: „Falkenwalde”, 15 włók, 102 mieszkańców. S. 129, poz. 483: „Mockernitz”, folwark miasta Hammerstein, 10 włók, 24 osoby. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 203. [Walther Maas, Zur Siedlungskunde Westpreußens 1466–1772, 1958](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=86) · DE  
-   S. 78, nr 509, „Falkenwalde”. Za A. Blankem i Słownikiem geograficznym. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 78, nr 509, „Falkenwalde”. Za A. Blankem i Słownikiem geograficznym. — Odczyt ze skanu · XII 2026
 
 204. [Walther Maas, Mittelalterliche und spätere Siedlungsräume. Dargestellt am Schlochauer Land, 1956](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383) · DE  
-   „Zeitschrift für Ostforschung” 5, s. 369 i 374: „Neugründung 1564”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   „Zeitschrift für Ostforschung” 5, s. 369 i 374: „Neugründung 1564”. — Odczyt ze skanu · XII 2026
 
 205. [A. G. H. Lambeck, Geschichte der Begründung und des Wachsthums der Reformation in Westpreußen, 1850](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=177) · DE  
-   S. 165: nabożeństwa prowadzone przez nauczycieli w Hansfelde i Falkenwalde. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 165: nabożeństwa prowadzone przez nauczycieli w Hansfelde i Falkenwalde. — Odczyt ze skanu · XII 2026
 
 206. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
-   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. — Odczyt ze skanu · XII 2026
 
 207. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
-   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. — Odczyt ze skanu · XII 2026
 
 208. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
-   S. XXIX, lista zamawiających: „Die Dorfschule zu Falkenwalde”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. XXIX, lista zamawiających: „Die Dorfschule zu Falkenwalde”. — Odczyt ze skanu · XII 2026
 
 209. [Amtsblatt Marienwerder, 1839, s. 131](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=301) · DE  
-   Poz. III, nr 11: Ernst Domke z Falkenwalde, handel bydłem. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   Poz. III, nr 11: Ernst Domke z Falkenwalde, handel bydłem. — Odczyt ze skanu · XII 2026
+
+210. [Max Töppen, „Altpreußische Monatsschrift”, t. 7, 1870](https://www.digitale-sammlungen.de/de/view/bsb11039364?page=473) · DE  
+   S. 461, przypis 60: zapasy zboża zakonu w Falkenwalde w 1377 i 1382 r. — Odczyt ze skanu · XII 2026
+
+211. [Amtsblatt für den Regierungsbezirk Marienwerder, 1901](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) · DE  
+   S. 295: Retzlaff z Falkenwalde naczelnikiem okręgu urzędowego Krummensee, Klamroth z Domslaff zastępcą. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
