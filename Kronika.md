@@ -172,10 +172,6 @@ W słowniku miejscowości Mützella z 1821 roku *Falkenwalde* jest już wsią sz
 
 W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Falkenwalde”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [208](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
-W 1839 roku handlował stąd bydłem Ernst Domke. Znamy go tylko dlatego, że zgubił pozwolenie na handel, wydane w lutym. Urząd w Kwidzynie wystawił mu nowe, a w dzienniku kazał zatrzymać każdego, kto posłuży się starym. [209](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=301)
-
-Leksykon Niemiec Eugena Huhna, w tomie z 1845 roku, podaje dla Falkenwalde 35 domów i 279 mieszkańców. Wieś należała do parafii w Czarnem. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up)
-
 Co się stało z dobrami po Unruhu? Najpóźniej na początku 1828 roku miały już kuratora, czyli wyznaczonego zarządcę. Był nim Lesse, landrat, czyli naczelnik powiatu. W styczniu na polecenie ziemskiego towarzystwa kredytowego wystawił na sprzedaż 1080 sążni dębowego drewna opałowego z lasu nad Czernicą. Były to resztki po dębach ściętych na klepki i drewno okrętowe. Do tego doszło około 1400 sztuk okorowanej sosny z wiatrołomów. Licytacja miała się zacząć 26 lutego w leśniczówce Dickhoff. Rzekę opisano jako spławną dla drewna. [178](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
 
 W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część majątku zadłużonego landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Kiedy Gerdes je kupił i od kogo, nie wiemy. [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
@@ -188,9 +184,13 @@ W 1834 roku na sprzedaż był las nad Czernicą, 25 718 mórg pruskich, czyli 
 
 Wyniku nie znamy. Latem 1841 roku właścicielem dóbr był już Livonius. Tak podpisał się 9 lipca. [198](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=373) Imię, Georg, podaje berlińska gazeta z maja 1849 roku. [199](https://www.digitale-sammlungen.de/de/view/bsb10505451?page=859) Spierał się z dworem i gminą w sąsiednim Demmin o prawo wypasu w lesie i szukał ludzi, którzy pamiętali czasy sprzed 1800 roku. Obiecywał zwrot kosztów podróży i straconego dnia. Jako właściciela wymienia go też książka adresowa z 1858 roku. [125](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
-W tym czasie mieszkał tu August Lenz, zapisany jako właściciel dóbr. W 1840 roku wybrano go na rozjemcę dla wiejskiej części parafii w Czarnem. Rozjemca godził ludzi w drobnych sporach, zanim poszli do sądu. Co dokładnie do Lenza należało, nie wiemy. [201](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=54)
+Mieszkał tu też August Lenz, zapisany jako właściciel dóbr. W 1840 roku wybrano go na rozjemcę dla wiejskiej części parafii w Czarnem. Rozjemca godził ludzi w drobnych sporach, zanim poszli do sądu. Co dokładnie do Lenza należało, nie wiemy. [201](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=54)
 
 Podział wspólnych gruntów był w Falkenwalde w toku już wcześniej. 26 września 1838 roku rejencja w Kwidzynie wymieniła wieś wśród piętnastu miejscowości, w których znoszono wspólne użytkowanie ziemi. Sprawę prowadził komisarz Märtins z Człuchowa. Kto miał jeszcze jakieś prawa, a nie był wezwany, mógł się zgłosić do 12 grudnia. O jakie grunty chodziło i kiedy podział zakończono, z ogłoszenia nie wynika. [143](https://archive.org/details/pbc.gda.pl.Nr_040_1_73764/page/n3/mode/1up)
+
+W 1839 roku handlował stąd bydłem Ernst Domke. Znamy go tylko dlatego, że zgubił pozwolenie na handel, wydane w lutym. Urząd w Kwidzynie wystawił mu nowe, a w dzienniku kazał zatrzymać każdego, kto posłuży się starym. [209](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=301)
+
+Leksykon Niemiec Eugena Huhna, w tomie z 1845 roku, podaje dla Falkenwalde 35 domów i 279 mieszkańców. Wieś należała do parafii w Czarnem. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up)
 
 Pod koniec 1848 roku gospodarz Burghalter z wybudowania Falkenwalde chciał przerabiać ziemniaki. W budynkach, które już miał, planował małą wytwórnię krochmalu i syropu. Pracować miano w niej ręcznie. Landrat w Człuchowie dał sąsiadom cztery tygodnie na sprzeciw. Pod ogłoszeniem z grudniowego numeru stoi data 27 stycznia 1848 roku, być może pomyłka druku. Czy wytwórnia powstała, nie wiemy. [162](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1052/mode/1up)
 
@@ -1007,7 +1007,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Carl Retzlaff** — Właściciel majątku · 1903
 
-**Zill** — Nauczyciel · do 1902/1903
+**Alexander Zill** — Nauczyciel · 1900–1903
 
 **Berg** — Właściciel Mockernitz · 1896
 
