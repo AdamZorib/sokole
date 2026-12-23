@@ -238,6 +238,8 @@ Gemeindelexikon, s. 158. W pierwszej kolumnie za nazwą widnieją 1934 hektary.
 
 S. 159. Odszukaj 25 na końcu wiersza i przeczytaj liczby od lewej. Obok siebie stoją 42 domy, 66 gospodarstw domowych i 364 mieszkańców. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
+Pięć osób z tej liczby wyjeżdżało na lato „na saksy”, czyli do pracy przy burakach w Saksonii. Podaje to książka Karla Kaergera z 1890 roku. Autor zauważył, że najwięcej ludzi wyjeżdżało z gmin, w których ziemia dawała mało. W Sokolu dawała sporo. Dochód z niej wypadał na mieszkańca drugi co do wysokości w powiecie, po Domisławiu. [217](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
 ### Od słomianej strzechy do dwóch klas
 
 Według gminy już w 1750 roku dzieci uczyły się w chacie pod strzechą. Pierwszym nauczycielem, którego znamy z nazwiska, jest Michael Friedrich Buth. Skończył seminarium i 25 marca 1837 roku dostał w Falkenwalde posadę na trzy lata. [99](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n377/mode/1up) W drukowanym spisie z 1887 roku spotykamy nauczyciela Karla Gehrkego, urodzonego 6 września 1856 roku. Do jednoklasowej szkoły ewangelickiej uczęszczało 64 dzieci. [1](https://czarne.pl/solectwo-sokole.html) [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
@@ -801,6 +803,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1888** — Upadłość gospodarza Mockernitz. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205208/page/n1/mode/1up)
 
 **1889** — Leo Herzberg z Falkenwalde zdaje maturę w Pile. [215](https://archive.org/details/quaestionesdemo00thalgoog/page/n39/mode/2up)
+
+**1890** — Książka o robotnikach sezonowych: z Sokola pięć osób wyjeżdża „na saksy”. [217](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 **VI 1895** — Böttcher nagrodzony za krowy na wystawie w Człuchowie. [216](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374/page/n13/mode/2up)
 
@@ -1772,6 +1776,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 216. [„Der Gesellige” nr 133, 9 VI 1895 · wystawa zwierząt w Człuchowie](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374/page/n13/mode/2up) · DE  
    Lista nagród: „Böttcher-Falkenwalde”, „Bernsten-Domslaff 40 Mk.”. — Odczyt ze skanu · XII 2026
+
+217. [Karl Kaerger, Die Sachsengängerei](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   Berlin (Parey) 1890, tabela XVI, s. 263–264. Falkenwalde: 364 mieszkańców, 5 wyjeżdżających, dochód gruntowy 25,9 marki na osobę. Roku tabela nie podaje. Najnowsze liczby dla powiatu w tekście są z 1888 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
