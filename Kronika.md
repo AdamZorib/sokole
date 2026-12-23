@@ -262,6 +262,10 @@ Pięć osób z tej liczby wyjeżdżało na lato „na saksy”, czyli do pracy p
 
 Według gminy już w 1750 roku dzieci uczyły się w chacie pod strzechą. Pierwszym nauczycielem, którego znamy z nazwiska, jest Michael Friedrich Buth. Skończył seminarium i 25 marca 1837 roku dostał w Falkenwalde posadę na trzy lata. [99](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n377/mode/1up) W drukowanym spisie z 1887 roku spotykamy nauczyciela Karla Gehrkego, urodzonego 6 września 1856 roku. Do jednoklasowej szkoły ewangelickiej uczęszczało 64 dzieci. [1](https://czarne.pl/solectwo-sokole.html) [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
 
+W tym samym roku postanowiono, że wieś dostanie nową studnię. 17 września sejmik w Człuchowie przeznaczył 20 500 marek na studnie ze zdrową wodą w trzech miastach i dziewięciu wsiach. Miały stanąć przede wszystkim blisko szkół. Na liście było Sokole, a także sąsiednie Krzemieniewo. [251](https://bibliotekacyfrowa.eu/Content/84211/90181.pdf#page=2)
+
+Nauczyciele z okolicznych wsi zbierali się co kwartał, za każdym razem gdzie indziej. Na 24 sierpnia 1889 roku zapowiedzieli spotkanie w Sokolu. Na poprzednim, w Rzeczenicy, rozmawiali o tym, jak w szkole zwalczać kłamstwo i czy dzieci nie są przeciążone nauką. [252](https://bibliotekacyfrowa.eu/Content/85024/91969.pdf#page=3) Relacji z Sokola nie znamy.
+
 Nauczyciel miał też inny obowiązek. W 1850 roku co dwa tygodnie i w święta rano prowadził w szkole nabożeństwo dla ewangelików. Wieś należała do parafii w Czarnem. [205](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=177)
 
 Między Buthem a Gehrkem uczył tu Orthmann. W styczniu 1857 roku rejencja wpisała go na listę ewangelickich nauczycieli, którzy mogli przygotowywać chłopców do seminarium nauczycielskiego. Imienia lista nie podaje. W pobliskim Sierpowie uczył wtedy Samuel Orthmann. Czy byli spokrewnieni, nie wiemy. [129](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
@@ -302,7 +306,15 @@ Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei, która miała 
 
 12 lutego 1871 roku w Dijon we Francji pochowano Karla Kottkego z Falkenwalde, żołnierza 21. pułku. Wojna Prus z Francją właśnie się kończyła. Przyczyny śmierci lista pogrzebów nie podaje. [195](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=156)
 
+W 1887 roku w Sokolu stał jeden z buhajów towarzystwa rolniczego. Gospodarze przyprowadzali do niego krowy i płacili za krycie. Opiekował się nim Hennecke. Za paszę należało mu się sto marek rocznie, ale opłaty przyniosły tylko 83. Brakujących siedemnastu marek się zrzekł. [253](https://bibliotekacyfrowa.eu/Content/84398/90206.pdf#page=2)
+
 Na Wielkanoc 1889 roku maturę w gimnazjum w Pile zdał Leo Herzberg. Urodził się w Falkenwalde 28 lipca 1867 roku, a jego ojciec miał tu dobra. Leo chciał pracować w urzędzie podatkowym. Czy jego ojciec to Herzberg z listy kolejowej, nie wiemy. [215](https://archive.org/details/quaestionesdemo00thalgoog/page/n39/mode/2up)
+
+Droga przez wieś miała już bruk, tylko nie wszędzie. Z pieniędzy na rok 1888/89, które prowincja dała powiatowi na drogi, gmina dostała 1167 marek na dokończenie roboty. Chodziło o ostatnie odcinki drogi, która od szosy biegła przez Sokole do drogi z Czarnego do Domisławia. [254](https://bibliotekacyfrowa.eu/Content/84979/91924.pdf#page=2)
+
+Jesienią 1889 roku na polu właściciela dóbr Daenickego spłonęła sterta zboża. Nie była ubezpieczona. Podejrzewano podpalenie. Ziemniaki i brukiew obrodziły za to w okolicy tak dobrze, że cetnar kosztował markę albo mniej. [255](https://bibliotekacyfrowa.eu/Content/85159/92129.pdf#page=3) W innym numerze tej samej gazety gospodarz nazywa się Dämicke. To najpewniej rodzina Doemicke z listy kolejowej.
+
+Dämickego wylosowano w listopadzie 1889 roku na ławnika sądu w Czarnem. W następnym roku miał sądzić cztery razy, razem z Dogsem z Nadziejewa. [256](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3)
 
 Na początku XX wieku wieś miała także majątek ziemski. W 1903 roku należał do Carla Retzlaffa i obejmował 172 hektary, prawie same pola. Retzlaff trzymał 8 koni, 40 sztuk bydła, 100 owiec i 20 świń. [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) Dwa lata później w całej gminie wiejskiej spisano 417 osób. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html)
 
@@ -584,17 +596,49 @@ Dziennik Ustaw, 1953 r., s. 312. Porównaj punkty 3 i 4 po lewej stronie. [73](
 
 Obok gospodarstw państwowych działała w Sokolu spółdzielnia produkcyjna „Wola Ludu”, w której ziemię uprawiano wspólnie. W marcu 1957 roku ogłoszono, że ogólne zebranie członków uchwaliło jej rozwiązanie i likwidację. Kiedy powstała, nie wiemy. [187](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912/page/n1/mode/1up)
 
+Jesienią 1965 roku młodzi z PGR Sokole poprosili gazetę o radę. Milicja pozwalała im na potańcówki w soboty i niedziele tylko do dwudziestej drugiej. Jak bawić się dłużej? Redakcja odpisała, że pozwolenie trzeba wziąć w powiatowym wydziale kultury i milicja je uzna. [223](https://bibliotekacyfrowa.eu/Content/66045/PDF/72198.pdf#page=4)
+
 W 1968 roku Państwowe Gospodarstwo Rolne Sokole I szukało magazyniera. Wymagało ukończenia przynajmniej szkoły podstawowej, dobrej opinii i kilkuletniego doświadczenia. Kandydat mógł liczyć na mieszkanie dla rodziny. W ogłoszeniu podkreślono dostępność szkoły, przedszkola i autobusu PKS. Jako adres do korespondencji wystarczała poczta Czarne. [46](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6)
+
+W kwietniu 1968 roku to samo gospodarstwo potrzebowało też konserwatora, traktorzysty i rodziny do pracy w oborze nowego typu. Z rodziny miały pracować dwie osoby. [224](https://bibliotekacyfrowa.eu/Content/68759/73281-0001.pdf#page=6)
 
 Według gminy w 1970 roku Sokole liczyło 382 mieszkańców. Dane o gruntach ornych Sokola i Kijna mają wewnętrzną rozbieżność. Podano 1239 ha ogółem, z tego 1171 ha w PGR i 168 ha u rolników indywidualnych. Po dodaniu wychodzi o sto hektarów więcej. Bez pierwotnego zestawienia nie wiadomo, którą wartość poprawić. [1](https://czarne.pl/solectwo-sokole.html)
 
 Spis dróg zakładowych według stanu z końca 1966 roku zna dwa gospodarstwa z Sokolem w nazwie. Sokole I samo utrzymywało swój dojazd. Droga do Sokola III należała do PGR Domisław. Pięć lat później spis wymienia PGR Sokole z dojazdem od drogi Czarne–Domisław. Jest tam też osobna droga do Sokola utrzymywana przez spółdzielnię ogrodniczo-pszczelarską ze Szczecinka. Co spółdzielnia tu prowadziła, nie wiemy. [138](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [139](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
 
+Na 7 października 1969 roku zapowiedziano ośmiogodzinną przerwę w prądzie, bo podłączano nową stację transformatorową. W ogłoszeniu osobno wymieniono Sokole Wieś i osobno PGR Sokole I. [225](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
+
 ### Dzieci porządkują wieś
 
 W 1971 roku prasa informowała o zakończonym remoncie szkoły. Dwa lata później szkolna kasa oszczędności w Sokolu wygrała w województwie w grupie szkół czteroklasowych. Uczniowie odłożyli około 48 tysięcy ówczesnych złotych. Przy porządkowaniu szkoły i wsi przepracowali łącznie 1680 godzin. Dzieci dostały 1300 zł premii, opiekun tysiąc. [47](https://bibliotekacyfrowa.eu/Content/71093/PDF/77322-0002.pdf#page=3) [50](https://bibliotekacyfrowa.eu/Content/72717/PDF/78715.pdf#page=3)
 
+Szkolna kasa w Sokolu wygrywała już wcześniej. W lipcu 1971 roku była jedną z trzech najlepszych w województwie wśród szkół czteroklasowych. [226](https://bibliotekacyfrowa.eu/Content/71065/PDF/77749.pdf#page=1)
+
+Rok później do konkursu stanęły 232 szkoły. Najwyższą nagrodę, po dwa tysiące złotych, dostały dwie: szkoła w Rosnowie pod Koszalinem i mała szkoła w Sokolu. [227](https://bibliotekacyfrowa.eu/Content/71803/PDF/77739.pdf#page=4)
+
+Na początku lat siedemdziesiątych w szkole w Sokolu uczyli Zenon Bogucki i jego żona Alina. Bogucki urodził się w 1940 roku w Równem, a do Czarnego przyjechał z rodzicami w marcu 1945 roku. Uczył od 1958 roku, najpierw w Krzemieniewie. Z Sokola przeszedł w 1974 roku do Przechlewa, gdzie został dyrektorem szkoły. Na emeryturze zajął się pszczołami. [228](https://bibliotekacyfrowa.eu/Content/82498/89848.pdf#page=12)
+
+W listopadzie 1971 roku Bogucki dostał złotą odznakę Związku Młodzieży Wiejskiej za pracę z młodymi. [229](https://bibliotekacyfrowa.eu/Content/71387/PDF/77440.pdf#page=2)
+
+Uczyła tu także Lidia Gierszewska, późniejsza dyrektor ośrodka szkolno-wychowawczego w Człuchowie. Odeszła do miasta w 1977 roku. [231](https://bibliotekacyfrowa.eu/Content/78237/85382.pdf#page=14)
+
+### Po paczkę polną drogą
+
+1 października 1973 roku Sokole przepisano z poczty w Czarnem do poczty w Domisławiu. Nikt o tym wsi nie uprzedził. Zenon Bogucki napisał do gazety w imieniu mieszkańców. Do Czarnego były trzy kilometry i osiem autobusów dziennie. Do Domisławia prowadziła polna droga, a wyjazd po paczkę zajmował prawie cały dzień. Gazeta, która dawniej przychodziła przed jedenastą, teraz docierała o piętnastej. [230](https://bibliotekacyfrowa.eu/Content/73455/PDF/78926.pdf#page=7)
+
+### Klub z kaloryferami
+
+Wiosną 1985 roku gmina sprawdziła porządek i zabezpieczenia przed pożarem we wszystkich sołectwach. Najlepiej wypadło Sokole. [232](https://bibliotekacyfrowa.eu/Content/3386/Image001.pdf#page=8)
+
+Latem 1985 roku młodzi remontowali w Sokolu wiejski klub. Doprowadzali wodę i centralne ogrzewanie, żeby pozbyć się starych pieców. Przy klubie powstał zespół młodzieżowy. Instrumenty kupił ośrodek kultury z Czarnego. [233](https://bibliotekacyfrowa.eu/Content/3434/Image001.pdf#page=11)
+
 W maju 1987 roku miejscowe koło Związku Młodzieży Wiejskiej szykowało letnie przedszkole dla dzieci rolników indywidualnych. Pomagać miała pani Łukaszuk, która organizowała również dziecięcy zespół artystyczny. Gazeta nazywała taką sezonową placówkę dziecińcem. [51](https://bibliotekacyfrowa.eu/Content/6323/Image001.pdf#page=8)
+
+### Kto przejmie gospodarstwo?
+
+W grudniu 1987 roku gazeta wydrukowała reportaż z Sokola. Waldemar Ćwiek pytał, kto przejmie gospodarstwa. Większość gospodarzy była młoda i tylko trzech zbliżało się do wieku, w którym trzeba myśleć o następcy. Najmłodszy, Zenon Ogrodnik, przejął gospodarstwo od dziadków, a przedtem pracował jako agronom. Najlepsze krowy dawały po pięć tysięcy litrów mleka. Trudno było za to dokupić ziemię. Państwo sprzedawało hektar za 170 tysięcy złotych, prywatni właściciele chcieli 200 tysięcy i więcej, a mało kto w ogóle sprzedawał. [234](https://bibliotekacyfrowa.eu/Content/3844/Image001.pdf#page=6)
+
+Świetlica była kiedyś w ruinie. Mieszkańcy wykończyli ją sami, a dyrektor ośrodka kultury stał z nimi na drabinie i malował. Ośrodek obiecał pożyczyć pianino i przysyłać w środy instruktora. Barbara Mastalerz, przewodnicząca koła gospodyń, dbała o Dzień Dziecka i Dzień Kobiet, a Maria Grabowska przygotowywała z dziećmi występy. [234](https://bibliotekacyfrowa.eu/Content/3844/Image001.pdf#page=6)
 
 ### Kto przynosił wodę
 
@@ -618,6 +662,8 @@ Wykaz dróg, pozycje 23–25. Nazw zakładów z ogłoszeń o pracy nie da się
 
 W lipcu 1989 roku Głos Pomorza opisał turniej w Sokolu. Ponad pięćset osób, osiem wsi, dwadzieścia konkurencji. Piłowano drewno, a z klocków układano mozaikę. Traktory z przyczepami pokonywały slalom. W przeciąganiu liny wygrali zawodnicy z Bińcza. Gdy na boisku trwały zawody, reprezentantki wsi robiły szaliki na drutach. O wyniku decydowała liczba rzędów. [52](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
 
+Dwa miesiące wcześniej ludowy zespół Sokolanki wystąpił w Nadziejewie na przeglądzie zespołów z całej gminy. [250](https://bibliotekacyfrowa.eu/Content/4004/Image001.pdf#page=7)
+
 ## 1992–2026 · Puchar pojechał do Domisławia
 
 Zapowiedź gminnego Święta Ludowego w Sokolu na 31 maja 1992 roku obiecywała wyścig rowerowy i mecz. Późniejszy numer gazety przyniósł wyniki. Puchar burmistrza zdobył Kazimierz Lorenc z Domisławia. Mecz ludowców z władzami gminy zakończył się remisem 4 do 4. Na scenie wystąpiły między innymi Sokolanki, Pomorzanki i szantowa Krypa. [53](https://bibliotekacyfrowa.eu/Content/12233/5679-0001.pdf#page=15) [54](https://bibliotekacyfrowa.eu/Content/12243/5688-0001.pdf#page=6)
@@ -640,9 +686,35 @@ Gminny opis cmentarza z połowy XIX wieku, s. 30, pkt 20. Dokumentuje stan z c
 
 W programie ferii z lutego 2001 roku osobno wymieniono świetlice w Sokolu i Kijnie. Dwa lata później podpis pod zdjęciem z dożynek w Bińczu pozwala rozpoznać sołtyskę Dorotę Gawrońską. Jako pracownica ośrodka kultury podawała dzieciom piłki w sztafecie. Fotograf Piotr Furtak utrwalił też stoisko Sokola z barszczem i pierożkami. [55](https://bibliotekacyfrowa.eu/Content/67572/74028.pdf#page=9) [56](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=6)
 
+Rok wcześniej w ferie dzieci spotykały się we wtorki w świetlicy szkolnej. Między czternastą a szesnastą były tam zajęcia muzyczne. [235](https://bibliotekacyfrowa.eu/Content/59841/66501.pdf#page=8)
+
 Strategia gminy z 2005 roku zaliczyła świetlicę w Sokolu do tych, które wymagają kapitalnego remontu. W styczniu odbyła się narada nad tym dokumentem. Jedna z grup wpisała do wizji gminy, że Czarne połączono z sołectwami Nadziejewo i Sokole. Na czym miało polegać to połączenie, nie wyjaśniono. [168](https://bip.czarne.pl/dokumenty/2096)
 
+Zamiast remontować starą świetlicę, zbudowano nową. Gmina zdobyła na to 396 tysięcy złotych dotacji. Budynek od początku miał być też miejscem spotkań z kulturą ukraińską. [239](https://bibliotekacyfrowa.eu/Content/81638/89250.pdf#page=27)
+
 Na 14 lipca 2007 roku, na godzinę czternastą, zaproszono mieszkańców do nowo wybudowanej świetlicy i Centrum Integracji Kultury Ukraińskiej. Zarządzenie z 2021 roku wskazuje, że budynek miał 158,37 m² powierzchni użytkowej. Gmina oddała go w użyczenie Czarneńskiemu Centrum Kultury. [57](https://old.cerkiew.net.pl/index.php?glowna=wiadomosci_archiwalne_2007&limit=390) [58](https://bip.czarne.pl/dokumenty/5944)
+
+Budynek postawiono od podstaw za 440 tysięcy złotych. Ponad 350 tysięcy pochodziło z Unii Europejskiej. Poświęcili go wspólnie ksiądz greckokatolicki Roman Ferenc i rzymskokatolicki wikary Adam Paś. Potem śpiewała „Czeremcha”, grały zespoły rockowe, a gości częstowano barszczem z pierożkami, kwaszonymi ogórkami i ciastem. Aleksandra Bichun i Kazimiera Bober pokazały ukraińskie hafty. [240](https://bibliotekacyfrowa.eu/Content/82253/89377.pdf#page=9)
+
+### Jajko na patelni i kutia
+
+Na 23 sierpnia 2008 roku zaproszono do Centrum na Biesiadę Ukraińską i dziesiąty turniej wsi gminy Czarne. Po konkurencjach była zabawa taneczna, wstęp był wolny. [241](https://bibliotekacyfrowa.eu/Content/82542/89871.pdf#page=7)
+
+Turniej wygrali gospodarze. Rzucano ziemniakami, przeciągano linę i próbowano trafić jajkiem w patelnię. [242](https://bibliotekacyfrowa.eu/Content/82543/89872.pdf#page=10)
+
+W grudniu 2008 roku w Centrum uczono się potraw i ozdób na Boże Narodzenie, polskich i ukraińskich. Bożena Husak i Aleksandra Bohun opowiadały o ukraińskiej wigilii. Zaczyna się od czosnku z solą. Zamiast opłatka jest prosfora, bułka maczana w miodzie. Potem na stół wchodzi kutia. [243](https://bibliotekacyfrowa.eu/Content/82591/89889.pdf#page=10)
+
+Jesienią 2009 roku biesiadę Centrum przeniesiono pod dach, do domu kultury w Czarnem. Śpiewały zespoły Pomorzanki, Serenada i Zadry oraz ukraiński chór z Koszalina. [244](https://bibliotekacyfrowa.eu/Content/82462/89592.pdf#page=10)
+
+### Najładniejszy wieniec
+
+We wrześniu 2005 roku Sokole wygrało na dożynkach w Czarnem konkurs na najładniejszy wieniec, przed Domisławiem i Sierpowem. W turnieju wsi było trzecie. [236](https://bibliotekacyfrowa.eu/Content/81957/89192.pdf#page=9)
+
+Rok później w Krzemieniewie znów najładniejszy był wieniec z Sokola. Uplotły go Janina Piotrowicz, Barbara Mastalerz i Elżbieta Szymczyk. „Wygrałyśmy trzeci raz z rzędu”, mówiły. Na stoisku wsi stał chleb ze smalcem, uszka z grzybami i czerwony barszcz, a obok leżały hafty. [237](https://bibliotekacyfrowa.eu/Content/81634/89246.pdf#page=13)
+
+W 2007 roku w Bińczu wieniec z Sokola znów uznano za najładniejszy. [238](https://bibliotekacyfrowa.eu/Content/82262/89386.pdf#page=9)
+
+We wrześniu 2010 roku w Wyczechach Sokole wygrało konkurs wieńców jeszcze raz. Tym razem wieniec miał kształt pojazdu. [247](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
 
 ### Dwie godziny w środku wakacji
 
@@ -658,9 +730,15 @@ Według planu przeważającą część mieszkańców stanowiła mniejszość ukr
 
 Kanalizacja przyszła dwanaście lat później. Końcowy odbiór robót w Kijnie, Sokolu i Sierpowie wyznaczono na 28 lutego 2022 roku. Zbudowano 18,1 kilometra sieci i 88 podłączeń za 8 116 555,19 zł. [165](https://bip.czarne.pl/pobierz/9964)
 
+W 2008 roku burmistrz Jan Zieniuk zapowiadał ją dla Sokola, Kijna i Sierpowa na lata po 2011 roku. [248](https://bibliotekacyfrowa.eu/Content/82504/89854.pdf#page=3)
+
 ### Od wspólnej biesiady do Otrębus
 
 W 2014 roku powstało Koło Gospodyń Wiejskich w Sokolu. Pięć lat później uczestniczyło w projekcie „Kultura polsko-ukraińska moją kulturą”. Zakończyła go wspólna biesiada. Podczas Hulanki Polsko-Ukraińskiej, wiejskiego spotkania, dzieci i dorośli poznawali sztukę robienia motanek, czyli lalek z tkanin, i wyplatania z brzozowych witek. Dołączyli też nowi mieszkańcy, którzy przyjechali z powodu wojny w Ukrainie. [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56) [61](https://cckczarne.pl/hulanka-polsko-ukrainska-inicjatywa-kgw-sokole%2C698%2Cpl) [62](https://czluchowinfo.pl/pl/760_czarne/2663_11-sierpnia-hulanka-polsko-ukrainska-2024-spotkanie-kultury-muzyki-i-jedzenia-od-gospodyn.html)
+
+Koło działało tu już wcześniej. Wiosną 2008 roku gospodynie z Sokola, Wyczech i Nadziejewa pojechały na dwa dni do Częstochowy, Oświęcimia, Bochni i Krakowa. [245](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=14)
+
+W styczniu 2009 roku koło ulepiło ponad tysiąc pierogów. Podawano je z barszczem w Czarnem na finale Wielkiej Orkiestry Świątecznej Pomocy. Może w 2014 roku koło zarejestrowano na nowo, ale to tylko przypuszczenie. [246](https://bibliotekacyfrowa.eu/Content/82322/89550.pdf#page=2)
 
 W 2020 roku koło zajęło trzecie miejsce w wojewódzkim etapie konkursu „Koło ARiMR w sercu wsi”. [166](https://bip.czarne.pl/pobierz/9125)
 
@@ -673,6 +751,8 @@ W 2025 roku Sokole zdobyło Grand Prix wojewódzkiego turnieju KGW w Bojanie. 
 23 maja 2025 roku gmina podpisała umowę na urządzenie terenu przy stawie. Kosztowało to 30 tysięcy złotych, z czego 20 tysięcy dało województwo. Mieszkańcy pracowali za darmo. Ogrodzili mały skansen i ustawili w nim maszyny i narzędzia rolnicze, które sami podarowali. Powstała też alejka z ławkami, oświetlenie i tablice o historii rolnictwa. [167](https://bip.czarne.pl/pobierz/13669)
 
 6 października 2025 roku Sokole odebrało nagrodę za trzecie miejsce w konkursie „Piękna Wieś Pomorska”, w kategorii „Wieś”. [167](https://bip.czarne.pl/pobierz/13669)
+
+Trzy lata wcześniej, jesienią 2022 roku, Sokole dostało w tym konkursie wyróżnienie. Do etapu wojewódzkiego weszło wtedy szesnaście wsi. [249](https://bibliotekacyfrowa.eu/Content/82713/PDF/90597.pdf#page=13)
 
 Teren wokół stawu urządzano już wcześniej, z unijnego programu dla wsi na lata 2007–2013. Tamte prace kosztowały 21 852,65 zł. [169](https://bip.czarne.pl/dokumenty/2813)
 
@@ -820,9 +900,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — Karl Gehrke uczy 64 dzieci. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
 
+**17 IX 1887** — Sejmik daje pieniądze na nową studnię, najpewniej przy szkole. [251](https://bibliotekacyfrowa.eu/Content/84211/90181.pdf#page=2)
+
 **VIII 1888** — Upadłość gospodarza Mockernitz. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205208/page/n1/mode/1up)
 
 **1889** — Leo Herzberg z Falkenwalde zdaje maturę w Pile. [215](https://archive.org/details/quaestionesdemo00thalgoog/page/n39/mode/2up)
+
+**1888/89** — Gmina dostaje 1167 marek na wybrukowanie ostatnich odcinków drogi przez wieś. [254](https://bibliotekacyfrowa.eu/Content/84979/91924.pdf#page=2)
 
 **1890** — Książka o robotnikach sezonowych: z Sokola pięć osób wyjeżdża „na saksy”. [217](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
@@ -904,6 +988,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 I 1960** — Urząd stanu cywilnego dla gromady w Czarnem. [188](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up)
 
+**23 XI 1965** — Młodzież z PGR pyta w gazecie, jak zdobyć zgodę na potańcówki po dwudziestej drugiej. [223](https://bibliotekacyfrowa.eu/Content/66045/PDF/72198.pdf#page=4)
+
 **31 XII 1966** — PGR Sokole I i Sokole III w spisie dróg zakładowych. [138](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
 
 **1968** — PGR Sokole I daje pracę z mieszkaniem. [46](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6)
@@ -914,13 +1000,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1972** — Uchwała o utworzeniu gminy Czarne. [49](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
+**V 1972** — Szkolna kasa oszczędności dostaje najwyższą nagrodę w województwie. [227](https://bibliotekacyfrowa.eu/Content/71803/PDF/77739.pdf#page=4)
+
 **1973** — Nagroda za oszczędzanie i pracę dla wsi. [50](https://bibliotekacyfrowa.eu/Content/72717/PDF/78715.pdf#page=3)
 
+**X 1973** — Pocztę dla Sokola przenoszą z Czarnego do Domisławia. Mieszkańcy piszą skargę do gazety. [230](https://bibliotekacyfrowa.eu/Content/73455/PDF/78926.pdf#page=7)
+
+**1974** — Zenon Bogucki, nauczyciel z Sokola, zostaje dyrektorem szkoły w Przechlewie. [228](https://bibliotekacyfrowa.eu/Content/82498/89848.pdf#page=12)
+
 **4 XII 1978** — Głaz narzutowy zostaje pomnikiem przyrody. [140](https://bip2.lasy.gov.pl/pl/bip/px_dg~rdlp_szczecinek~nadl_czarne_czluchowskie~program_ochrony_przyrody__nadlesnictwa_czarne_czluchowskie.pdf)
+
+**VI 1985** — Młodzież remontuje klub i zakłada zespół muzyczny. [233](https://bibliotekacyfrowa.eu/Content/3434/Image001.pdf#page=11)
 
 **IX 1986** — Sokole wygrywa zawody na dożynkach w Bińczu. [91](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
 **1987** — Przygotowania do otwarcia dziecińca. [51](https://bibliotekacyfrowa.eu/Content/6323/Image001.pdf#page=8)
+
+**XII 1987** — Reportaż o młodych gospodarzach i świetlicy wyremontowanej przez mieszkańców. [234](https://bibliotekacyfrowa.eu/Content/3844/Image001.pdf#page=6)
 
 **III–VII 1988** — „Gryf” publikuje wspomnienia o organizowaniu szkoły. [68](https://bibliotekacyfrowa.eu/Content/80/PDF/Gryf%201988%2003%200001.pdf#page=26) [72](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
@@ -938,7 +1034,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 I 2005** — Na naradzie w gminie pada pomysł połączenia Czarnego z Sokolem. [168](https://bip.czarne.pl/dokumenty/2096)
 
+**IX 2006** — Wieniec z Sokola trzeci raz z rzędu wygrywa na gminnych dożynkach. [237](https://bibliotekacyfrowa.eu/Content/81634/89246.pdf#page=13)
+
 **2007** — Zaproszenie do nowej świetlicy. [57](https://old.cerkiew.net.pl/index.php?glowna=wiadomosci_archiwalne_2007&limit=390)
+
+**VII 2007** — Dwaj księża, greckokatolicki i rzymskokatolicki, święcą nową świetlicę i Centrum Integracji Kultury Ukraińskiej. [240](https://bibliotekacyfrowa.eu/Content/82253/89377.pdf#page=9)
+
+**23 VIII 2008** — Biesiada Ukraińska i turniej wsi w Sokolu. Wygrywa drużyna gospodarzy. [242](https://bibliotekacyfrowa.eu/Content/82543/89872.pdf#page=10)
+
+**XII 2008** — W Centrum warsztaty o polskich i ukraińskich zwyczajach bożonarodzeniowych. [243](https://bibliotekacyfrowa.eu/Content/82591/89889.pdf#page=10)
+
+**I 2009** — Koło gospodyń lepi ponad tysiąc pierogów na finał Wielkiej Orkiestry Świątecznej Pomocy. [246](https://bibliotekacyfrowa.eu/Content/82322/89550.pdf#page=2)
 
 **27 X 2010** — Rada zatwierdza plan odnowy. We wsi mieszka 126 osób. [163](https://bip.czarne.pl/dokumenty/1705)
 
@@ -949,6 +1055,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2020** — Trzecie miejsce koła gospodyń w konkursie wojewódzkim. [166](https://bip.czarne.pl/pobierz/9125)
 
 **28 II 2022** — Termin odbioru kanalizacji w trzech wsiach. [165](https://bip.czarne.pl/pobierz/9964)
+
+**XI 2022** — Sokole zdobywa wyróżnienie w konkursie Piękna Wieś Pomorska. [249](https://bibliotekacyfrowa.eu/Content/82713/PDF/90597.pdf#page=13)
 
 **2023** — Zwycięstwo w konkursie ogólnopolskim. [60](https://weekendfm.pl/?n=109333&slug=koo-gospodyn-wiejskich-z-sokola-w-gminie-czarne-wygrao-konkurs-o-nagrode-mazonki-prezydenta-rp)
 
@@ -1817,6 +1925,108 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 222. [Codex epistolaris saeculi decimi quinti, t. 1, wyd. A. Sokołowski i J. Szujski](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437) · PL  
    Kraków 1876, s. 199–200, nr 178. Zapis dla Włodka z Danaborza, Poznań, 19 lipca 1460 roku. Falkenwalde jako „Walgwolt”. — Odczyt ze skanu · XII 2026
+
+223. [„Głos Słupski”, Przedłużenie godzin zabawy](https://bibliotekacyfrowa.eu/Content/66045/PDF/72198.pdf#page=4) · PL  
+   23 XI 1965, nr 280, s. 4. Odpowiedź redakcji na list młodzieży z PGR Sokole. — Odczyt ze skanu · XII 2026
+
+224. [„Głos Słupski”, ogłoszenie PGR Sokole I](https://bibliotekacyfrowa.eu/Content/68759/73281-0001.pdf#page=6) · PL  
+   12 IV 1968, nr 89, s. 6. Praca dla konserwatora, traktorzysty i rodziny. — Odczyt ze skanu · XII 2026
+
+225. [„Głos Słupski”, ogłoszenie Zakładu Energetycznego](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4) · PL  
+   6 X 1969, nr 265, s. 4. Przerwa w dostawie prądu z powodu nowej stacji transformatorowej. — Odczyt ze skanu · XII 2026
+
+226. [„Głos Słupski”, wyniki konkursu szkolnych kas oszczędności](https://bibliotekacyfrowa.eu/Content/71065/PDF/77749.pdf#page=1) · PL  
+   VII 1971, nr 188. Nagrody dla szkół z województwa. Tekst cyfrowy, data według numeru. — Odczyt ze skanu · XII 2026
+
+227. [„Głos Słupski”, o konkursie szkolnych kas oszczędności](https://bibliotekacyfrowa.eu/Content/71803/PDF/77739.pdf#page=4) · PL  
+   25 V 1972, nr 146, s. 4. Wyniki za rok szkolny 1971/72. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+228. [„Dziennik Człuchowski”, Wueską z nartami krzewił oświatę](https://bibliotekacyfrowa.eu/Content/82498/89848.pdf#page=12) · PL  
+   14 III 2008, nr 11, s. 12. Życiorys nauczyciela, który uczył także w Sokolu. — Odczyt ze skanu · XII 2026
+
+229. [„Głos Słupski”, o nagrodach dla nauczycieli](https://bibliotekacyfrowa.eu/Content/71387/PDF/77440.pdf#page=2) · PL  
+   19 XI 1971, nr 323, s. 2. Odznaki dla nauczycieli współpracujących z organizacjami młodzieży. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+230. [„Głos Słupski”, O rejonizacji źle…](https://bibliotekacyfrowa.eu/Content/73455/PDF/78926.pdf#page=7) · PL  
+   8 XI 1973, nr 312, s. 7. List Zenona Boguckiego z Sokola do Trybuny Czytelników. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+231. [„Dziennik Człuchowski”, Chociaż orłem nie była](https://bibliotekacyfrowa.eu/Content/78237/85382.pdf#page=14) · PL  
+   25 VI 2004, nr 26, s. 14. Dyrektor ośrodka szkolno-wychowawczego w Człuchowie odchodzi na emeryturę. — Odczyt ze skanu · XII 2026
+
+232. [„Głos Pomorza”, o porządkach w mieście i gminie Czarne](https://bibliotekacyfrowa.eu/Content/3386/Image001.pdf#page=8) · PL  
+   29 IV 1985, nr 99, s. 8. Kontrola wszystkich sołectw. — Odczyt ze skanu · XII 2026
+
+233. [„Głos Pomorza”, Młodzież dba o to, co sama zbuduje](https://bibliotekacyfrowa.eu/Content/3434/Image001.pdf#page=11) · PL  
+   29–30 VI 1985, nr 150, s. 11. Koła Związku Młodzieży Wiejskiej w gminie Czarne. — Odczyt ze skanu · XII 2026
+
+234. [„Głos Pomorza”, Następca](https://bibliotekacyfrowa.eu/Content/3844/Image001.pdf#page=6) · PL  
+   19–20 XII 1987, nr 297, s. 6–7. Reportaż Waldemara Ćwieka z Sokola. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+235. [„Dziennik Człuchowski”, program ferii](https://bibliotekacyfrowa.eu/Content/59841/66501.pdf#page=8) · PL  
+   4 II 2000, nr 5, s. 8. Zajęcia dla dzieci w gminach powiatu. — Odczyt ze skanu · XII 2026
+
+236. [„Dziennik Człuchowski”, „Dziękuję” za chleb](https://bibliotekacyfrowa.eu/Content/81957/89192.pdf#page=9) · PL  
+   16 IX 2005, nr 37, s. 9. Dożynki gminne i sześćdziesięciolecie straży w Czarnem. — Odczyt ze skanu · XII 2026
+
+237. [„Dziennik Człuchowski”, Chleba wystarczy](https://bibliotekacyfrowa.eu/Content/81634/89246.pdf#page=13) · PL  
+   22 IX 2006, nr 38, s. 13. Mirosław Szałata o dożynkach gminnych w Krzemieniewie. — Odczyt ze skanu · XII 2026
+
+238. [„Dziennik Człuchowski”, zdjęcia z dożynek w gminach powiatu](https://bibliotekacyfrowa.eu/Content/82262/89386.pdf#page=9) · PL  
+   21 IX 2007, nr 38, s. 9. Podpis pod zdjęciem Piotra Furtaka z dożynek w Bińczu. — Odczyt ze skanu · XII 2026
+
+239. [„Dziennik Człuchowski”, Kolejny krok do przodu](https://bibliotekacyfrowa.eu/Content/81638/89250.pdf#page=27) · PL  
+   20 X 2006, nr 42, s. 27. Płatny tekst gminy Czarne o kadencji 2002–2006, z tabelą dotacji. — Odczyt ze skanu · XII 2026
+
+240. [„Dziennik Człuchowski”, Miejsce dla tradycji i przyszłości](https://bibliotekacyfrowa.eu/Content/82253/89377.pdf#page=9) · PL  
+   20 VII 2007, nr 29, s. 9. Grzegorz Janowczyk o otwarciu Centrum w Sokolu. — Odczyt ze skanu · XII 2026
+
+241. [„Dziennik Człuchowski”, Na sportowo, na wesoło i mistrzowie na wodzie](https://bibliotekacyfrowa.eu/Content/82542/89871.pdf#page=7) · PL  
+   22 VIII 2008, nr 34, s. 7. Zaproszenie na Biesiadę Ukraińską i turniej wsi w Sokolu. — Odczyt ze skanu · XII 2026
+
+242. [„Dziennik Człuchowski”, Pomiędzy jajkiem na patelni a biesiadą](https://bibliotekacyfrowa.eu/Content/82543/89872.pdf#page=10) · PL  
+   29 VIII 2008, nr 35, s. 10. Zdjęcia Beaty Gliwki z turnieju wsi. — Odczyt ze skanu · XII 2026
+
+243. [„Dziennik Człuchowski”, „Lulajże, Jezuniu…”](https://bibliotekacyfrowa.eu/Content/82591/89889.pdf#page=10) · PL  
+   24 XII 2008, nr 52, s. 10. Rozalia Zając o polsko-ukraińskich warsztatach przed świętami. — Odczyt ze skanu · XII 2026
+
+244. [„Dziennik Człuchowski”, Po polsku i ukraińsku](https://bibliotekacyfrowa.eu/Content/82462/89592.pdf#page=10) · PL  
+   30 X 2009, nr 44, s. 10. Biesiada polsko-ukraińska w Czarnem. — Odczyt ze skanu · XII 2026
+
+245. [„Dziennik Człuchowski”, W odwiedzinach u smoka](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=14) · PL  
+   18 IV 2008, nr 16, s. 14. Wycieczka kół gospodyń z gminy Czarne. — Odczyt ze skanu · XII 2026
+
+246. [„Dziennik Człuchowski”, Zagra Wielka Orkiestra](https://bibliotekacyfrowa.eu/Content/82322/89550.pdf#page=2) · PL  
+   9 I 2009, nr 2, s. 2. Beata Gliwka o przygotowaniach do finału w gminach powiatu. — Odczyt ze skanu · XII 2026
+
+247. [„Dziennik Człuchowski”, Chleb już podzielony](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8) · PL  
+   17 IX 2010, nr 37, s. 8. Dożynki w Wyczechach i dwunasty turniej wsi gminy Czarne. — Odczyt ze skanu · XII 2026
+
+248. [„Dziennik Człuchowski”, Marzy mi się Zakopane](https://bibliotekacyfrowa.eu/Content/82504/89854.pdf#page=3) · PL  
+   25 IV 2008, nr 17, s. 3. Rozmowa z burmistrzem Janem Zieniukiem, także o kanalizacji. — Odczyt ze skanu · XII 2026
+
+249. [„Magazyn Pomorskie”, Trzebiatkowa, Gostomko i Rakowiec: trzy najpiękniejsze wsie na Pomorzu](https://bibliotekacyfrowa.eu/Content/82713/PDF/90597.pdf#page=13) · PL  
+   XI 2022, nr 5, s. 13. Wyniki konkursu Piękna Wieś Pomorska. — Odczyt ze skanu · XII 2026
+
+250. [„Głos Pomorza”, Przegląd dorobku kulturalnego gminy Czarne](https://bibliotekacyfrowa.eu/Content/4004/Image001.pdf#page=7) · PL  
+   30 V 1989, nr 125, s. 7. Występy w Nadziejewie. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+251. [„Konitzer Tageblatt”, Nowe studnie przy szkołach](https://bibliotekacyfrowa.eu/Content/84211/90181.pdf#page=2) · DE  
+   20 IX 1887, nr 219, s. 2. Uchwały sejmiku powiatowego z 17 września. — Odczyt ze skanu · XII 2026
+
+252. [„Konitzer Tageblatt”, Nauczyciele o kłamstwie](https://bibliotekacyfrowa.eu/Content/85024/91969.pdf#page=3) · DE  
+   30 V 1889, nr 125, s. 3. Zebranie nauczycieli w Rzeczenicy i zapowiedź następnego w Sokolu. — Odczyt ze skanu · XII 2026
+
+253. [„Konitzer Tageblatt”, Stacja buhaja w Sokolu](https://bibliotekacyfrowa.eu/Content/84398/90206.pdf#page=2) · DE  
+   19 X 1887, nr 244, s. 2. Rozliczenie towarzystwa rolniczego z opiekunami buhajów. — Odczyt ze skanu · XII 2026
+
+254. [„Konitzer Tageblatt”, Pieniądze na bruk](https://bibliotekacyfrowa.eu/Content/84979/91924.pdf#page=2) · DE  
+   4 IV 1889, nr 80, s. 2. Sprawozdanie powiatu człuchowskiego za 1888 rok i podział pieniędzy na drogi. — Odczyt ze skanu · XII 2026
+
+255. [„Konitzer Tageblatt”, Spalona sterta i dobry urodzaj](https://bibliotekacyfrowa.eu/Content/85159/92129.pdf#page=3) · DE  
+   24 X 1889, nr 249, s. 3. Korespondencja z Czarnego. — Odczyt ze skanu · XII 2026
+
+256. [„Konitzer Tageblatt”, Ławnicy sądu w Czarnem na 1890 rok](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) · DE  
+   13 XI 1889, nr 266, s. 3. Wyniki losowania ławników. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
