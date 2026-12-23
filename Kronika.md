@@ -240,6 +240,8 @@ Ewangelicy z Sokola długo chodzili do kościoła w Czarnem jako goście, na p
 
 1 grudnia 1885 roku spisano dokładnie tyle samo kobiet co mężczyzn. W 42 domach mieszkalnych żyły 364 osoby. W rubrykach wyznaniowych odnotowano 360 ewangelików i czterech katolików. Dla obu wyznań jako siedzibę parafii podano Hammerstein. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
+Po pięciu latach mieszkańców było 398, o 34 więcej. Wieś rosła, gdy w sąsiednim Nadziejewie ludzi ubywało. W 1890 roku spisano 393 ewangelików, czworo katolików i jedną osobę wyznania mojżeszowego. [220](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
 ![Numer 25, okręg Krummensee](assets/s167.jpg)
 
 Gemeindelexikon, s. 158. W pierwszej kolumnie za nazwą widnieją 1934 hektary. Na prawej krawędzi widać początek nazwy Hammerstein. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
@@ -816,6 +818,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1890** — Książka o robotnikach sezonowych: z Sokola pięć osób wyjeżdża „na saksy”. [217](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
+**1 XII 1890** — Spis: 398 mieszkańców, o 34 więcej niż pięć lat wcześniej. [220](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
 **VI 1895** — Böttcher nagrodzony za krowy na wystawie w Człuchowie. [216](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374/page/n13/mode/2up)
 
 **25 VI 1897** — Zapowiedziany pogrzeb inspektora szkolnego Ericha Neidla, w Hammerstein lub Falkenwalde. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
@@ -960,6 +964,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1858 | 322 | Rok wydania księgi adresowej. Wieś bez folwarku Mokernitz. [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
 | 1868 | 271 | Rok wydania informatora. Wieś, 32 budynki mieszkalne. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1885 | 364 | Spis 1 grudnia, 42 budynki mieszkalne, 1934 ha. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
+| 1890 | 398 | Spis 1 grudnia. 393 ewangelików, czworo katolików, jedna osoba wyznania mojżeszowego. [220](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
 | 1905 | 417 | Według omówienia leksykonu gmin, w tym 411 ewangelików. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html) |
 | 1910 | 408 | Spis 1 grudnia. Obszar 1941,3 ha. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 440 | Gmina wiejska z Marienhof i Mockernitz. [32](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) |
@@ -1795,6 +1800,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 219. [Ks. Jakub Fankidejski, Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) · PL  
    Pelplin 1880, s. 335, „Kościół w Falkenwalde”. Autor powołuje się na przywilej Czarnego i wizytację Trebnica z 1653 roku. — Odczyt ze skanu · XII 2026
+
+220. [Stefan Ramułt, Statystyka ludności kaszubskiej](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
+   Kraków 1899, s. 173 i 178. Falkenwalde, liczby ze spisu z 1 grudnia 1890 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
