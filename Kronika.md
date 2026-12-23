@@ -168,6 +168,8 @@ Goldbeck, część opisowa, s. 77, punkt 5. Falkenwalde na przełomie czwartego 
 
 W słowniku miejscowości Mützella z 1821 roku *Falkenwalde* jest już wsią szlachecką, należącą do dóbr zamkowych Hammerstein. Zapisano 200 mieszkańców. Parafia i poczta były w Czarnem. Tę samą okrągłą liczbę słownik podaje przy Nadziejewie, może więc być przybliżona. Dymów w nim nie ma, dlatego nie da się go porównać z Goldbeckiem. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
 
+W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Falkenwalde”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [208](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
+
 Leksykon Niemiec Eugena Huhna, w tomie z 1845 roku, podaje dla Falkenwalde 35 domów i 279 mieszkańców. Wieś należała do parafii w Czarnem. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up)
 
 Co się stało z dobrami po Unruhu? Najpóźniej na początku 1828 roku miały już kuratora, czyli wyznaczonego zarządcę. Był nim Lesse, landrat, czyli naczelnik powiatu. W styczniu na polecenie ziemskiego towarzystwa kredytowego wystawił na sprzedaż 1080 sążni dębowego drewna opałowego z lasu nad Czernicą. Były to resztki po dębach ściętych na klepki i drewno okrętowe. Do tego doszło około 1400 sztuk okorowanej sosny z wiatrołomów. Licytacja miała się zacząć 26 lutego w leśniczówce Dickhoff. Rzekę opisano jako spławną dla drewna. [178](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
@@ -743,6 +745,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1821** — Falkenwalde w słowniku Mützella: 200 mieszkańców. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
 
 **4 IX 1823** — Ogłoszenie o licytacji rzeczy po zmarłym landracie Gerdesie. [179](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341)
+
+**1823** — Wiejska szkoła zamawia drukowaną kronikę Prus. [208](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
 **1824** — Pożar świątyni. Dwa różne opisy budynku. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [1](https://czarne.pl/solectwo-sokole.html)
 
@@ -1709,6 +1713,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 207. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
    S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+208. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
+   S. XXIX, lista zamawiających: „Die Dorfschule zu Falkenwalde”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
