@@ -170,6 +170,8 @@ W słowniku miejscowości Mützella z 1821 roku *Falkenwalde* jest już wsią sz
 
 W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Falkenwalde”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [208](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
+W 1839 roku handlował stąd bydłem Ernst Domke. Znamy go tylko dlatego, że zgubił pozwolenie na handel, wydane w lutym. Urząd w Kwidzynie wystawił mu nowe, a w dzienniku kazał zatrzymać każdego, kto posłuży się starym. [209](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=301)
+
 Leksykon Niemiec Eugena Huhna, w tomie z 1845 roku, podaje dla Falkenwalde 35 domów i 279 mieszkańców. Wieś należała do parafii w Czarnem. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up)
 
 Co się stało z dobrami po Unruhu? Najpóźniej na początku 1828 roku miały już kuratora, czyli wyznaczonego zarządcę. Był nim Lesse, landrat, czyli naczelnik powiatu. W styczniu na polecenie ziemskiego towarzystwa kredytowego wystawił na sprzedaż 1080 sążni dębowego drewna opałowego z lasu nad Czernicą. Były to resztki po dębach ściętych na klepki i drewno okrętowe. Do tego doszło około 1400 sztuk okorowanej sosny z wiatrołomów. Licytacja miała się zacząć 26 lutego w leśniczówce Dickhoff. Rzekę opisano jako spławną dla drewna. [178](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
@@ -759,6 +761,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **25 III 1837** — Michael Friedrich Buth obejmuje szkołę na trzy lata. [99](https://archive.org/details/bub_gb_X68DAAAAcAAJ/page/n377/mode/1up)
 
 **26 IX 1838** — Rejencja ogłasza, że w Falkenwalde trwa znoszenie wspólnego użytkowania gruntów. [143](https://archive.org/details/pbc.gda.pl.Nr_040_1_73764/page/n3/mode/1up)
+
+**27 IV 1839** — Ernst Domke, handlarz bydła, dostał nowe pozwolenie w miejsce zgubionego. [209](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=301)
 
 **1841** — Livonius w imieniu dworu w Czarnem spiera się o pastwisko. [125](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up)
 
@@ -1716,6 +1720,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 208. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
    S. XXIX, lista zamawiających: „Die Dorfschule zu Falkenwalde”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+209. [Amtsblatt Marienwerder, 1839, s. 131](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=301) · DE  
+   Poz. III, nr 11: Ernst Domke z Falkenwalde, handel bydłem. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
