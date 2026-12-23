@@ -250,7 +250,9 @@ Między Buthem a Gehrkem uczył tu Orthmann. W styczniu 1857 roku rejencja wpi
 
 B. Pompecki, s. 124, pozycja 17. Po nazwie wsi typ szkoły, liczba nauczycieli i uczniów. W ostatnich dwóch liniach dane nauczyciela. [29](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=132)
 
-Kto uczył po Gehrkem? W grudniu 1899 roku posada w Falkenwalde była wolna. Trzy lata później odchodził stąd nauczyciel Zill. Rada miejska Torunia wybrała go do pierwszej szkoły gminnej w mieście. Ani daty jego przyjazdu do Sokola, ani imienia gazeta nie podała. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463401/page/n1/mode/1up) [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357472/page/n1/mode/1up)
+Kto uczył po Gehrkem? W grudniu 1899 roku posada w Falkenwalde była wolna. Trzy lata później rada miejska Torunia wybrała do pierwszej szkoły gminnej w mieście nauczyciela Zilla z Falkenwalde. Imienia gazeta nie podała. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463401/page/n1/mode/1up) [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357472/page/n1/mode/1up)
+
+Imię i daty znalazły się w sprawozdaniu toruńskiej szkoły dla dziewcząt z 1909 roku. Alexander Zill urodził się 6 czerwca 1877 roku w Klausfelde w powiecie człuchowskim, a uczyć się na nauczyciela pojechał do Malborka. Do Sokola przyszedł w marcu 1900 roku, jako dwudziestodwulatek. Uczył tu do 1 kwietnia 1903 roku. W Toruniu zdał potem jeszcze dwa egzaminy i w 1909 roku miał objąć kierownictwo szkoły ludowej. [212](https://archive.org/details/kpbc.umk.pl.1001_thorn_programm_1908-09_215822/page/n10/mode/1up)
 
 W 1910 roku na 408 mieszkańców przypadało 207 mężczyzn i 201 kobiet. Niemiecki jako język ojczysty zapisano przy 386 osobach, polski przy 22. Wśród tych ostatnich był jeden ewangelik i 21 katolików. Rubryka języka ojczystego nie wystarczy do ustalenia narodowości. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -797,6 +799,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 VII 1899** — Ostre strzelanie między Falkenwalde a Marienhof. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
 
 **XII 1899** — Posada nauczyciela w Falkenwalde jest wolna. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463401/page/n1/mode/1up)
+
+**III 1900** — Alexander Zill zaczyna uczyć w Falkenwalde. Zostaje do 1 kwietnia 1903 roku. [212](https://archive.org/details/kpbc.umk.pl.1001_thorn_programm_1908-09_215822/page/n10/mode/1up)
 
 **1902** — Parobek z Mockernitz ranny przy rozbrajaniu pocisku. [82](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1902-07-10_1/page/n6/mode/1up)
 
@@ -1741,6 +1745,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 211. [Amtsblatt für den Regierungsbezirk Marienwerder, 1901](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) · DE  
    S. 295: Retzlaff z Falkenwalde naczelnikiem okręgu urzędowego Krummensee, Klamroth z Domslaff zastępcą. — Odczyt ze skanu · XII 2026
+
+212. [Lehrerinnen-Seminar und Höhere Mädchenschule zu Thorn, Bericht über das Schuljahr 1908/9](https://archive.org/details/kpbc.umk.pl.1001_thorn_programm_1908-09_215822/page/n10/mode/1up) · DE  
+   S. 12, przypis 2: życiorys nauczyciela Alexandra Zilla, z latami pracy w Falkenwalde bei Hammerstein. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
