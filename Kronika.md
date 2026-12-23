@@ -44,6 +44,8 @@ W Sokolu był też folwark samego zakonu. Historyk Karl Kasiske wymienia cztery
 
 Geograf Walther Maas przypuszczał, że wieś potem całkiem opustoszała i że założono ją drugi raz w XVI wieku. W spisie z 1564 roku był tu folwark i piętnastu chłopów na 30 włókach. W 1772 roku zostało pięciu chłopów na dziewięciu włókach. [203](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=86) [204](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383)
 
+W czasie wojny trzynastoletniej Kazimierz Jagiellończyk był winien 12 000 węgierskich florenów Włodkowi z Danaborza, który trzymał dla niego zamek w Człuchowie. 19 lipca 1460 roku zapisał mu za ten dług Człuchów, Chojnice, Debrzno, Czarne, Biały Bór i prawie czterdzieści wsi. Na liście jest *Walgwolt*, najpewniej Falkenwalde, czyli Sokole. Następna nazwa, *Hawszweth*, to najpewniej Nadziejewo. Samo Czarne było wtedy w rękach przeciwnika. Król obiecał oddać je Włodkowi, gdy tylko je odzyska. Kto w tym roku naprawdę rządził w Sokolu, dokument nie mówi. [222](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
+
 Po pokoju toruńskim z 1466 roku Sokole znalazło się w królewszczyznach starostwa hamersztyńskiego. W 1499 roku miał je przejąć Kasper Knut, razem z Domisławiem i Nadziejewem. Szukając nazwy wsi w zapisie z tego roku, trzeba rozpoznać ją w formie *Valkenewoll*. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37)
 
 Kto brał wtedy dochody ze wsi? Mówią o tym wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. Sokola dotyczy tylko część tych wpisów. Pełną historię dzierżawców Czarnego opowiada [kronika Domisławia](https://adamzorib.github.io/domislaw/#knut).
@@ -707,6 +709,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1395** — Kościół w Czarnem filią parafii w Sokolu. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=34) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 **1437** — W Sokolu puste są 42 włóki z 49. [132](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+
+**19 VII 1460** — Król zastawia Włodkowi z Danaborza Czarne i prawie czterdzieści wsi, najpewniej także Sokole. [222](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
 
 **13 VI 1478** — Jerzy Tworkowski trzyma Czarne, Mikołaj Kościelecki może je wykupić. [158](http://agadd2.home.net.pl/metrykalia/MK/0014/PL_1_4_1-014_0024.html)
 
@@ -1808,6 +1812,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 221. [Ks. Stanisław Kujot, Kto założył parafie w dzisiejszej dyecezyi chełmińskiej?, cz. 1](https://polona.pl/preview/0a632ebf-f34e-430a-9ec3-66e1595dda70) · PL  
    1903, s. 312–313. Kościoły w Falkenwalde, Breitenfelde i Hannsfelde. — Odczyt ze skanu · XII 2026
+
+222. [Codex epistolaris saeculi decimi quinti, t. 1, wyd. A. Sokołowski i J. Szujski](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437) · PL  
+   Kraków 1876, s. 199–200, nr 178. Zapis dla Włodka z Danaborza, Poznań, 19 lipca 1460 roku. Falkenwalde jako „Walgwolt”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
