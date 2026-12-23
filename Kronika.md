@@ -410,6 +410,8 @@ W niemieckiej księdze gości dawnego powiatu 30 maja 2006 roku ktoś podpisany
 
 Po wojnie do domów w Sokolu wprowadzały się rodziny z innych części Polski. W publikacji przygotowanej z udziałem miejscowego koła gospodyń opisano, jak w nowym miejscu przetrwały dawne więzi krewnych i sąsiadów. Wśród przybyłych było wiele rodzin ukraińskich. Publikacja nie podaje dróg przyjazdu poszczególnych rodzin. [59](https://www.prezydent.pl/storage/file/core_files/2025/4/17/d340821c41e8a177b411bac1f06dc797/Publikacja%20%E2%80%93%20III%20edycja%20Konkursu%20dla%20KGW.pdf#page=56)
 
+Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [206](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [207](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+
 W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Sokolu były 24 rodziny polskie i 8 ukraińskich. Ukraińska była więc co czwarta rodzina we wsi. Liczby osób tabela nie podaje. [183](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
 
 W 1952 roku do szkoły w Sokolu chodziło osiemnaścioro dzieci ukraińskich, trzy czwarte wszystkich uczniów. [196](https://osvita.org.pl/uploads/images/01/rm08.pdf) Według badaczki tamtejszego szkolnictwa rodzice co najmniej dziesięciorga dzieci podpisali zgodę na lekcje ukraińskiego, choć bali się skutków. Inne opracowanie takiej zgody nie notuje. Lekcji wtedy nie uruchomiono. [197](https://www.biblioteka.koszalin.pl/media/wirtualna-czytelnia/2021/rocznik2020.pdf) [196](https://osvita.org.pl/uploads/images/01/rm08.pdf)
@@ -1701,6 +1703,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 205. [A. G. H. Lambeck, Geschichte der Begründung und des Wachsthums der Reformation in Westpreußen, 1850](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=177) · DE  
    S. 165: nabożeństwa prowadzone przez nauczycieli w Hansfelde i Falkenwalde. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+206. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+207. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
