@@ -288,6 +288,8 @@ Nazwisko Retzlaff pojawia się we wsi dużo wcześniej. W kwietniu 1885 roku u�
 
 Gospodarstwo podniosło się z popiołów. W maju 1893 roku Retzlaff podpisywał w Falkenwalde obwieszczenia jako naczelnik okręgu. W 1900 roku był komisarzem ziemskiego towarzystwa kredytowego i zapraszał jego członków na wybory do hotelu w Człuchowie. W czerwcu 1901 roku mianowano go naczelnikiem okręgu urzędowego Krummensee, dzisiejszego Krzemieniewa. [211](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) Imię Carl podaje dopiero księga z 1903 roku. Nie wiemy, czy za każdym razem chodzi o tę samą osobę. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up) [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_044_260143/page/n3/mode/1up) [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
+W maju 1927 roku znów się paliło. W poniedziałek po południu ogień objął dom robotników majątku Falkenwalde. Spłonął razem z oborą, a w niej krowa. Gazeta pisała, że pożar miały wywołać dzieci bawiące się zapałkami. Daty dziennej nie podała. Z wydania wynika, że był to najpewniej 2 maja. [213](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74339305/page/n3/mode/1up)
+
 Kto gospodarował we wsi na większą skalę? Ogólnoniemiecka książka adresowa z 1906 roku wymienia w Falkenwalde dwóch rolników, Gampa i Henneckego. Imion ani wielkości gospodarstw nie podaje. [121](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 Nazwisko Gamp pojawia się przy Falkenwalde już dziewięć lat wcześniej. W czerwcu 1897 roku w Toruniu zmarł Erich Neidel, powiatowy inspektor szkolny z Schönsee. Nekrolog podpisała wdowa, Bertha Neidel z domu Gamp. Pogrzeb zapowiedziano na 25 czerwca o siódmej wieczorem „in Hammerstein bezw. Falkenwalde”. Bertha pochodziła więc może z tutejszej rodziny Gampów. Gazeta tego nie mówi. W sąsiednim Marienhof, dzisiejszym [Kijnie](https://adamzorib.github.io/kijno/#gamp), Gamp miał majątek już w 1894 roku. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
@@ -829,6 +831,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1926** — Dwa wyróżnienia dla serów Kuntza na wystawie we Wrocławiu. [110](https://archive.org/details/molkereizeitung401unse/page/n1154/mode/1up)
 
 **1927** — Dwie klasy i 69 uczniów. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+
+**V 1927** — Dom robotników majątku spłonął, najpewniej od zapałek w rękach dzieci. [213](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74339305/page/n3/mode/1up)
 
 **I 1928** — Mleczarnia szuka stałego odbiorcy na romadur. [111](https://archive.org/details/molkereizeitung421unse/page/n19/mode/1up)
 
@@ -1748,6 +1752,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 212. [Lehrerinnen-Seminar und Höhere Mädchenschule zu Thorn, Bericht über das Schuljahr 1908/9](https://archive.org/details/kpbc.umk.pl.1001_thorn_programm_1908-09_215822/page/n10/mode/1up) · DE  
    S. 12, przypis 2: życiorys nauczyciela Alexandra Zilla, z latami pracy w Falkenwalde bei Hammerstein. — Odczyt ze skanu · XII 2026
+
+213. [„Deutsche Rundschau in Polen” z 8 V 1927 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74339305/page/n3/mode/1up) · DE  
+   Dział „Aus den deutschen Nachbargebieten”, wiadomość z Czarnego z 6 maja. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
