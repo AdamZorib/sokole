@@ -128,7 +128,7 @@ Na obrazie w ołtarzu po bokach ukrzyżowanego Chrystusa stali Matka Boska Bole
 
 ### Kościół pod opieką Czarnego
 
-W 1617 roku arcybiskup Wawrzyniec Gembicki podporządkował kościół w Sokolu parafii w Czarnem. Zaliczył go też do nowego dekanatu czarneńskiego. [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up) Duchowny z miasta odprawiał tu nabożeństwo zwykle co drugą niedzielę. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde)
+W 1578 roku Sokole wymieniano jeszcze wśród parafii katolickiego dekanatu w Chojnicach. W XVI i XVII wieku protestanci przejęli w nim 27 kościołów. [214](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) W 1617 roku arcybiskup Wawrzyniec Gembicki podporządkował kościół w Sokolu parafii w Czarnem. Zaliczył go też do nowego dekanatu czarneńskiego. [136](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n100/mode/1up) Duchowny z miasta odprawiał tu nabożeństwo zwykle co drugą niedzielę. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html) [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde)
 
 Max Toeppen wymienił w 1858 roku Sokole wśród czterech dawnych filii katolickiej parafii w Czarnem. Pozostałe to Nadziejewo, Domisław i Łoża. Dodał, że w wykazie z 1854 roku zostało z nich tylko Nadziejewo. [117](https://archive.org/details/bub_gb_rNvgBI0ualUC/page/n381/mode/1up)
 
@@ -1755,6 +1755,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 213. [„Deutsche Rundschau in Polen” z 8 V 1927 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74339305/page/n3/mode/1up) · DE  
    Dział „Aus den deutschen Nachbargebieten”, wiadomość z Czarnego z 6 maja. — Odczyt ze skanu · XII 2026
+
+214. [Tomasz Fiałkowski, Struktura parafialna dekanatu chojnickiego do 1945 roku, „Zeszyty Chojnickie” 40, 2024](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) · PL  
+   S. 24. Parafie dekanatu według danych z 1578 roku, za tabelą w książce A. Mietza, której nie oglądaliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
