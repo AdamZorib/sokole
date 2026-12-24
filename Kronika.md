@@ -1273,7 +1273,7 @@ Przy skraju lasu nazwa jest przełamana na dwie linie. W 1948 roku wykazano tut
 
 Rozciągnięta wzdłuż drogi wieś. W 1954 roku tu wyznaczono siedzibę rady gromadzkiej również dla Sokola. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
-**Kroniki okolicy** [Kijno](https://adamzorib.github.io/kijno/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Łoża](https://adamzorib.github.io/loza/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Breńsk](https://adamzorib.github.io/brensk/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Kijno](https://adamzorib.github.io/kijno/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Łoża](https://adamzorib.github.io/loza/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Skowarnki](https://adamzorib.github.io/skowarnki/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Droga wokół stawu
 
