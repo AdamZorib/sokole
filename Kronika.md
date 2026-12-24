@@ -148,6 +148,8 @@ W 1578 roku Sokole wymieniano jeszcze wśród parafii katolickiego dekanatu w Ch
 
 Kościół w Sokolu był kiedyś parafią także dla miasta. Dlatego Czarne płaciło mu od dawna 3 złote i cztery funty wosku. Z wosku robiono świece. Kościół miał też dwie morgi roli i dwie łąki, a proboszcz cztery włóki. Od każdej włóki we wsi należały mu się dwa korce żyta. [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde)
 
+W 1749 roku proboszcz Czarnego miał pod opieką pięć kościołów: miejski i cztery wiejskie, w Sokolu, Nadziejewie, Domisławiu i Łoży. Radził sobie sam. Arcybiskup Krzysztof Szembek objechał te strony i kazał mu w dwa miesiące znaleźć wikarego. Do filii mieli księża jeździć także w zwykłe dni, a nie tylko w niedziele według kolejki. Dekret i listę filii zapisał kartuz Georg Schwengel, który zbierał wiadomości o kościołach Pomorza. [259](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) Czy wikary przyjechał, nie wiemy.
+
 Max Toeppen wymienił w 1858 roku Sokole wśród czterech dawnych filii katolickiej parafii w Czarnem. Pozostałe to Nadziejewo, Domisław i Łoża. Dodał, że w wykazie z 1854 roku zostało z nich tylko Nadziejewo. [117](https://archive.org/details/bub_gb_rNvgBI0ualUC/page/n381/mode/1up)
 
 Opis sołectwa mówi o drewnianym zborze ewangelickim z 1754 roku, który spłonął w 1824 roku. Fankidejski podaje rok 1824 w historii katolickiego kościoła świętego Mikołaja, a w 1836 roku odnotowuje kościelną decyzję o włączeniu wspólnoty do Czarnego. Bez akt wizytacyjnych lub dokumentów pożaru nie sposób ustalić, czy oba opisy odnoszą się do tego samego budynku. Równie ostrożnie trzeba traktować gminną informację o braku kościoła już w drugiej połowie XVI wieku. [1](https://czarne.pl/solectwo-sokole.html) [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
@@ -478,6 +480,8 @@ W 1952 roku do szkoły w Sokolu chodziło osiemnaścioro dzieci ukraińskich, tr
 
 Przez pewien czas wieś nazywano Sokolą Dąbrową. Gmina datuje używanie nazwy Sokole na 1946 rok. W dokumencie opublikowanym 28 kwietnia 1947 roku można już przeczytać obok siebie polską i niemiecką nazwę. Latem ukazało się rozporządzenie ministrów. Podaje też formę dopełniacza i przymiotnik. Mówimy „z Sokola”, „w Sokolu”, „sokolski”. [1](https://czarne.pl/solectwo-sokole.html) [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087) [42](https://monitorpolski.gov.pl/M1947111000001.pdf#page=3)
 
+Przed wojną polskiej nazwy wsi nie znano. W 1920 roku kartografowie wojskowi z Poznania ułożyli skorowidz do polskiej mapy Pomorza. Przy Falkenwalde zostawili puste miejsce, bo polskiej nazwy nie znaleźli albo jej nie było. [260](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc)
+
 ![Numer 21 w powiecie człuchowskim](assets/woj13.jpg)
 
 Szczeciński Dziennik Wojewódzki, s. 251. Wiersz między Olszanowem i Bielicą. [41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087)
@@ -606,7 +610,11 @@ W 1968 roku Państwowe Gospodarstwo Rolne Sokole I szukało magazyniera. Wymag
 
 W kwietniu 1968 roku to samo gospodarstwo potrzebowało też konserwatora, traktorzysty i rodziny do pracy w oborze nowego typu. Z rodziny miały pracować dwie osoby. [224](https://bibliotekacyfrowa.eu/Content/68759/73281-0001.pdf#page=6)
 
-Według gminy w 1970 roku Sokole liczyło 382 mieszkańców. Dane o gruntach ornych Sokola i Kijna mają wewnętrzną rozbieżność. Podano 1239 ha ogółem, z tego 1171 ha w PGR i 168 ha u rolników indywidualnych. Po dodaniu wychodzi o sto hektarów więcej. Bez pierwotnego zestawienia nie wiadomo, którą wartość poprawić. [1](https://czarne.pl/solectwo-sokole.html)
+Według gminy w 1970 roku Sokole liczyło 382 mieszkańców. Dane o gruntach ornych Sokola i Kijna mają wewnętrzną rozbieżność. Podano 1239 ha ogółem, z tego 1171 ha w PGR i 168 ha u rolników indywidualnych. Po dodaniu wychodzi o sto hektarów więcej. [1](https://czarne.pl/solectwo-sokole.html)
+
+Błąd udało się znaleźć w roczniku statystycznym powiatu. Podaje on 1239 hektarów dla obu miejscowości razem, w tym 168 u rolników indywidualnych. Powierzchnie wszystkich klas ziemi dodają się dokładnie do 1239. Dla gospodarstw państwowych zostaje więc najwyżej 1071 hektarów, a nie 1171. [261](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) W gminnym opisie pomylono najpewniej jedną cyfrę.
+
+Ziemia była średnia. Klasę III miało 217 hektarów, z tego 56 uprawiali rolnicy. Najwięcej było klasy IV, 723 hektary. [261](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 Spis dróg zakładowych według stanu z końca 1966 roku zna dwa gospodarstwa z Sokolem w nazwie. Sokole I samo utrzymywało swój dojazd. Droga do Sokola III należała do PGR Domisław. Pięć lat później spis wymienia PGR Sokole z dojazdem od drogi Czarne–Domisław. Jest tam też osobna droga do Sokola utrzymywana przez spółdzielnię ogrodniczo-pszczelarską ze Szczecinka. Co spółdzielnia tu prowadziła, nie wiemy. [138](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [139](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
 
@@ -852,6 +860,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 XII 1731** — Król potwierdza przywilej na sołectwo i umowę Schulzów. [175](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2022/pages/PL_1_4_3-22_0101v.htm)
 
+**1749** — Kościół w Sokolu jest jedną z czterech filii parafii w Czarnem. [259](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
+
 **28 X 1758** — Sołectwo w Sokolu dla Jana Schultza, po Janie Paszkowskim. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm)
 
 **14 XII 1764** — Starostwo hamersztyńskie dostaje Kazimierz Raczyński. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm)
@@ -1003,6 +1013,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1968** — PGR Sokole I daje pracę z mieszkaniem. [46](https://bibliotekacyfrowa.eu/Content/68622/mPDF/73377-0001.pdf#page=6)
 
 **1970** — W opisie gminy 382 mieszkańców Sokola. [1](https://czarne.pl/solectwo-sokole.html)
+
+**1970** — Sokole i Kijno mają razem 1239 hektarów ziemi ornej, z tego 168 u rolników indywidualnych. [261](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 **1971** — Prasa odnotowuje zakończenie remontu szkoły. [47](https://bibliotekacyfrowa.eu/Content/71093/PDF/77322-0002.pdf#page=3)
 
@@ -2042,6 +2054,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 258. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) · PL  
    Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511. Valkenwelt, 19 łanów. — Odczyt ze skanu · XII 2026
+
+259. [Georg Schwengel, Ad historiam ecclesiasticam Pomeraniae apparatus pauper](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) · PL  
+   Wyd. Toruń 1912–1915, po łacinie. S. 468–469: filie Czarnego w 1749 roku. S. 471–478: dekret arcybiskupa Krzysztofa Szembeka dla archidiakonatu kamieńskiego. — Odczyt ze skanu · XII 2026
+
+260. [Skorowidz polsko-niemiecki i niemiecko-polski miejscowości województwa pomorskiego i w. m. Gdańska](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
+   Zakład Kartograficzny Dowództwa Okręgu Generalnego, Poznań 1920, s. 109. Przy Falkenwalde rubryka z polską nazwą jest pusta. — Odczyt ze skanu · XII 2026
+
+261. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+   Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. Sokole i Kijno podano razem. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
