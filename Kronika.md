@@ -86,7 +86,7 @@ Następnym starostą był Michał Konarski. Dostał starostwo na całe życie za
 
 W 1565 roku sołtysi mieli wozić miód do Gdańska. Karczmarzowi przydzielono do uprawy trzy morgi ziemi z folwarku. W opisie lustracji pojawia się piętnaście gospodarstw gburskich. Gbur był gospodarzem rolnym. Liczba gospodarzy nie mówi, ile osób siadało w ich domach do stołu. [1](https://czarne.pl/solectwo-sokole.html)
 
-Niemiecki historyk Ernst Bahr odtworzył z tej samej lustracji skład starostwa hamersztyńskiego. Oprócz miasta należały do niego Sokole, Nadziejewo, Domisław i opuszczona Dembienitz. [116](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up)
+Niemiecki historyk Ernst Bahr odtworzył z tej samej lustracji skład starostwa hamersztyńskiego. Oprócz miasta należały do niego Sokole, [Nadziejewo](https://adamzorib.github.io/nadziejewo/), [Domisław](https://adamzorib.github.io/domislaw/) i opuszczona Dembienitz. [116](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up)
 
 ### Rachunek, który można powtórzyć
 
@@ -150,7 +150,7 @@ W 1578 roku Sokole wymieniano jeszcze wśród parafii katolickiego dekanatu w Ch
 
 Kościół w Sokolu był kiedyś parafią także dla miasta. Dlatego Czarne płaciło mu od dawna 3 złote i cztery funty wosku. Z wosku robiono świece. Kościół miał też dwie morgi roli i dwie łąki, a proboszcz cztery włóki. Od każdej włóki we wsi należały mu się dwa korce żyta. [6](https://wikisource.org/wiki/S%C5%82ownik_geograficzny_Kr%C3%B3lestwa_Polskiego/Falkenwalde)
 
-W 1749 roku proboszcz Czarnego miał pod opieką pięć kościołów: miejski i cztery wiejskie, w Sokolu, Nadziejewie, Domisławiu i Łoży. Radził sobie sam. Arcybiskup Krzysztof Szembek objechał te strony i kazał mu w dwa miesiące znaleźć wikarego. Do filii mieli księża jeździć także w zwykłe dni, a nie tylko w niedziele według kolejki. Dekret i listę filii zapisał kartuz Georg Schwengel, który zbierał wiadomości o kościołach Pomorza. [259](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) Czy wikary przyjechał, nie wiemy.
+W 1749 roku proboszcz Czarnego miał pod opieką pięć kościołów: miejski i cztery wiejskie, w Sokolu, Nadziejewie, Domisławiu i [Łoży](https://adamzorib.github.io/loza/). Radził sobie sam. Arcybiskup Krzysztof Szembek objechał te strony i kazał mu w dwa miesiące znaleźć wikarego. Do filii mieli księża jeździć także w zwykłe dni, a nie tylko w niedziele według kolejki. Dekret i listę filii zapisał kartuz Georg Schwengel, który zbierał wiadomości o kościołach Pomorza. [259](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) Czy wikary przyjechał, nie wiemy.
 
 Max Toeppen wymienił w 1858 roku Sokole wśród czterech dawnych filii katolickiej parafii w Czarnem. Pozostałe to Nadziejewo, Domisław i Łoża. Dodał, że w wykazie z 1854 roku zostało z nich tylko Nadziejewo. [117](https://archive.org/details/bub_gb_rNvgBI0ualUC/page/n381/mode/1up)
 
@@ -200,7 +200,7 @@ Co się stało z dobrami po Unruhu? Najpóźniej na początku 1828 roku miały 
 
 W lutym 1833 roku sąd w Kwidzynie wystawił dobra Hammerstein na licytację jako część majątku zadłużonego landrata Gerdesa. Gerdes był więc ich właścicielem, zanim przejęło je towarzystwo kredytowe. Wyceniono je na 34 517 talarów, a termin wyznaczono na 12 czerwca. Kiedy Gerdes je kupił i od kogo, nie wiemy. [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
-Gerdes najpewniej już wtedy nie żył. Rzeczy po zmarłym landracie Gerdesie licytowano już jesienią 1823 roku. [179](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) Dwa lata później kurator szukał dzierżawcy dla Łoży i Wyczech z majątku po nim. [180](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) Tytuł i nazwisko są te same, chodzi więc najpewniej o jednego człowieka. Jeśli tak, dobra Hammerstein licytowano co najmniej dziewięć lat po jego śmierci.
+Gerdes najpewniej już wtedy nie żył. Rzeczy po zmarłym landracie Gerdesie licytowano już jesienią 1823 roku. [179](https://www.digitale-sammlungen.de/de/view/bsb10014897?page=341) Dwa lata później kurator szukał dzierżawcy dla Łoży i [Wyczech](https://adamzorib.github.io/wyczechy/) z majątku po nim. [180](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=265) Tytuł i nazwisko są te same, chodzi więc najpewniej o jednego człowieka. Jeśli tak, dobra Hammerstein licytowano co najmniej dziewięć lat po jego śmierci.
 
 W lipcu 1834 roku dobra miał już w rękach Landschaft, czyli ziemskie towarzystwo kredytowe Prus Zachodnich. Jego dyrekcja w Bydgoszczy ogłosiła, że dobra Hammerstein przysądzono jej i że chce je sprzedać dalej. Najpewniej przejęła je za niespłacony dług. Dłużnikiem był najpewniej Gerdes. [124](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) [173](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184)
 
@@ -468,13 +468,13 @@ W książce telefonicznej z 1942 roku Falkenwalde ma siedem numerów w sieci 
 
 W latach 1939–1942 w Sokolu pracowała grupa jeńców ze Stalagu II B Hammerstein w Czarnem. Gmina wspomina o komandzie pracy i późniejszej pracy przymusowej. W opisie brakuje nazwisk, narodowości i numeru komanda. Bez kart osobowych nie da się przypisać poszczególnych osób do konkretnych gospodarstw. [1](https://czarne.pl/solectwo-sokole.html) [38](https://czarne.pl/obozy-jenieckie-w-czarnem.html) Zobacz też, [gdzie jeszcze pracowali jeńcy](https://adamzorib.github.io/czarne/jency.html).
 
-Kiedy front doszedł do wsi? W lutym 1970 roku „Głos Słupski” wydrukował kalendarz zajęcia miejscowości w 1945 roku. Pod datą 25 lutego jest w nim Sokole w powiecie człuchowskim. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Takie miejscowości były jednak w powiecie dwie. Drugie Sokole leży koło Polnicy, na północ od Człuchowa. Tego samego dnia zajęto też Domisław i Krzemieniewo, czyli sąsiadów naszej wsi. To przemawia za nią, ale pewności nie daje.
+Kiedy front doszedł do wsi? W lutym 1970 roku „Głos Słupski” wydrukował kalendarz zajęcia miejscowości w 1945 roku. Pod datą 25 lutego jest w nim Sokole w powiecie człuchowskim. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Takie miejscowości były jednak w powiecie dwie. Drugie Sokole leży koło Polnicy, na północ od Człuchowa. Tego samego dnia zajęto też Domisław i [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/), czyli sąsiadów naszej wsi. To przemawia za nią, ale pewności nie daje.
 
 ### Ślady niemieckich mieszkańców
 
 W wykazie zespołu Ost-Dok 3 pod pozycją 22 dla powiatu Schlochau odnotowano jedną listę mieszkańców Falkenwalde. W kolumnie planów miejscowości nie ma wpisu. Dostępny wykaz informuje o istnieniu listy. Nie zawiera jej treści. [39](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
 
-W niemieckiej księdze gości dawnego powiatu 30 maja 2006 roku ktoś podpisany nazwiskiem Buchholz pytał o rodziców Karla Dumkego, urodzonego według tego wpisu w listopadzie 1885 roku w Falkenwalde. W jednym zdaniu pojawia się też Barkenfelde, dzisiejsze Barkowo. Wpis jest początkiem poszukiwań. Nie rozstrzyga, czy rodzina mieszkała w Sokolu jeszcze w 1945 roku. [40](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
+W niemieckiej księdze gości dawnego powiatu 30 maja 2006 roku ktoś podpisany nazwiskiem Buchholz pytał o rodziców Karla Dumkego, urodzonego według tego wpisu w listopadzie 1885 roku w Falkenwalde. W jednym zdaniu pojawia się też Barkenfelde, dzisiejsze [Barkowo](https://adamzorib.github.io/barkowo/). Wpis jest początkiem poszukiwań. Nie rozstrzyga, czy rodzina mieszkała w Sokolu jeszcze w 1945 roku. [40](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
 ### Nowi sąsiedzi
 
@@ -1271,7 +1271,7 @@ Przy skraju lasu nazwa jest przełamana na dwie linie. W 1948 roku wykazano tut
 
 Rozciągnięta wzdłuż drogi wieś. W 1954 roku tu wyznaczono siedzibę rady gromadzkiej również dla Sokola. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [45](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Kijno](https://adamzorib.github.io/kijno/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Łoża](https://adamzorib.github.io/loza/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Breńsk](https://adamzorib.github.io/brensk/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Droga wokół stawu
 
