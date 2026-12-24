@@ -624,6 +624,10 @@ Ziemia była średnia. Klasę III miało 217 hektarów, z tego 56 uprawiali roln
 
 Spis dróg zakładowych według stanu z końca 1966 roku zna dwa gospodarstwa z Sokolem w nazwie. Sokole I samo utrzymywało swój dojazd. Droga do Sokola III należała do PGR Domisław. Pięć lat później spis wymienia PGR Sokole z dojazdem od drogi Czarne–Domisław. Jest tam też osobna droga do Sokola utrzymywana przez spółdzielnię ogrodniczo-pszczelarską ze Szczecinka. Co spółdzielnia tu prowadziła, nie wiemy. [138](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) [139](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118426/page/n35/mode/1up)
 
+Na mapie ze stanem na 1986 rok podwórze PGR leży na południe od stawu, w środku wsi. W skrócie dopisano, że była to hodowla. [267](https://www.geoportal.gov.pl/pl/dane/mapy/) [Dziś są tam domy i ogródki](https://adamzorib.github.io/czarne/rok-1986.html#sokole).
+
+Geolodzy spisali później kilka studni PGR w Sokolu. Ta z 1965 roku ma 52 metry, a ta z 1974 roku 58. Woda stoi w nich około 30 metrów pod ziemią. W 1998 roku wywiercono osobną studnię dla wsi. [268](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf)
+
 Na 7 października 1969 roku zapowiedziano ośmiogodzinną przerwę w prądzie, bo podłączano nową stację transformatorową. W ogłoszeniu osobno wymieniono Sokole Wieś i osobno PGR Sokole I. [225](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
 
 ### Dzieci porządkują wieś
@@ -1019,6 +1023,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 I 1960** — Urząd stanu cywilnego dla gromady w Czarnem. [188](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up)
 
 **23 XI 1965** — Młodzież z PGR pyta w gazecie, jak zdobyć zgodę na potańcówki po dwudziestej drugiej. [223](https://bibliotekacyfrowa.eu/Content/66045/PDF/72198.pdf#page=4)
+
+**1965** — Studnia PGR na 52 metry. [268](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf)
 
 **31 XII 1966** — PGR Sokole I i Sokole III w spisie dróg zakładowych. [138](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
 
@@ -2094,6 +2100,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 266. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
+
+267. [Mapa topograficzna 1∶10 000, układ 1965, arkusz Czarne Południowe](https://www.geoportal.gov.pl/pl/dane/mapy/) · PL  
+   Główny Urząd Geodezji i Kartografii, stan na 1986 rok według skorowidza map. Oglądana w usłudze przeglądania Geoportalu. — Odczyt ze skanu · XII 2026
+
+268. [Wojciech Prussak, Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Okonek (0199)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf) · PL  
+   Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a i A. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
