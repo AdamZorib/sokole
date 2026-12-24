@@ -910,6 +910,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1857** — Nauczyciel Orthmann na liście uprawnionych do przygotowywania kandydatów do seminarium. [129](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
 
+**1 X 1874** — Urodzenia, śluby i zgony z Sokola zapisuje odtąd burmistrz Czarnego jako urzędnik stanu cywilnego. [262](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405)
+
 **IX 1877** — Wieś na stałe włączona do parafii ewangelickiej w Czarnem. [93](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
 
 **IV 1885** — Pożar niszczy gospodarstwo Retzlaffa. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331254/page/n1/mode/1up)
@@ -1204,6 +1206,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 ### Gdzie szukać śladów rodziny?
 
 W katalogach zacznij od *Falkenwalde, Kreis Schlochau*. Sprawdź też *Falckenwalde* i *Valkenwalde*. Nazwa Hammerstein prowadzi do Czarnego, a Krummensee do okręgu w Krzemieniewie. Według spisu z 1910 roku obie parafie i urząd stanu cywilnego mieściły się w Czarnem. [3](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [37](https://www.territorial.de/pommern/schlocha/gem1945.htm)
+
+Tak było od samego początku, od 1 października 1874 roku. Sokole i osobno Mokrzenicę przydzielono do okręgu Hammerstein. Na razie połączono go z urzędem miejskim, więc akta spisywał burmistrz Czarnego. Drukarz zapisał przy Sokolu „Pustkowie”, czyli samotną osadę. To pomyłka. Jedenaście lat później w gminie mieszkały 364 osoby. [262](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405)
 
 Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Sierpowo, do której należało Sokole, miał zapisywać urząd stanu cywilnego w Czarnem. Księgi miały być wspólne dla miasta i dwóch gromad, Wyczechy i Sierpowo, bez podziału na gromady. [188](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Kto szuka dawnych właścicieli ziemi, może też zapytać o ewidencję gruntów. W sierpniu 1969 roku ogłoszono, że założono ją dla gromady Sierpowo. [190](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
@@ -2063,6 +2067,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 261. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
    Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. Sokole i Kijno podano razem. — Odczyt ze skanu · XII 2026
+
+262. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405) · DE  
+   Dodatek nadzwyczajny z 1 X 1874 do nr 39. S. 5, nr 35, Hammerstein. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
