@@ -468,7 +468,7 @@ W książce telefonicznej z 1942 roku Falkenwalde ma siedem numerów w sieci 
 
 W latach 1939–1942 w Sokolu pracowała grupa jeńców ze Stalagu II B Hammerstein w Czarnem. Gmina wspomina o komandzie pracy i późniejszej pracy przymusowej. W opisie brakuje nazwisk, narodowości i numeru komanda. Bez kart osobowych nie da się przypisać poszczególnych osób do konkretnych gospodarstw. [1](https://czarne.pl/solectwo-sokole.html) [38](https://czarne.pl/obozy-jenieckie-w-czarnem.html) Zobacz też, [gdzie jeszcze pracowali jeńcy](https://adamzorib.github.io/czarne/jency.html).
 
-Kiedy front doszedł do wsi? W lutym 1970 roku „Głos Słupski” wydrukował kalendarz zajęcia miejscowości w 1945 roku. Pod datą 25 lutego jest w nim Sokole w powiecie człuchowskim. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Takie miejscowości były jednak w powiecie dwie. Drugie Sokole leży koło Polnicy, na północ od Człuchowa. Tego samego dnia zajęto też Domisław i [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/), czyli sąsiadów naszej wsi. To przemawia za nią, ale pewności nie daje.
+Kiedy front doszedł do wsi? W lutym 1970 roku „Głos Słupski” wydrukował kalendarz zajęcia miejscowości w 1945 roku. Pod datą 25 lutego jest w nim Sokole w powiecie człuchowskim. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Takie miejscowości były jednak w powiecie dwie. Drugie Sokole leży koło [Polnicy](https://adamzorib.github.io/polnica/), na północ od Człuchowa. Tego samego dnia zajęto też Domisław i [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/), czyli sąsiadów naszej wsi. To przemawia za nią, ale pewności nie daje.
 
 ### Ślady niemieckich mieszkańców
 
