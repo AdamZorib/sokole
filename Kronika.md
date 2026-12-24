@@ -42,6 +42,8 @@ Tak samo zapisano to 131 lat później. Czarne straciło stary przywilej w czas
 
 W Sokolu był też folwark samego zakonu. Historyk Karl Kasiske wymienia cztery takie gospodarstwa w komturii człuchowskiej i dodaje, że tutejsze działało przez pewien czas. Max Töppen, który wcześniej czytał rachunki zakonu, był ostrożniejszy. Znalazł tu w 1377 i 1382 roku duże zapasy zboża, takie jak później w Czarnem, ale żadnego śladu inwentarza. [210](https://www.digitale-sammlungen.de/de/view/bsb11039364?page=473) Może był to więc przede wszystkim spichlerz. Potem przyszła wojna. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię. W Sokolu z 49 włók pustką leżały 42. Przywilej z 1363 roku mówił o 61 włókach czynszowych. Skąd ta różnica, nie wiemy. [132](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+Kasiske uważał, że Sokole było na początku ośrodkiem całej grupy wsi. Zakon zaczął od okolic Człuchowa i Chojnic. Na ziemię dzisiejszej gminy Czarne przeszedł mniej więcej w połowie XIV wieku i właśnie tutaj urządził swój dwór. Hammerstein, czyli Czarne, obsadził dopiero w latach osiemdziesiątych. [265](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) O tym, kto rządził tu wcześniej, opowiada strona [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
+
 Geograf Walther Maas przypuszczał, że wieś potem całkiem opustoszała i że założono ją drugi raz w XVI wieku. W spisie z 1564 roku był tu folwark i piętnastu chłopów na 30 włókach. W 1772 roku zostało pięciu chłopów na dziewięciu włókach. [203](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=86) [204](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383)
 
 W czasie wojny trzynastoletniej Kazimierz Jagiellończyk był winien 12 000 węgierskich florenów Włodkowi z Danaborza, który trzymał dla niego zamek w Człuchowie. 19 lipca 1460 roku zapisał mu za ten dług Człuchów, Chojnice, Debrzno, Czarne, Biały Bór i prawie czterdzieści wsi. Na liście jest *Walgwolt*, najpewniej Falkenwalde, czyli Sokole. Następna nazwa, *Hawszweth*, to najpewniej Nadziejewo. Samo Czarne było wtedy w rękach przeciwnika. Król obiecał oddać je Włodkowi, gdy tylko je odzyska. Kto w tym roku naprawdę rządził w Sokolu, dokument nie mówi. [222](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
@@ -2084,6 +2086,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 264. [„Głos Pomorza”, o rolnikach indywidualnych w gminie Czarne](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3342) · PL  
    18 III 1985, s. 8. Wyniki skupu za poprzedni rok. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+265. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
