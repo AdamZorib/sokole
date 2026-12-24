@@ -460,6 +460,8 @@ W książce telefonicznej z 1942 roku Falkenwalde ma siedem numerów w sieci 
 
 W latach 1939–1942 w Sokolu pracowała grupa jeńców ze Stalagu II B Hammerstein w Czarnem. Gmina wspomina o komandzie pracy i późniejszej pracy przymusowej. W opisie brakuje nazwisk, narodowości i numeru komanda. Bez kart osobowych nie da się przypisać poszczególnych osób do konkretnych gospodarstw. [1](https://czarne.pl/solectwo-sokole.html) [38](https://czarne.pl/obozy-jenieckie-w-czarnem.html)
 
+Kiedy front doszedł do wsi? W lutym 1970 roku „Głos Słupski” wydrukował kalendarz zajęcia miejscowości w 1945 roku. Pod datą 25 lutego jest w nim Sokole w powiecie człuchowskim. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Takie miejscowości były jednak w powiecie dwie. Drugie Sokole leży koło Polnicy, na północ od Człuchowa. Tego samego dnia zajęto też Domisław i Krzemieniewo, czyli sąsiadów naszej wsi. To przemawia za nią, ale pewności nie daje.
+
 ### Ślady niemieckich mieszkańców
 
 W wykazie zespołu Ost-Dok 3 pod pozycją 22 dla powiatu Schlochau odnotowano jedną listę mieszkańców Falkenwalde. W kolumnie planów miejscowości nie ma wpisu. Dostępny wykaz informuje o istnieniu listy. Nie zawiera jej treści. [39](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
@@ -649,6 +651,8 @@ W maju 1987 roku miejscowe koło Związku Młodzieży Wiejskiej szykowało letn
 ### Kto przejmie gospodarstwo?
 
 W grudniu 1987 roku gazeta wydrukowała reportaż z Sokola. Waldemar Ćwiek pytał, kto przejmie gospodarstwa. Większość gospodarzy była młoda i tylko trzech zbliżało się do wieku, w którym trzeba myśleć o następcy. Najmłodszy, Zenon Ogrodnik, przejął gospodarstwo od dziadków, a przedtem pracował jako agronom. Najlepsze krowy dawały po pięć tysięcy litrów mleka. Trudno było za to dokupić ziemię. Państwo sprzedawało hektar za 170 tysięcy złotych, prywatni właściciele chcieli 200 tysięcy i więcej, a mało kto w ogóle sprzedawał. [234](https://bibliotekacyfrowa.eu/Content/3844/Image001.pdf#page=6)
+
+Trzy lata wcześniej Ogrodnik był już w gazecie. W 1984 roku należał do trzech rolników, którzy odstawili najwięcej mleka w gminie. Pierwszy był gospodarz z Czarnego, z wynikiem ponad 32 tysięcy litrów. [264](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3342)
 
 Świetlica była kiedyś w ruinie. Mieszkańcy wykończyli ją sami, a dyrektor ośrodka kultury stał z nimi na drabinie i malował. Ośrodek obiecał pożyczyć pianino i przysyłać w środy instruktora. Barbara Mastalerz, przewodnicząca koła gospodyń, dbała o Dzień Dziecka i Dzień Kobiet, a Maria Grabowska przygotowywała z dziećmi występy. [234](https://bibliotekacyfrowa.eu/Content/3844/Image001.pdf#page=6)
 
@@ -979,6 +983,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1939–1942** — Jeńcy ze Stalagu II B skierowani do pracy. [1](https://czarne.pl/solectwo-sokole.html)
 
 **1942** — Siedem telefonów we wsi, jeden w mleczarni. [105](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
+
+**25 II 1945** — Zajęcie Sokola według kalendarza z „Głosu Słupskiego”. Nie wiadomo, czy chodzi o tę wieś, czy o Sokole koło Polnicy. [263](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **10 VII 1946** — Klementyna Dominas przyjeżdża do Czarnego. Wkrótce wybiera Sokolą Dąbrowę. [68](https://bibliotekacyfrowa.eu/Content/80/PDF/Gryf%201988%2003%200001.pdf#page=26)
 
@@ -2070,6 +2076,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 262. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405) · DE  
    Dodatek nadzwyczajny z 1 X 1874 do nr 39. S. 5, nr 35, Hammerstein. — Odczyt ze skanu · XII 2026
+
+263. [„Głos Słupski”, kalendarz zajęcia miejscowości w 1945 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   24 II 1970, nr 55, s. 5. Ułożony na podstawie książek Bolesława Dolaty i Edmunda Kosiarza. „Sokole (Cz)” pod datą 25 lutego. Skrót oznacza powiat człuchowski, w którym są dwa Sokola. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+264. [„Głos Pomorza”, o rolnikach indywidualnych w gminie Czarne](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3342) · PL  
+   18 III 1985, s. 8. Wyniki skupu za poprzedni rok. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
