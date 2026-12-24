@@ -238,6 +238,8 @@ Urzędnicy w Kwidzynie oceniali wtedy, którym okolicom można ufać. Klucz ham
 
 W drugiej połowie XIX wieku można było odpowiedzieć dwiema liczbami. Informator z 1868 roku podaje 78 budynków, a wśród nich 32 mieszkalne, i 271 mieszkańców. W tej samej tabeli widać, że Sokole stanowiło osobny obwód szkolny. Obie strony łączy numer 72. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
+Domy z tych wykazów można zobaczyć na mapie sztabowej, do której teren mierzono w 1874 roku. Stoją ciasno wokół stawu i przy krótkiej ulicy na południowy wschód. Poniżej jest drugi, mniejszy zbiornik. Kościoła nie ma. Cmentarz leży w rozwidleniu dróg na zachodzie, a za szosą do Domisławia stoi samotne gospodarstwo. [269](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#sokole).
+
 ![Początek wiersza 72](assets/jacob212.jpg)
 
 E. Jacobson, s. 130. Po nazwie Falkenwalde określenie Dorf, czyli wieś. Dalej urząd i parafie. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
@@ -923,6 +925,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1857** — Nauczyciel Orthmann na liście uprawnionych do przygotowywania kandydatów do seminarium. [129](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
 
 **1 X 1874** — Urodzenia, śluby i zgony z Sokola zapisuje odtąd burmistrz Czarnego jako urzędnik stanu cywilnego. [262](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405)
+
+**1874** — Wieś bez kościoła i cmentarz na zachodzie na mapie sztabowej. [269](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
 
 **IX 1877** — Wieś na stałe włączona do parafii ewangelickiej w Czarnem. [93](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
 
@@ -2106,6 +2110,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 268. [Wojciech Prussak, Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Okonek (0199)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf) · PL  
    Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a i A. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
+
+269. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
+   Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
