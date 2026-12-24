@@ -236,7 +236,7 @@ Urzędnicy w Kwidzynie oceniali wtedy, którym okolicom można ufać. Klucz ham
 
 ## 1868–1939 · Ile domów było w Sokolu?
 
-W drugiej połowie XIX wieku można było odpowiedzieć dwiema liczbami. Informator z 1868 roku podaje 78 budynków, a wśród nich 32 mieszkalne, i 271 mieszkańców. W tej samej tabeli widać, że Sokole stanowiło osobny obwód szkolny. Obie strony łączy numer 72. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
+W drugiej połowie XIX wieku można było odpowiedzieć dwiema liczbami. Informator z 1868 roku podaje 78 budynków, a wśród nich 32 mieszkalne, i 271 mieszkańców. W tej samej tabeli widać, że Sokole stanowiło osobny obwód szkolny. Obie strony łączy numer 72. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) W 1871 roku spis podał we wsi 275 osób w 34 domach. [271](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 Domy z tych wykazów można zobaczyć na mapie sztabowej, do której teren mierzono w 1874 roku. Stoją ciasno wokół stawu i przy krótkiej ulicy na południowy wschód. Poniżej jest drugi, mniejszy zbiornik. Kościoła nie ma. Cmentarz leży w rozwidleniu dróg na zachodzie, a za szosą do Domisławia stoi samotne gospodarstwo. [269](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#sokole).
 
@@ -1122,7 +1122,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1821 | 200 | Rok wydania słownika. Wieś, liczba być może przybliżona. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up) |
 | 1845 | 279 | Rok wydania leksykonu Huhna. Wieś, 35 domów. [123](https://archive.org/details/11121973bsb/page/n242/mode/1up) |
 | 1858 | 322 | Rok wydania księgi adresowej. Wieś bez folwarku Mokernitz. [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
-| 1868 | 271 | Rok wydania informatora. Wieś, 32 budynki mieszkalne. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
+| przed 1867 | 271 | Wieś bez Kijna, 32 budynki mieszkalne. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
+| 1867 | 332 | Cała gmina, najpewniej razem z Kijnem. [271](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 337 | 38 domów. We wsi 275 osób, w Kijnie 62. [271](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 364 | Spis 1 grudnia, 42 budynki mieszkalne, 1934 ha. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 398 | Spis 1 grudnia. 393 ewangelików, czworo katolików, jedna osoba wyznania mojżeszowego. [220](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
 | 1895 | 425 | Spis 2 grudnia, razem z Kijnem (77) i Mokrzenicą (56). [257](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
@@ -2118,6 +2120,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 270. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/landeck) · DE  
    Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Falkenwalde: obszar gminy z Kijnem i Mokrzenicą, większe gospodarstwa. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
+
+271. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 27 „Falkenwalde”: 337 osób, 38 domów, w tym Marienhof 62 osoby w 4 domach; w 1867 roku 332 osoby. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
