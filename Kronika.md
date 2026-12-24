@@ -1231,6 +1231,8 @@ Przydałoby się zdjęcie mleczarni od strony stawu, klasy z nauczycielem, dzie
 
 ## Mapa okolicy
 
+[Mapa i dzisiejsze zdjęcie lotnicze w jednym kadrze, z suwakiem →](https://adamzorib.github.io/czarne/wtedy-i-dzis.html#sokole)
+
 Dotknij punktu na mapie, aby poznać jego związek z historią Sokola. Możesz przełączać polskie i niemieckie podpisy.
 
 ### Sokole (Falkenwalde)
