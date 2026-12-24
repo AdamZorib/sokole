@@ -450,6 +450,8 @@ Lista strat z 14 maja 1919 r., s. 30214. Heller urodził się w Falkenwalde 7 
 
 W zestawieniu dla 1933 roku widnieje 419 mieszkańców, a dla 1939 roku 376. Przed końcem wojny gmina Falkenwalde należała do okręgu urzędowego Krummensee, czyli Krzemieniewo. Siedzibą sądu było Czarne. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [37](https://www.territorial.de/pommern/schlocha/gem1945.htm)
 
+Razem z Kijnem i Mokrzenicą gmina miała przed wojną 1941 hektarów i 85 gospodarstw domowych. Dziesięć gospodarstw rolnych liczyło od dwudziestu do stu hektarów, a pięć ponad sto. Tak podaje książka dawnych mieszkańców powiatu, wydana w Kilonii w 1976 roku. [270](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/landeck)
+
 ### Z trzech telefonów zrobiło się siedem
 
 W październiku 1914 roku były tu trzy telefony. Pod numerem 36 zgłaszała się mleczarnia parowa. Numer 158 miał C. Henneske, który żył z kapitału, a numer 22 Schütz, właściciel gospodarstwa poza wsią. Czwarty aparat, pod numerem 29, był w Mokrzenicy, u właściciela majątku Zühlsdorffa. [113](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
@@ -2113,6 +2115,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 269. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
    Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
+
+270. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/landeck) · DE  
+   Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Falkenwalde: obszar gminy z Kijnem i Mokrzenicą, większe gospodarstwa. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
 
 ## O opracowaniu
 
