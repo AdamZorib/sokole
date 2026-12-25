@@ -210,7 +210,7 @@ Wyniku nie znamy. Latem 1841 roku właścicielem dóbr był już Livonius. Tak p
 
 Mieszkał tu też August Lenz, zapisany jako właściciel dóbr. W 1840 roku wybrano go na rozjemcę dla wiejskiej części parafii w Czarnem. Rozjemca godził ludzi w drobnych sporach, zanim poszli do sądu. Co dokładnie do Lenza należało, nie wiemy. [201](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=54)
 
-Podział wspólnych gruntów był w Falkenwalde w toku już wcześniej. 26 września 1838 roku rejencja w Kwidzynie wymieniła wieś wśród piętnastu miejscowości, w których znoszono wspólne użytkowanie ziemi. Sprawę prowadził komisarz Märtins z Człuchowa. Kto miał jeszcze jakieś prawa, a nie był wezwany, mógł się zgłosić do 12 grudnia. O jakie grunty chodziło i kiedy podział zakończono, z ogłoszenia nie wynika. [143](https://archive.org/details/pbc.gda.pl.Nr_040_1_73764/page/n3/mode/1up)
+Podział wspólnych gruntów był w Falkenwalde w toku już wcześniej. 26 września 1838 roku rejencja w Kwidzynie wymieniła wieś wśród piętnastu miejscowości, w których znoszono wspólne użytkowanie ziemi. Sprawę prowadził komisarz Märtins z [Człuchowa](https://adamzorib.github.io/czluchow/). Kto miał jeszcze jakieś prawa, a nie był wezwany, mógł się zgłosić do 12 grudnia. O jakie grunty chodziło i kiedy podział zakończono, z ogłoszenia nie wynika. [143](https://archive.org/details/pbc.gda.pl.Nr_040_1_73764/page/n3/mode/1up)
 
 W 1839 roku handlował stąd bydłem Ernst Domke. Znamy go tylko dlatego, że zgubił pozwolenie na handel, wydane w lutym. Urząd w Kwidzynie wystawił mu nowe, a w dzienniku kazał zatrzymać każdego, kto posłuży się starym. [209](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=301)
 
