@@ -410,7 +410,9 @@ Znak na mapie nie podaje nazwiska mleczarza, ale podaje je pismo branżowe. Najp
 
 We wrześniu 1915 roku to samo pismo wymieniło Hugona Kuntza, właściciela mleczarni, wśród odznaczonych Krzyżem Żelaznym. Służył jako zastępca oficera. [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up)
 
-Kuntz wrócił z wojny do mleczarstwa. W 1919 roku zakład nazywał się już mleczarnią i serowarnią serów miękkich. Szukał samodzielnego fachowca od sera harceńskiego i obiecywał wysoką płacę. [101](https://archive.org/details/molkereizeitung332unse/page/n58/mode/1up) W sierpniu 1921 roku miał co tydzień do sprzedania kilka cetnarów pełnotłustego sera limburskiego. Skrzynie musiał przysłać kupujący. W grudniu szukał pomocnika do każdej pracy. Kandydat miał też zajmować się koniem, a najlepiej, żeby znał się na wyrobie sera harceńskiego. [106](https://archive.org/details/molkereizeitung352unse/page/n313/mode/1up) [107](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up)
+27 czerwca 1916 roku Hugo Kuntz zgłosił w sądzie w Czarnem wzór nalepki na opakowania serów ze swojej mleczarni. Przez trzy lata nikt inny nie mógł jej używać. Sąd dał temu wzorowi numer pierwszy w swoim rejestrze. [285](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B3YZK2LKB3UQZRBGKX2MTNSVTRCNLBUI?issuepage=23)
+
+Kuntz wrócił z wojny do mleczarstwa. W 1919 roku zakład nazywał się już mleczarnią i serowarnią serów miękkich. Szukał samodzielnego fachowca od sera harceńskiego i obiecywał wysoką płacę. [101](https://archive.org/details/molkereizeitung332unse/page/n58/mode/1up) W sierpniu 1921 roku miał co tydzień do sprzedania kilka cetnarów pełnotłustego sera limburskiego. Skrzynie musiał przysłać kupujący. W grudniu szukał pomocnika do każdej pracy. Kandydat miał też zajmować się koniem, a najlepiej, żeby znał się na wyrobie sera harceńskiego. [106](https://archive.org/details/molkereizeitung352unse/page/n313/mode/1up) [107](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up)
 
 W marcu 1923 roku mleczarnia sprzedawała wyposażenie do sera harceńskiego. W ogłoszeniu wymieniła maszynę „Lübbers Automat”, około 600 ram do układania serów i 27 wózków. Pod spodem dodała samochód: sześcioosobowego opla z 1912 roku, ze skórzanymi siedzeniami, po pełnym remoncie. Chętni do korespondencji mieli dołączyć znaczek na odpowiedź. Czy auto znalazło kupca, nie wiemy. [108](https://archive.org/details/molkereizeitung371unse/page/n394/mode/1up) Na przełomie 1923 i 1924 roku mleczarnia znów pozbywała się urządzeń do sera harceńskiego. [89](https://archive.org/details/molkereizeitung372unse/page/n731/mode/1up)
 
@@ -423,6 +425,8 @@ W styczniu 1926 roku pismo wymieniło firmę „Molkerei und Weichkäserei Hugo
 Wiosną 1927 roku można się tu było uczyć wyrobu miękkich serów algowskich. [102](https://archive.org/details/molkereizeitung411unse/page/n953/mode/1up)
 
 Kupców trzeba było jednak szukać. Na początku 1928 roku mleczarnia szukała wypłacalnego stałego odbiorcy na dwudziestoprocentowy romadur. W tym samym numerze pytała o używany wóz do sprzedaży mleka, na 300 do 500 litrów. Jeszcze w styczniu proponowała też ser limburski, prosto ze stołu do solenia. [111](https://archive.org/details/molkereizeitung421unse/page/n19/mode/1up) [112](https://archive.org/details/molkereizeitung421unse/page/n71/mode/1up)
+
+W sierpniu 1925 roku Kuntz zastrzegł drugą nalepkę, a 28 sierpnia 1928 roku nową, w czterech odmianach. W rejestrze sądu w Czarnem miały numery dwa i trzy. [286](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LL4NMCCXJW6L6325BSN3TDWGKNDVTEGY?issuepage=19) [287](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPEMWOONNYECUF3M3XJV7X7RB27XMGIV?issuepage=12) Jak wyglądały, nie wiemy. Gazeta ich nie wydrukowała.
 
 W styczniu 1929 roku pracy szukał tutejszy maślarz, a latem mleczarnia szukała maślarza, który potrafi zrobić masło najlepszej jakości. [90](https://archive.org/details/molkereizeitung431unse/page/n61/mode/1up) [103](https://archive.org/details/molkereizeitung432unse/page/n125/mode/1up)
 
@@ -1015,6 +1019,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1915** — Prasa donosi o Krzyżu Żelaznym dla Kuntza. [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up)
 
 **1914–1919** — Na listach strat 58 wpisów z Falkenwalde, 11 o poległych i zmarłych. [115](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+**27 VI 1916** — Hugo Kuntz zastrzega w sądzie nalepkę na sery. [285](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B3YZK2LKB3UQZRBGKX2MTNSVTRCNLBUI?issuepage=23)
 
 **X 1920** — Pani Schütz szuka nauczycielki, która uczy łaciny. [278](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MJ75YM4WXAKYZKTQFBEB46WNL5Z6RHQV?issuepage=4)
 
@@ -2204,6 +2210,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 284. [Lehrer Priebe, Bärenwalde in Westpreußen, Kreis Schlochau, 1884](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) · DE  
    „Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder”, z. 11/14, s. 54–57. Napis na trumnie starosty Franza Karla von Weihera. — Za kroniką Bińcza · XII 2026
+
+285. [Deutscher Reichsanzeiger, 4 VII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/B3YZK2LKB3UQZRBGKX2MTNSVTRCNLBUI?issuepage=23) · DE  
+   S. 23: rejestr wzorów sądu w Czarnem, nr 1, etykieta na sery Hugona Kuntza, zgłoszona 27 VI 1916. — Odczyt ze skanu · XII 2026
+
+286. [Deutscher Reichsanzeiger, 8 IX 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LL4NMCCXJW6L6325BSN3TDWGKNDVTEGY?issuepage=19) · DE  
+   S. 19: rejestr wzorów sądu w Czarnem, nr 2, etykieta na sery Hugona Kuntza, zgłoszona 15 VIII 1925. — Odczyt ze skanu · XII 2026
+
+287. [Deutscher Reichsanzeiger, 14 IX 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPEMWOONNYECUF3M3XJV7X7RB27XMGIV?issuepage=12) · DE  
+   S. 12: rejestr wzorów sądu w Czarnem, nr 3, cztery odmiany etykiety Hugona Kuntza, zgłoszone 28 VIII 1928. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
