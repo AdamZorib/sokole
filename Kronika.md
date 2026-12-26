@@ -328,6 +328,8 @@ Na Wielkanoc 1889 roku maturę w gimnazjum w Pile zdał Leo Herzberg. Urodził s
 
 Droga przez wieś miała już bruk, tylko nie wszędzie. Z pieniędzy na rok 1888/89, które prowincja dała powiatowi na drogi, gmina dostała 1167 marek na dokończenie roboty. Chodziło o ostatnie odcinki drogi, która od szosy biegła przez Sokole do drogi z Czarnego do Domisławia. [254](https://bibliotekacyfrowa.eu/Content/84979/91924.pdf#page=2)
 
+W styczniu 1889 roku towarzystwo rolnicze z Człuchowa podzieliło się na dziesięć małych związków. Jeden objął rolników z Sokola, z dzisiejszego [Nadziejewa](https://adamzorib.github.io/nadziejewo/) i z dóbr w Czarnem. Mieli razem kupować ziarno do siewu i sztuczne nawozy. Na czele stanął Viehstaedt z Nadziejewa. [291](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 Jesienią 1889 roku na polu właściciela dóbr Daenickego spłonęła sterta zboża. Nie była ubezpieczona. Podejrzewano podpalenie. Ziemniaki i brukiew obrodziły za to w okolicy tak dobrze, że cetnar kosztował markę albo mniej. [255](https://bibliotekacyfrowa.eu/Content/85159/92129.pdf#page=3) W innym numerze tej samej gazety gospodarz nazywa się Dämicke. To najpewniej rodzina Doemicke z listy kolejowej.
 
 Dämickego wylosowano w listopadzie 1889 roku na ławnika sądu w Czarnem. W następnym roku miał sądzić cztery razy, razem z Dogsem z Nadziejewa. [256](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3)
@@ -973,6 +975,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **17 IX 1887** — Sejmik daje pieniądze na nową studnię, najpewniej przy szkole. [251](https://bibliotekacyfrowa.eu/Content/84211/90181.pdf#page=2)
 
 **VIII 1888** — Upadłość gospodarza Mockernitz. [79](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205208/page/n1/mode/1up)
+
+**I 1889** — Rolnicy z Sokola, Nadziejewa i dóbr w Czarnem łączą się w mały związek. [291](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
 **1889** — Leo Herzberg z Falkenwalde zdaje maturę w Pile. [215](https://archive.org/details/quaestionesdemo00thalgoog/page/n39/mode/2up)
 
@@ -2230,6 +2234,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 290. [„Thorner Zeitung”, nr 97, 26 IV 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599240/page/n1/mode/1up) · DE  
    Obraz 1, wolne posady w szkołach: „Volksschule zu Falkenwalde, Kreis Schlochau”. Zgłoszenia u inspektora Lettaua. — Odczyt ze skanu · XII 2026
+
+291. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. Jeden dla Falkenwalde, Hansfelde i dóbr w Hammersteinie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
