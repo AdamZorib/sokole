@@ -124,7 +124,7 @@ W rejestrze podatkowym z 1682 roku Ernst Bahr znalazł Falkenwalde obok wsi sz
 
 ### Weyherowie na starostwie
 
-W XVIII wieku starostwo hamersztyńskie długo trzymali Weyherowie. W 1714 roku starostą był Franciszek Teodor Weyher. [177](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) W kwietniu 1726 roku zgodę na odstąpienie starostwa dostał Franciszek Weyher, już bez drugiego imienia. [176](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2021/pages/PL_1_4_3-21_0073.htm) Franciszek Weyher był też starostą w 1757, 1758 i 1762 roku. W listopadzie 1762 roku dostał stopień generała lejtnanta wojsk koronnych. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) Czy to wciąż ten sam człowiek, nie wiemy. Po śmierci Weyhera, najpewniej tego ostatniego, 14 grudnia 1764 roku starostwo dostał Kazimierz Raczyński. Na początku 1768 roku król pozwolił mu odstąpić je Aleksandrowi Unruhowi. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [172](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
+W XVIII wieku starostwo hamersztyńskie długo trzymali Weyherowie. W 1714 roku starostą był Franciszek Teodor Weyher. [177](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) W kwietniu 1726 roku zgodę na odstąpienie starostwa dostał Franciszek Weyher, już bez drugiego imienia. [176](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2021/pages/PL_1_4_3-21_0073.htm) Franciszek Weyher był też starostą w 1757, 1758 i 1762 roku. W listopadzie 1762 roku dostał stopień generała lejtnanta wojsk koronnych. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) To już najpewniej jego syn, Franz Karl. Według napisu na trumnie w Bińczu ten starosta i generał lejtnant urodził się 21 grudnia 1719 roku, a zmarł 11 czerwca 1763 roku. W 1726 roku miał więc sześć lat. [284](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) Po śmierci Weyhera, najpewniej tego ostatniego, 14 grudnia 1764 roku starostwo dostał Kazimierz Raczyński. Na początku 1768 roku król pozwolił mu odstąpić je Aleksandrowi Unruhowi. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [172](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
 
 ### Sołectwo dla Więckowskich
 
@@ -173,6 +173,8 @@ Listę zamykają Paul Schultz, Ludwig Utke, Christ. Wentzlaff i Mich. Werner. I
 Johan Ingwer z tej listy to być może sołtys. Według Maasa król potwierdził sołectwo Johannesowi Engwerowi w 1731 i 1766 roku. W rejestrach kancelarii tego nazwiska nie znaleźliśmy. Pod 1731 rokiem są tam Schulzowie, a w 1766 roku nazwiska nie wpisano. [203](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=86)
 
 Ilu ludzi kryło się za tymi nazwiskami? Georg Dabinnus policzył z odpisów katastru, że w Sokolu mieszkały 102 osoby. Wieś miała 15 włók i jednego sołtysa. Inny badacz, Walther Maas, pisał o dziewięciu włókach i pięciu chłopach. Skąd różnica, nie wiemy. W Mokrzenicy, folwarku należącym do miasta, było 10 włók i 24 mieszkańców. [202](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=141)
+
+Z atlasu Łukasza Sikorry wiemy, co kataster mówił o wyznaniu. W marcu 1773 roku wszyscy w Sokolu byli luteranami, oprócz jednego gospodarza, katolika. Cztery włóki należały do plebanii. Siedzieli na nich dwaj gospodarze. [9](https://poewangelicku.pl/przewodnik/dziedzictwo/sokole-cmentarz.html)
 
 ### Dwa stare spisy, 1789 i 1821
 
@@ -1201,7 +1203,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Franciszek Teodor Weyher** — Starosta · 1714
 
-**Franciszek Weyher** — Starosta · 1726, 1757–1762
+**Franciszek Weyher** — Starosta · 1726
+
+**Franciszek Karol Weyher** — Starosta · 1757–1762
 
 **Kazimierz Raczyński** — Starosta · 1764–1768
 
@@ -2197,6 +2201,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 283. [„Dziennik Człuchowski”, Na ukraińską nutę](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) · PL  
    13 VII 2007, s. 13. Zapowiedź otwarcia Centrum i turnieju wsi w Sokolu. — Tekst rozpoznany maszynowo · XII 2026
+
+284. [Lehrer Priebe, Bärenwalde in Westpreußen, Kreis Schlochau, 1884](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) · DE  
+   „Zeitschrift des Historischen Vereins für den Regierungsbezirk Marienwerder”, z. 11/14, s. 54–57. Napis na trumnie starosty Franza Karla von Weihera. — Za kroniką Bińcza · XII 2026
 
 ## O opracowaniu
 
