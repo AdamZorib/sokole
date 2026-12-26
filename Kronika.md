@@ -316,6 +316,8 @@ W 1862 roku krawiec A. Hartwig z Falkenwalde poprosił pruski parlament o zapomo
 
 Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei, która miała przejść przez Czarne. Z Falkenwalde zapisało się sześciu gospodarzy: Doemicke, Retzlaff, Braun, Henneke, Schimmelpfennig i Herzberg. Z Mokrzenicy zapisali się dwaj Karstenowie. Przy każdym stoi 200 talarów. Lista nie podaje powiatu, ale obok są sąsiednie wsie, a kilka nazwisk powtarza się później w Sokolu. Czy zapłacili, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [191](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
+We wrześniu 1870 roku, w czasie wojny z Francją, berlińska gazeta wydrukowała długi wykaz zebranych datków. Falkenwalde koło Hammersteinu dało osiem talarów i jedenaście srebrnych groszy. [272](https://www.deutsche-digitale-bibliothek.de/newspaper/item/562OBJFMXYGS3KO6M7S5CVNPIFSMIA2V?issuepage=10)
+
 12 lutego 1871 roku w Dijon we Francji pochowano Karla Kottkego z Falkenwalde, żołnierza 21. pułku. Wojna Prus z Francją właśnie się kończyła. Przyczyny śmierci lista pogrzebów nie podaje. [195](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=156)
 
 W 1887 roku w Sokolu stał jeden z buhajów towarzystwa rolniczego. Gospodarze przyprowadzali do niego krowy i płacili za krycie. Opiekował się nim Hennecke. Za paszę należało mu się sto marek rocznie, ale opłaty przyniosły tylko 83. Brakujących siedemnastu marek się zrzekł. [253](https://bibliotekacyfrowa.eu/Content/84398/90206.pdf#page=2)
@@ -332,17 +334,27 @@ Na początku XX wieku wieś miała także majątek ziemski. W 1903 roku należa
 
 Nazwisko Retzlaff pojawia się we wsi dużo wcześniej. W kwietniu 1885 roku u właściciela ziemskiego Retzlaffa wybuchł pożar. W kilka godzin spłonęły dom, przylegające do niego stajnie i dwie stodoły ze zbożem. Zginęło około stu owiec, krowa, dwie jałówki i konie. Płonąca słoma z dachu podpaliła jeszcze stojący osobno dom robotnika dniówkowego. [96](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77331254/page/n1/mode/1up)
 
-Gospodarstwo podniosło się z popiołów. W maju 1893 roku Retzlaff podpisywał w Falkenwalde obwieszczenia jako naczelnik okręgu. W 1900 roku był komisarzem ziemskiego towarzystwa kredytowego i zapraszał jego członków na wybory do hotelu w Człuchowie. W czerwcu 1901 roku mianowano go naczelnikiem okręgu urzędowego Krummensee, dzisiejszego Krzemieniewa. [211](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) Imię Carl podaje dopiero księga z 1903 roku. Nie wiemy, czy za każdym razem chodzi o tę samą osobę. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up) [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_044_260143/page/n3/mode/1up) [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
+Gospodarstwo podniosło się z popiołów. W maju 1893 roku Retzlaff podpisywał w Falkenwalde obwieszczenia jako naczelnik okręgu. W 1900 roku był komisarzem ziemskiego towarzystwa kredytowego i zapraszał jego członków na wybory do hotelu w Człuchowie. W czerwcu 1901 roku mianowano go naczelnikiem okręgu urzędowego Krummensee, dzisiejszego Krzemieniewa. [211](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) W rejestrze z 1902 roku ma imię Karl, [273](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) a w księdze z 1903 roku Carl. Nie wiemy, czy za każdym razem chodzi o tę samą osobę. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up) [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_044_260143/page/n3/mode/1up) [95](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up)
 
 W czerwcu 1895 roku Böttcher z Falkenwalde dostał dyplom za krowy na wystawie zwierząt w Człuchowie. [216](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374/page/n13/mode/2up)
+
+22 maja 1902 roku sąd wpisał do rejestru nowy zarząd spółdzielni z Chojnic, która sprzedawała bydło opasowe, czyli tuczone na mięso. Był w nim Karl Retzlaff z Falkenwalde. Zasiadali tam też landrat Albrecht von Mach i Friedrich Dogs z [Nadziejewa](https://adamzorib.github.io/nadziejewo/). [273](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19)
 
 W maju 1927 roku znów się paliło. W poniedziałek po południu ogień objął dom robotników majątku Falkenwalde. Spłonął razem z oborą, a w niej krowa. Gazeta pisała, że pożar miały wywołać dzieci bawiące się zapałkami. Daty dziennej nie podała. Z wydania wynika, że był to najpewniej 2 maja. [213](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS022448_74339305/page/n3/mode/1up)
 
 Kto gospodarował we wsi na większą skalę? Ogólnoniemiecka książka adresowa z 1906 roku wymienia w Falkenwalde dwóch rolników, Gampa i Henneckego. Imion ani wielkości gospodarstw nie podaje. [121](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
-Nazwisko Gamp pojawia się przy Falkenwalde już dziewięć lat wcześniej. W czerwcu 1897 roku w Toruniu zmarł Erich Neidel, powiatowy inspektor szkolny z Schönsee. Nekrolog podpisała wdowa, Bertha Neidel z domu Gamp. Pogrzeb zapowiedziano na 25 czerwca o siódmej wieczorem „in Hammerstein bezw. Falkenwalde”. Bertha pochodziła więc może z tutejszej rodziny Gampów. Gazeta tego nie mówi. W sąsiednim Marienhof, dzisiejszym [Kijnie](https://adamzorib.github.io/kijno/#gamp), Gamp miał majątek już w 1894 roku. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
+Nazwisko Gamp pojawia się przy Falkenwalde już dziewięć lat wcześniej. W czerwcu 1897 roku w Toruniu zmarł Erich Neidel, powiatowy inspektor szkolny z Schönsee. Nekrolog podpisała wdowa, Bertha Neidel z domu Gamp. Pogrzeb zapowiedziano na 25 czerwca o siódmej wieczorem „in Hammerstein bezw. Falkenwalde”. Bertha pochodziła z sąsiedniego Marienhof. W styczniu 1885 roku berlińska gazeta podała jej zaręczyny z Erichem Neidelem z Hammersteinu. [280](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIVQI5ECCTZW3V6LQU46F63TCSPQCLPB?issuepage=4) W Marienhof, dzisiejszym [Kijnie](https://adamzorib.github.io/kijno/#gamp), Gampowie gospodarowali mniej więcej od 1862 roku. [276](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12) [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
+
+W maju 1906 roku ktoś wystawił na sprzedaż majątek w Falkenwalde. Miał około 590 mórg, czyli mniej więcej 150 hektarów. Do dworca w Domisławiu były cztery kilometry, do dworca i miasta Hammerstein sześć. Ogłoszenie zachwalało prąd do maszyn i światła. Dzięki niemu gospodarowanie miało być tu wyjątkowo proste i tanie. Kupujący musiał od razu wpłacić około 50 000 marek. Właściciela nie nazwano. Czy była to ziemia Retzlaffa, nie wiemy. [274](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CVPAOUPGFD3P3LOAJCDTDWK4OJUERE64?issuepage=8)
+
+We wrześniu 1910 roku gazeta z Torunia podała, że Karl Braun sprzedał 370 mórg za 96 000 marek. Kupił je Klettke z Güldenhof w powiecie Hohensalza, czyli inowrocławskim. [275](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_229_165360/page/n4/mode/1up) Gospodarz Braun był na kolejowej liście z 1870 roku, [191](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) a rolnik Otto Klettke miał we wsi telefon w 1942 roku. [105](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up) Czy chodzi o te same rodziny, nie sprawdziliśmy.
 
 W październiku 1911 roku gazeta z Torunia podała, że właściciel ziemski Schewe sprzedał swoje gospodarstwo w Falkenwalde. Dostał 160 000 marek. Około trzech lat wcześniej sam kupił je za 90 000. Nabywcą był Hoffmann z Mossin, [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) czyli z dzisiejszych Mosin. [182](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) Wielkości gospodarstwa gazeta nie podaje. Nie wiemy też, czy wcześniej należało do Retzlaffa.
+
+Hoffmann, najpewniej ten sam, sprzedał ziemię już po dwóch latach. W listopadzie 1913 roku berlińska gazeta rolnicza podała, że jego majątek ma około 500 mórg. Kupili go Hemcke z Hammersteinu, który żył z kapitału, i Schütz, gospodarz z Falkenwalde. Cena wynosiła według gazety około 480 000 marek. To trzy razy więcej, niż Hoffmann zapłacił dwa lata wcześniej. Może w druku jest błąd. [277](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YS6IVRTDUJBLU7O7TKRJF7FYHAGQQWOF?issuepage=10)
+
+W grudniu 1921 roku ogłoszono, że Karl Hennecke z Falkenwalde nie żyje. Zasiadał w zarządzie kasy oszczędnościowo-pożyczkowej w Hammersteinie. Jego miejsce zajął Willi Hein, fabrykant maszyn z miasta. [279](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FUPJHH7WUQCBVUYXEMCIOKLET3CEGI23?issuepage=30)
 
 ![Dwa razy Falkenwalde](assets/klasa.jpg)
 
@@ -372,7 +384,7 @@ Latem 1902 roku o Mokrzenicy przeczytano nawet w Ameryce. Niemiecka gazeta ze 
 
 Elektrownia Lottin nad Gwdą pracowała od 1 stycznia 1904 roku. Należała do spółdzielni założonej w maju 1902 roku. Na planie sieci, według stanu z 1 lipca 1906 roku, linia idzie z elektrowni na północ. Mija Mokrzenicę, dochodzi do Marienhof, a potem biegnie polami na wschód od Sokola w stronę Nadziejewa. Przy Falkenwalde stoi znak transformatora o mocy 10 kW. Narysowano go w polu, na wschód od zabudowań. [118](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
-Dnia, w którym włączono tu prąd, nie znamy. Plan nie mówi też, czy docierał do domów, czy napędzał tylko maszyny. [118](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
+Dnia, w którym włączono tu prąd, nie znamy. W maju 1906 roku miał go już jeden majątek we wsi, do maszyn i do światła. [274](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CVPAOUPGFD3P3LOAJCDTDWK4OJUERE64?issuepage=8) Plan nie mówi też, czy docierał do domów, czy napędzał tylko maszyny. [118](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
 ### Droga do mleczarni
 
@@ -461,6 +473,12 @@ W październiku 1914 roku były tu trzy telefony. Pod numerem 36 zgłaszała si
 Spis telefonów z października 1914 r., s. 87. Złożono cztery wiersze z listy Hammerstein. [113](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
 
 Zabudowania Schütza były wtedy osobną osadą. W leksykonie Meyersa z 1912 roku widnieją w haśle Falkenwalde jako *Ab. Schütz*. Leżały dwa kilometry od stacji w Domisławiu i mieszkały w nich 44 osoby. Telefon z 1942 roku jest pod tym samym nazwiskiem. Czy to ta sama rodzina, nie sprawdzono. [114](https://www.meyersgaz.org/place/10472033) [105](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
+
+W październiku 1920 roku pani Schütz szukała przez gazetę nauczycielki do domu. Uczniów miało być dwoje: siedmioletnia dziewczynka i dziewięcioletni chłopiec na poziomie seksty, pierwszej klasy gimnazjum. Kandydatka musiała umieć uczyć łaciny. Do ofert należało dołączyć fotografię. [278](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MJ75YM4WXAKYZKTQFBEB46WNL5Z6RHQV?issuepage=4)
+
+![Nauczycielka poszukiwana](assets/nauczycielka1920.webp)
+
+Ogłoszenie pani Schütz z Falkenwalde w gazecie z 15 października 1920 roku. [278](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MJ75YM4WXAKYZKTQFBEB46WNL5Z6RHQV?issuepage=4)
 
 W książce telefonicznej z 1942 roku Falkenwalde ma siedem numerów w sieci Czarnego. Telefon mieli rolnicy Friedrich Buchholz, Otto Klettke i Herbert Wiese oraz gospodarz szynku Ewald Tetzlaff. Przy Ernście Pukallu i Schützu nie podano zawodu. Siódmy numer, 236, należał do mleczarni i serowarni. W Mokrzenicy pod numerem 239 był rolnik Gustav Wernick, a nie znany z lat 1914–1915 Zühlsdorff. [105](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
 
@@ -926,6 +944,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1857** — Nauczyciel Orthmann na liście uprawnionych do przygotowywania kandydatów do seminarium. [129](https://archive.org/details/bub_gb_UTgEAAAAcAAJ/page/n62/mode/1up)
 
+**IX 1870** — Wieś zbiera osiem talarów i jedenaście groszy w czasie wojny z Francją. [272](https://www.deutsche-digitale-bibliothek.de/newspaper/item/562OBJFMXYGS3KO6M7S5CVNPIFSMIA2V?issuepage=10)
+
 **1 X 1874** — Urodzenia, śluby i zgony z Sokola zapisuje odtąd burmistrz Czarnego jako urzędnik stanu cywilnego. [262](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405)
 
 **1874** — Wieś bez kościoła i cmentarz na zachodzie na mapie sztabowej. [269](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
@@ -964,11 +984,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1902** — Nauczyciel Zill wybrany do szkoły w Toruniu. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357472/page/n1/mode/1up)
 
+**V 1906** — Majątek z 590 morgami i prądem na sprzedaż. [274](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CVPAOUPGFD3P3LOAJCDTDWK4OJUERE64?issuepage=8)
+
 **1 VII 1906** — Transformator przy Falkenwalde na planie sieci elektrycznej. [118](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
 **1910** — Spis obejmuje 408 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
+**IX 1910** — Karl Braun sprzedaje 370 mórg Klettkemu. [275](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_229_165360/page/n4/mode/1up)
+
 **X 1911** — Schewe sprzedaje gospodarstwo Hoffmannowi z Mosin. [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up)
+
+**XI 1913** — Hoffmann sprzedaje majątek Hemckemu i Schützowi. [277](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YS6IVRTDUJBLU7O7TKRJF7FYHAGQQWOF?issuepage=10)
 
 **1914** — Hugo Kuntz rezygnuje z wyrobu sera. [84](https://archive.org/details/molkereizeitung281unse/page/n212/mode/1up)
 
@@ -979,6 +1005,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1915** — Prasa donosi o Krzyżu Żelaznym dla Kuntza. [87](https://archive.org/details/molkereizeitung292unse/page/n283/mode/1up)
 
 **1914–1919** — Na listach strat 58 wpisów z Falkenwalde, 11 o poległych i zmarłych. [115](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+**X 1920** — Pani Schütz szuka nauczycielki, która uczy łaciny. [278](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MJ75YM4WXAKYZKTQFBEB46WNL5Z6RHQV?issuepage=4)
 
 **1921** — Kuntz sprzedaje ser limburski i szuka pomocnika. [106](https://archive.org/details/molkereizeitung352unse/page/n313/mode/1up) [107](https://archive.org/details/molkereizeitung352unse/page/n1041/mode/1up)
 
@@ -2123,6 +2151,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 271. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 27 „Falkenwalde”: 337 osób, 38 domów, w tym Marienhof 62 osoby w 4 domach; w 1867 roku 332 osoby. — Odczyt ze skanu · XII 2026
+
+272. [Berlinische Nachrichten, 8 IX 1870](https://www.deutsche-digitale-bibliothek.de/newspaper/item/562OBJFMXYGS3KO6M7S5CVNPIFSMIA2V?issuepage=10) · DE  
+   S. 10, wykaz darów: „Sammlungen der Ortschaft Falkenwalde bei Hammerstein 8 thlr. 11 sgr.” — Odczyt ze skanu · XII 2026
+
+273. [Deutscher Reichsanzeiger, 2 IX 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QIIY6EPS7UZXZADGF5JOJ7E65KLFUWAZ?issuepage=19) · DE  
+   S. 19: nowy zarząd spółdzielni zbytu bydła opasowego w Chojnicach, wpis z 22 V 1902. Nr 14: Karl Retzlaff, Falkenwalde. — Odczyt ze skanu · XII 2026
+
+274. [Deutsche Tageszeitung, 23 V 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CVPAOUPGFD3P3LOAJCDTDWK4OJUERE64?issuepage=8) · DE  
+   S. 8, majątki na sprzedaż w powiecie człuchowskim, nr 2: Gut Falkenwalde. — Odczyt ze skanu · XII 2026
+
+275. [„Die Presse”, Toruń, nr 229, IX 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_229_165360/page/n4/mode/1up) · DE  
+   Obraz 4, wiadomość z powiatu człuchowskiego z 28 września: Karl Braun sprzedaje 370 mórg za 96 000 marek. — Odczyt ze skanu · XII 2026
+
+276. [Deutsche Tageszeitung, 22 V 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TM6TYWC3XFQMEV6IZSJ27BN4OV6WL23K?issuepage=12) · DE  
+   S. 12, ogłoszenie: „Wegen Asthmaleiden verkaufe mein Gut Marienhof”, 46 lat w rodzinie, 1700 mórg. Podpis: Gamp. — Odczyt ze skanu · XII 2026
+
+277. [Deutsche Tageszeitung, 9 XI 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YS6IVRTDUJBLU7O7TKRJF7FYHAGQQWOF?issuepage=10) · DE  
+   S. 10, „Besitzwechsel”: Hoffmann sprzedaje około 500 mórg. W druku cena „etwa 480 000 Mark”. — Odczyt ze skanu · XII 2026
+
+278. [Deutsche Tageszeitung, 15 X 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MJ75YM4WXAKYZKTQFBEB46WNL5Z6RHQV?issuepage=4) · DE  
+   S. 4, ogłoszenie pani Schütz z Falkenwalde koło Domslaff. — Odczyt ze skanu · XII 2026
+
+279. [Deutscher Reichsanzeiger, 17 XII 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FUPJHH7WUQCBVUYXEMCIOKLET3CEGI23?issuepage=30) · DE  
+   S. 30, rejestr spółdzielni w Hammerstein: Karl Hennecke nie żyje, w zarządzie kasy zastępuje go Willi Hein. — Odczyt ze skanu · XII 2026
+
+280. [National-Zeitung, 16 I 1885](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIVQI5ECCTZW3V6LQU46F63TCSPQCLPB?issuepage=4) · DE  
+   S. 4, zaręczyny: „Frl. Bertha Gamp mit Hrn. Erich Neidel (Marienhof–Hammerstein)”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
