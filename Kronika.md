@@ -196,7 +196,7 @@ Goldbeck, część opisowa, s. 77, punkt 5. Falkenwalde na przełomie czwartego 
 
 W słowniku miejscowości Mützella z 1821 roku *Falkenwalde* jest już wsią szlachecką, należącą do dóbr zamkowych Hammerstein. Zapisano 200 mieszkańców. Parafia i poczta były w Czarnem. Tę samą okrągłą liczbę słownik podaje przy Nadziejewie, może więc być przybliżona. Dymów w nim nie ma, dlatego nie da się go porównać z Goldbeckiem. [120](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n371/mode/1up)
 
-W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Falkenwalde”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [208](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
+W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Falkenwalde”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [208](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) Większość tych szkół leżała w powiecie człuchowskim. Książkę zamówił też Lesse, naczelnik tego powiatu. [288](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=33)
 
 Co się stało z dobrami po Unruhu? Najpóźniej na początku 1828 roku miały już kuratora, czyli wyznaczonego zarządcę. Był nim Lesse, landrat, czyli naczelnik powiatu. W styczniu na polecenie ziemskiego towarzystwa kredytowego wystawił na sprzedaż 1080 sążni dębowego drewna opałowego z lasu nad Czernicą. Były to resztki po dębach ściętych na klepki i drewno okrętowe. Do tego doszło około 1400 sztuk okorowanej sosny z wiatrołomów. Licytacja miała się zacząć 26 lutego w leśniczówce Dickhoff. Rzekę opisano jako spławną dla drewna. [178](https://www.digitale-sammlungen.de/de/view/bsb10001624?page=48)
 
@@ -238,7 +238,7 @@ Urzędnicy w Kwidzynie oceniali wtedy, którym okolicom można ufać. Klucz ham
 
 ## 1868–1939 · Ile domów było w Sokolu?
 
-W drugiej połowie XIX wieku można było odpowiedzieć dwiema liczbami. Informator z 1868 roku podaje 78 budynków, a wśród nich 32 mieszkalne, i 271 mieszkańców. W tej samej tabeli widać, że Sokole stanowiło osobny obwód szkolny. Obie strony łączy numer 72. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) W 1871 roku spis podał we wsi 275 osób w 34 domach. [271](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+W drugiej połowie XIX wieku można było odpowiedzieć dwiema liczbami. Informator z 1868 roku podaje 78 budynków, a wśród nich 32 mieszkalne, i 271 mieszkańców. Liczby pochodzą ze spisu z 3 grudnia 1864 roku i nie obejmują Kijna. W tej samej tabeli widać, że Sokole stanowiło osobny obwód szkolny. Obie strony łączy numer 72. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) W 1871 roku spis podał we wsi 275 osób w 34 domach. [271](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 Domy z tych wykazów można zobaczyć na mapie sztabowej, do której teren mierzono w 1874 roku. Stoją ciasno wokół stawu i przy krótkiej ulicy na południowy wschód. Poniżej jest drugi, mniejszy zbiornik. Kościoła nie ma. Cmentarz leży w rozwidleniu dróg na zachodzie, a za szosą do Domisławia stoi samotne gospodarstwo. [269](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#sokole).
 
@@ -250,15 +250,15 @@ E. Jacobson, s. 130. Po nazwie Falkenwalde określenie Dorf, czyli wieś. Dalej 
 
 S. 131. Po powierzchni w morgach widać kolejno 78, 32 i 271. Pierwsze dwie liczby dotyczą budynków, trzecia mieszkańców. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212)
 
-Dziesięć lat wcześniej zapisano więcej mieszkańców. Księga adresowa z 1858 roku podaje dla Falkenwalde 322 osoby, a dla folwarku Mokernitz 43. Wieś należała do dóbr Hammerstein. O folwarku książka mówi dwie różne rzeczy: w spisie miejscowości przypisuje go do Hammersteinu, a w opisie miasta zalicza do dawnych folwarków miejskich. Nie wiadomo, czy ludzi rzeczywiście ubyło. Obie książki mogły inaczej wyznaczać granice wsi. [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
+Kilka lat przed spisem z 1864 roku zapisano więcej mieszkańców. Księga adresowa z 1858 roku podaje dla Falkenwalde 322 osoby, a dla folwarku Mokernitz 43. Wieś należała do dóbr Hammerstein. O folwarku książka mówi dwie różne rzeczy: w spisie miejscowości przypisuje go do Hammersteinu, a w opisie miasta zalicza do dawnych folwarków miejskich. Nie wiadomo, czy ludzi rzeczywiście ubyło. Obie książki mogły inaczej wyznaczać granice wsi. [92](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
 Ewangelicy z Sokola długo chodzili do kościoła w Czarnem jako goście, na podstawie dokumentu z 12 listopada 1816 roku. Dopiero we wrześniu 1877 roku urzędowa gazeta ogłosiła, że wieś na stałe włączono do tamtejszej parafii. Tak samo potraktowano kilkanaście innych miejscowości. [93](https://archive.org/details/pbc.gda.pl.Nr_39_75216/page/n1/mode/1up)
 
 ### Po 182 osoby
 
-1 grudnia 1885 roku spisano dokładnie tyle samo kobiet co mężczyzn. W 42 domach mieszkalnych żyły 364 osoby. W rubrykach wyznaniowych odnotowano 360 ewangelików i czterech katolików. Dla obu wyznań jako siedzibę parafii podano Hammerstein. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+1 grudnia 1885 roku spisano dokładnie tyle samo kobiet co mężczyzn. W 42 domach mieszkalnych żyły 364 osoby. To liczba dla całej gminy. W samej wsi mieszkało 236 osób w 32 domach, w Marienhof, dzisiejszym Kijnie, 69, a w Mokrzenicy 59. W rubrykach wyznaniowych odnotowano 360 ewangelików i czterech katolików. Dla obu wyznań jako siedzibę parafii podano Hammerstein. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
-Po pięciu latach mieszkańców było 398, o 34 więcej. Wieś rosła, gdy w sąsiednim Nadziejewie ludzi ubywało. W 1890 roku spisano 393 ewangelików, czworo katolików i jedną osobę wyznania mojżeszowego. [220](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+Po pięciu latach w całej gminie było 398 mieszkańców, o 34 więcej. Gmina rosła, gdy w sąsiednim Nadziejewie ludzi ubywało. W 1890 roku spisano 393 ewangelików, czworo katolików i jedną osobę wyznania mojżeszowego. [220](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 W grudniu 1895 roku naliczono już 425 osób, najwięcej ze znanych nam spisów z XIX wieku. Katolik był tylko jeden. Do tej liczby wliczono dwie osady: Marienhof, czyli Kijno, z 77 mieszkańcami, i Mokrzenicę z 56. W samej wsi mieszkały więc 292 osoby. [257](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
@@ -270,7 +270,7 @@ Gemeindelexikon, s. 158. W pierwszej kolumnie za nazwą widnieją 1934 hektary.
 
 S. 159. Odszukaj 25 na końcu wiersza i przeczytaj liczby od lewej. Obok siebie stoją 42 domy, 66 gospodarstw domowych i 364 mieszkańców. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
-Pięć osób z tej liczby wyjeżdżało na lato „na saksy”, czyli do pracy przy burakach w Saksonii. Podaje to książka Karla Kaergera z 1890 roku. Autor zauważył, że najwięcej ludzi wyjeżdżało z gmin, w których ziemia dawała mało. W Sokolu dawała sporo. Dochód z niej wypadał na mieszkańca drugi co do wysokości w powiecie, po Domisławiu. [217](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+Pięć osób z 364 spisanych w 1885 roku wyjeżdżało na lato „na saksy”, czyli do pracy przy burakach w Saksonii. Podaje to książka Karla Kaergera z 1890 roku. Autor zauważył, że najwięcej ludzi wyjeżdżało z gmin, w których ziemia dawała mało. W Sokolu dawała sporo. Dochód z niej wypadał na mieszkańca drugi co do wysokości w powiecie, po Domisławiu. [217](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 ### Od słomianej strzechy do dwóch klas
 
@@ -290,7 +290,7 @@ B. Pompecki, s. 124, pozycja 17. Po nazwie wsi typ szkoły, liczba nauczycieli i
 
 Kto uczył po Gehrkem? W grudniu 1899 roku posada w Falkenwalde była wolna. Trzy lata później rada miejska Torunia wybrała do pierwszej szkoły gminnej w mieście nauczyciela Zilla z Falkenwalde. Imienia gazeta nie podała. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463401/page/n1/mode/1up) [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357472/page/n1/mode/1up)
 
-Imię i daty znalazły się w sprawozdaniu toruńskiej szkoły dla dziewcząt z 1909 roku. Alexander Zill urodził się 6 czerwca 1877 roku w Klausfelde w powiecie człuchowskim, a uczyć się na nauczyciela pojechał do Malborka. Do Sokola przyszedł w marcu 1900 roku, jako dwudziestodwulatek. Uczył tu do 1 kwietnia 1903 roku. W Toruniu zdał potem jeszcze dwa egzaminy i w 1909 roku miał objąć kierownictwo szkoły ludowej. [212](https://archive.org/details/kpbc.umk.pl.1001_thorn_programm_1908-09_215822/page/n10/mode/1up)
+Imię i daty znalazły się w sprawozdaniu toruńskiej szkoły dla dziewcząt z 1909 roku. Alexander Zill urodził się 6 czerwca 1877 roku w Klausfelde w powiecie człuchowskim, a uczyć się na nauczyciela pojechał do Malborka. Do Sokola przyszedł w marcu 1900 roku, jako dwudziestodwulatek. Uczył tu do 1 kwietnia 1903 roku. W Toruniu zdał potem jeszcze dwa egzaminy i w 1909 roku miał objąć kierownictwo szkoły ludowej. [212](https://archive.org/details/kpbc.umk.pl.1001_thorn_programm_1908-09_215822/page/n10/mode/1up) W Sokolu w kwietniu 1907 roku znów była wolna posada nauczyciela. [290](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599240/page/n1/mode/1up)
 
 W 1910 roku na 408 mieszkańców przypadało 207 mężczyzn i 201 kobiet. Niemiecki jako język ojczysty zapisano przy 386 osobach, polski przy 22. Wśród tych ostatnich był jeden ewangelik i 21 katolików. Rubryka języka ojczystego nie wystarczy do ustalenia narodowości. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -352,7 +352,7 @@ W maju 1906 roku ktoś wystawił na sprzedaż majątek w Falkenwalde. Miał ok
 
 We wrześniu 1910 roku gazeta z Torunia podała, że Karl Braun sprzedał 370 mórg za 96 000 marek. Kupił je Klettke z Güldenhof w powiecie Hohensalza, czyli inowrocławskim. [275](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_229_165360/page/n4/mode/1up) Gospodarz Braun był na kolejowej liście z 1870 roku, [191](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) a rolnik Otto Klettke miał we wsi telefon w 1942 roku. [105](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up) Czy chodzi o te same rodziny, nie sprawdziliśmy.
 
-W październiku 1911 roku gazeta z Torunia podała, że właściciel ziemski Schewe sprzedał swoje gospodarstwo w Falkenwalde. Dostał 160 000 marek. Około trzech lat wcześniej sam kupił je za 90 000. Nabywcą był Hoffmann z Mossin, [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) czyli z dzisiejszych Mosin. [182](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) Wielkości gospodarstwa gazeta nie podaje. Nie wiemy też, czy wcześniej należało do Retzlaffa.
+W październiku 1911 roku gazeta z Torunia podała, że właściciel ziemski Schewe sprzedał swoje gospodarstwo w Falkenwalde. Dostał 160 000 marek. Około trzech lat wcześniej sam kupił je za 90 000. Nabywcą był Hoffmann z Mossin, [181](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) czyli z dzisiejszych Mosin. [182](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) Wielkości gospodarstwa gazeta nie podaje. Nie wiemy też, czy wcześniej należało do Retzlaffa. W październiku 1907 roku Albert Schewe sprzedał majątek z cegielnią w [Raciniewie](https://adamzorib.github.io/raciniewo/#schewe). [289](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UWOAX5LEZ6TIPV2AJ4JFYYAV4IQP5QFI?issuepage=4) Może to on kupił potem ziemię w Falkenwalde, ale dowodu nie mamy.
 
 Hoffmann, najpewniej ten sam, sprzedał ziemię już po dwóch latach. W listopadzie 1913 roku berlińska gazeta rolnicza podała, że jego majątek ma około 500 mórg. Kupili go Hemcke z Hammersteinu, który żył z kapitału, i Schütz, gospodarz z Falkenwalde. Cena wynosiła według gazety około 480 000 marek. To trzy razy więcej, niż Hoffmann zapłacił dwa lata wcześniej. Może w druku jest błąd. [277](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YS6IVRTDUJBLU7O7TKRJF7FYHAGQQWOF?issuepage=10)
 
@@ -740,7 +740,7 @@ Gminny opis cmentarza z połowy XIX wieku, s. 30, pkt 20. Dokumentuje stan z c
 
 W programie ferii z lutego 2001 roku osobno wymieniono świetlice w Sokolu i Kijnie. Dwa lata później podpis pod zdjęciem z dożynek w Bińczu pozwala rozpoznać sołtyskę Dorotę Gawrońską. Jako pracownica ośrodka kultury podawała dzieciom piłki w sztafecie. Fotograf Piotr Furtak utrwalił też stoisko Sokola z barszczem i pierożkami. [55](https://bibliotekacyfrowa.eu/Content/67572/74028.pdf#page=9) [56](https://bibliotekacyfrowa.eu/Content/74583/81502.pdf#page=6)
 
-Rok wcześniej w ferie dzieci spotykały się we wtorki w świetlicy szkolnej. Między czternastą a szesnastą były tam zajęcia muzyczne. [235](https://bibliotekacyfrowa.eu/Content/59841/66501.pdf#page=8)
+Rok przed tymi feriami, w lutym 2000 roku, dzieci spotykały się we wtorki w świetlicy szkolnej. Między czternastą a szesnastą były tam zajęcia muzyczne. [235](https://bibliotekacyfrowa.eu/Content/59841/66501.pdf#page=8)
 
 Strategia gminy z 2005 roku zaliczyła świetlicę w Sokolu do tych, które wymagają kapitalnego remontu. W styczniu odbyła się narada nad tym dokumentem. Jedna z grup wpisała do wizji gminy, że Czarne połączono z sołectwami Nadziejewo i Sokole. Na czym miało polegać to połączenie, nie wyjaśniono. [168](https://bip.czarne.pl/dokumenty/2096)
 
@@ -1002,6 +1002,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 VII 1906** — Transformator przy Falkenwalde na planie sieci elektrycznej. [118](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
+**26 IV 1907** — W szkole w Falkenwalde znów jest wolna posada nauczyciela. [290](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599240/page/n1/mode/1up)
+
 **1910** — Spis obejmuje 408 mieszkańców. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 **IX 1910** — Karl Braun sprzedaje 370 mórg Klettkemu. [275](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_229_165360/page/n4/mode/1up)
@@ -1171,7 +1173,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1864 | 271 | Wieś bez Kijna, 32 budynki mieszkalne. Druk z 1868 roku, liczby ze spisu z 3 grudnia 1864 roku. [27](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=212) |
 | 1867 | 332 | Cała gmina, najpewniej razem z Kijnem. [271](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 337 | 38 domów. We wsi 275 osób, w Kijnie 62. [271](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
-| 1885 | 364 | Spis 1 grudnia, 42 budynki mieszkalne, 1934 ha. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
+| 1885 | 364 | Cała gmina, spis 1 grudnia: 42 budynki mieszkalne, 1934 ha. We wsi 236 osób, w Kijnie 69, w Mokrzenicy 59. [28](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 398 | Spis 1 grudnia. 393 ewangelików, czworo katolików, jedna osoba wyznania mojżeszowego. [220](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
 | 1895 | 425 | Spis 2 grudnia, razem z Kijnem (77) i Mokrzenicą (56). [257](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 417 | Według omówienia leksykonu gmin, w tym 411 ewangelików. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html) |
@@ -2219,6 +2221,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 287. [Deutscher Reichsanzeiger, 14 IX 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GPEMWOONNYECUF3M3XJV7X7RB27XMGIV?issuepage=12) · DE  
    S. 12: rejestr wzorów sądu w Czarnem, nr 3, cztery odmiany etykiety Hugona Kuntza, zgłoszone 28 VIII 1928. — Odczyt ze skanu · XII 2026
+
+288. [Kronika przypisywana Janowi z Pusilii, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=33) · DE  
+   S. XXVII, przy Człuchowie: „Landrath Leße”. S. XXVIII–XXXI: szkoły wiejskie. — Tekst rozpoznany maszynowo · XII 2026
+
+289. [Deutsche Tageszeitung, 19 X 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UWOAX5LEZ6TIPV2AJ4JFYYAV4IQP5QFI?issuepage=4) · DE  
+   S. 4: Albert Schewe sprzedaje majątek z cegielnią „Ziegeleigut Ruthenberg” w powiecie człuchowskim. — Odczyt ze skanu · XII 2026
+
+290. [„Thorner Zeitung”, nr 97, 26 IV 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599240/page/n1/mode/1up) · DE  
+   Obraz 1, wolne posady w szkołach: „Volksschule zu Falkenwalde, Kreis Schlochau”. Zgłoszenia u inspektora Lettaua. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
