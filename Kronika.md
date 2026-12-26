@@ -314,7 +314,7 @@ W 1927 roku uczyły już dwie osoby. Klasy były dwie, uczniów 69. [33](https:/
 
 W 1862 roku krawiec A. Hartwig z Falkenwalde poprosił pruski parlament o zapomogę na hodowlę jedwabników. Czy ją dostał, nie wiemy. [194](https://www.digitale-sammlungen.de/de/view/bsb10517784?page=290)
 
-Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei, która miała przejść przez Czarne. Z Falkenwalde zapisało się sześciu gospodarzy: Doemicke, Retzlaff, Braun, Henneke, Schimmelpfennig i Herzberg. Z Mokrzenicy zapisali się dwaj Karstenowie. Przy każdym stoi 200 talarów. Lista nie podaje powiatu, ale obok są sąsiednie wsie, a kilka nazwisk powtarza się później w Sokolu. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [191](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
+Zimą z 1869 na 1870 rok zbierano podpisy pod udziałami w kolei, która miała przejść przez Czarne. Z Falkenwalde zapisało się sześciu gospodarzy: Doemicke, Retzlaff, Braun, Henneke, Schimmelpfennig i Herzberg. Z Mokrzenicy zapisali się dwaj Karstenowie. Przy każdym stoi 200 talarów. Lista nie podaje powiatu, ale obok są sąsiednie wsie, a kilka nazwisk powtarza się później w Sokolu. Czy zapłacili, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [191](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 12 lutego 1871 roku w Dijon we Francji pochowano Karla Kottkego z Falkenwalde, żołnierza 21. pułku. Wojna Prus z Francją właśnie się kończyła. Przyczyny śmierci lista pogrzebów nie podaje. [195](https://www.digitale-sammlungen.de/de/view/bsb11004170?page=156)
 
@@ -433,12 +433,12 @@ Wśród wpisów 37 dotyczy rannych, 8 zaginionych, 2 jeńców, a 11 poległych 
 | Emil Dumke | 6 VI 1917 | Podoficer, urodzony 20 XI 1890. Poległ. |
 | Gustav Raschke | 19 VII 1917 | Gefrajter, urodzony 5 II 1882. Poległ. |
 | Gustav Dahlke | 12 IX 1917 | Urodzony 8 VII, bez roku. Poległ. |
-| Bruno Böttcher | 2 IV 1918 | Podporucznik rezerwy, urodzony 1 IX, bez roku. Poległ. |
+| Bruno Böttcher | 2 IV 1918 | Podporucznik rezerwy, urodzony 1 IX, bez roku. Poległ. Najpewniej pomyłka, zob. niżej. |
 | Julius Hoffmann | 6 V 1918 | Sierżant, urodzony 13 IV, bez roku. Poległ. |
 | Paul Ziech | 2 XI 1918 | Urodzony 1 IX, bez roku. Zmarł wskutek choroby. |
 | Richard Heller | 14 V 1919 | Kompania rowerzystów nr 155, urodzony 7 I 1899. Poległ 8 X 1918. |
 
-Eduard Buchholz jest na listach trzykrotnie. W marcu 1915 roku podano, że jest ciężko ranny, w sierpniu, że lekko. Oba razy służył w 141. pułku piechoty. Trzeci wpis, z maja 1918 roku, mówi o lekkiej ranie. Najpewniej chodzi o tego samego człowieka. Podoficer Emil Dumke był lekko ranny już we wrześniu 1914 roku. Podoficer o tym samym nazwisku figuruje w 1917 roku wśród poległych. [115](https://des.genealogy.net/eingabe-verlustlisten/search)
+Eduard Buchholz jest na listach trzykrotnie. W marcu 1915 roku podano, że jest ciężko ranny, w sierpniu, że lekko. Oba razy służył w 141. pułku piechoty. Trzeci wpis, z maja 1918 roku, mówi o lekkiej ranie. Najpewniej chodzi o tego samego człowieka. Podoficer Emil Dumke był lekko ranny już we wrześniu 1914 roku. Podoficer o tym samym nazwisku figuruje w 1917 roku wśród poległych. Podporucznik Bruno Böttcher był wśród poległych na liście z 2 kwietnia 1918 roku. Siedemnaście dni później Bruno Böttcher z Falkenwalde jest na liście jeńców. Powiatu przy nim nie podano, ale listy jeńców często go pomijały. Najpewniej więc przeżył. [115](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 Kilka nazwisk zna już ta kronika. Heller jest w katastrze z lat 1772–1773, Gehrke w spisie nauczycieli, Buchholz w książce telefonicznej z 1942 roku, a o rodzinę Karla Dumkego pytano w internecie. Samo nazwisko nie dowodzi pokrewieństwa. Emil Schalow, o którym mowa wyżej, także jest na liście, z 17 września 1914 roku. [115](https://des.genealogy.net/eingabe-verlustlisten/search)
 
@@ -1654,7 +1654,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 472, znaczenie 6. Osada Schütz, 2 km od stacji Domslaff, 44 osoby. — Odczyt ze skanu · XII 2026
 
 115. [Deutsche Verlustlisten 1914–1919, indeks i skany Verein für Computergenealogie](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
-   Wpisy z miejscowością Falkenwalde w powiecie człuchowskim. Na skanach sprawdzono 21 z 58, w tym wszystkie o poległych i zmarłych. Baza na licencji CC0, doi 10.5281/zenodo.18330751. — Odczyt ze skanu · XII 2026
+   Wpisy z miejscowością Falkenwalde w powiecie człuchowskim. Na skanach sprawdzono 21 z 58, w tym wszystkie o poległych i zmarłych. Wpis jeńca Brunona Böttchera znamy tylko z indeksu. Baza na licencji CC0, doi 10.5281/zenodo.18330751. — Odczyt ze skanu · XII 2026
 
 116. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up) · DE  
    „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938, s. 100. Skład starostwa hamersztyńskiego według lustracji z 1565 roku. Rękopisu nie oglądaliśmy. — Odczyt ze skanu · XII 2026
@@ -1882,7 +1882,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Poz. 91, s. 2. Obwieszczenie z 25 VIII 1969 r. o założeniu ewidencji gruntów, wśród jednostek gromady Sierpowo i Wyczechy. — Odczyt ze skanu · XII 2026
 
 191. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
-   S. 37–57. Poz. 260, 264, 266, 280–282 (Falkenwalde) oraz 262 i 265 (Moeckernitz), każda na 200 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+   S. 37–57. Poz. 260, 264, 266, 280–282 (Falkenwalde) oraz 262 i 265 (Moeckernitz), każda na 200 talarów. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 192. [Der Gesellige, nr 251 z 25 X 1899 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_251_259495/page/n1/mode/1up) · DE  
    Wiadomość z powiatu człuchowskiego z 23 października o pożarze u Berga w Mockernitz. — Odczyt ze skanu · XII 2026
