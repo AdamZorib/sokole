@@ -124,7 +124,7 @@ W rejestrze podatkowym z 1682 roku Ernst Bahr znalazł Falkenwalde obok wsi sz
 
 ### Weyherowie na starostwie
 
-W XVIII wieku starostwo hamersztyńskie długo trzymali Weyherowie. W 1714 roku starostą był Franciszek Teodor Weyher. [177](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) W kwietniu 1726 roku zgodę na odstąpienie starostwa dostał Franciszek Weyher, już bez drugiego imienia. [176](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2021/pages/PL_1_4_3-21_0073.htm) Franciszek Weyher był też starostą w 1757, 1758 i 1762 roku. W listopadzie 1762 roku dostał stopień generała lejtnanta wojsk koronnych. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) To już najpewniej jego syn, Franz Karl. Według napisu na trumnie w Bińczu ten starosta i generał lejtnant urodził się 21 grudnia 1719 roku, a zmarł 11 czerwca 1763 roku. W 1726 roku miał więc sześć lat. [284](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) Po śmierci Weyhera, najpewniej tego ostatniego, 14 grudnia 1764 roku starostwo dostał Kazimierz Raczyński. Na początku 1768 roku król pozwolił mu odstąpić je Aleksandrowi Unruhowi. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [172](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
+W XVIII wieku starostwo hamersztyńskie długo trzymali Weyherowie. W 1714 roku starostą był Franciszek Teodor Weyher. [177](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) W kwietniu 1726 roku zgodę na odstąpienie starostwa dostał Franciszek Weyher, już bez drugiego imienia. [176](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2021/pages/PL_1_4_3-21_0073.htm) Franciszek Weyher był też starostą w 1757, 1758 i 1762 roku. W listopadzie 1762 roku dostał stopień generała lejtnanta wojsk koronnych. [174](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0108.htm) To już najpewniej jego syn, Franz Karl. Arkadiusz Kamiński, który opisał starostów czarneńskich, podaje, że starostwo miał od 1748 roku aż do śmierci. [292](https://web.archive.org/web/20160809193254/http://bibliotekawczluchowie.pl/zalaczniki/Starostwoie-czarne%C5%84scy.pdf) Według napisu na trumnie w Bińczu ten starosta i generał lejtnant urodził się 21 grudnia 1719 roku, a zmarł 11 czerwca 1763 roku. W 1726 roku miał więc sześć lat. [284](https://www.digitale-sammlungen.de/de/view/bsb11575740?page=388) Po jego śmierci, 14 grudnia 1764 roku starostwo dostał Kazimierz Raczyński. Na początku 1768 roku król pozwolił mu odstąpić je Aleksandrowi Unruhowi. [170](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0161.htm) [171](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) [172](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
 
 ### Sołectwo dla Więckowskich
 
@@ -2237,6 +2237,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 291. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. Jeden dla Falkenwalde, Hansfelde i dóbr w Hammersteinie. — Odczyt ze skanu · XII 2026
+
+292. [Arkadiusz Kamiński, Starostowie czarneńscy (1466–1772)](https://web.archive.org/web/20160809193254/http://bibliotekawczluchowie.pl/zalaczniki/Starostwoie-czarne%C5%84scy.pdf) · PL  
+   Szkic o rodzinach starostów, wersja bez przypisów. Franciszek Karol Ernest Weyher starostą od 1748 roku do śmierci 11 czerwca 1763 roku. — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
