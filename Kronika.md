@@ -652,6 +652,8 @@ Geolodzy spisali później kilka studni PGR w Sokolu. Ta z 1965 roku ma 52 metry
 
 Na 7 października 1969 roku zapowiedziano ośmiogodzinną przerwę w prądzie, bo podłączano nową stację transformatorową. W ogłoszeniu osobno wymieniono Sokole Wieś i osobno PGR Sokole I. [225](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
 
+Latem 1970 roku koło Związku Młodzieży Wiejskiej w PGR Sokole sprawdziło przed żniwami sprzęt przeciwpożarowy i zrobiło jego konserwację. Partyjna gazeta podała to jako przykład czynu społecznego. Takie prace młodzież podejmowała na apel organizacji. [281](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70546)
+
 ### Dzieci porządkują wieś
 
 W 1971 roku prasa informowała o zakończonym remoncie szkoły. Dwa lata później szkolna kasa oszczędności w Sokolu wygrała w województwie w grupie szkół czteroklasowych. Uczniowie odłożyli około 48 tysięcy ówczesnych złotych. Przy porządkowaniu szkoły i wsi przepracowali łącznie 1680 godzin. Dzieci dostały 1300 zł premii, opiekun tysiąc. [47](https://bibliotekacyfrowa.eu/Content/71093/PDF/77322-0002.pdf#page=3) [50](https://bibliotekacyfrowa.eu/Content/72717/PDF/78715.pdf#page=3)
@@ -741,6 +743,12 @@ Zamiast remontować starą świetlicę, zbudowano nową. Gmina zdobyła na to 39
 Na 14 lipca 2007 roku, na godzinę czternastą, zaproszono mieszkańców do nowo wybudowanej świetlicy i Centrum Integracji Kultury Ukraińskiej. Zarządzenie z 2021 roku wskazuje, że budynek miał 158,37 m² powierzchni użytkowej. Gmina oddała go w użyczenie Czarneńskiemu Centrum Kultury. [57](https://old.cerkiew.net.pl/index.php?glowna=wiadomosci_archiwalne_2007&limit=390) [58](https://bip.czarne.pl/dokumenty/5944)
 
 Budynek postawiono od podstaw za 440 tysięcy złotych. Ponad 350 tysięcy pochodziło z Unii Europejskiej. Poświęcili go wspólnie ksiądz greckokatolicki Roman Ferenc i rzymskokatolicki wikary Adam Paś. Potem śpiewała „Czeremcha”, grały zespoły rockowe, a gości częstowano barszczem z pierożkami, kwaszonymi ogórkami i ciastem. Aleksandra Bichun i Kazimiera Bober pokazały ukraińskie hafty. [240](https://bibliotekacyfrowa.eu/Content/82253/89377.pdf#page=9)
+
+### Dwa puchary z Domisławia
+
+Latem 2006 roku Sokole wygrało turniej wsi w [Domisławiu](https://adamzorib.github.io/domislaw/). Startowało siedem sołectw. W jednej z konkurencji „płynęło się” tratwą ustawioną na rurkach, a pomocnicy szli obok. Sokole wyprzedziło [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) i gospodarzy. Dostało puchar starosty i przechodni puchar burmistrza. [282](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81625)
+
+Następny turniej, dziewiąty, zapowiedziano na 14 lipca 2007 roku w Sokolu, w dniu otwarcia nowej świetlicy. [283](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) Relacja z otwarcia o turnieju nie wspomina. [240](https://bibliotekacyfrowa.eu/Content/82253/89377.pdf#page=9) Kto wygrał, nie wiemy.
 
 ### Jajko na patelni i kutia
 
@@ -1105,6 +1113,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **10 VIII 2001** — Wakacyjny program w trzech wiejskich świetlicach. [75](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
 
 **19 I 2005** — Na naradzie w gminie pada pomysł połączenia Czarnego z Sokolem. [168](https://bip.czarne.pl/dokumenty/2096)
+
+**lato 2006** — Sokole wygrywa turniej wsi w Domisławiu. [282](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81625)
 
 **IX 2006** — Wieniec z Sokola trzeci raz z rzędu wygrywa na gminnych dożynkach. [237](https://bibliotekacyfrowa.eu/Content/81634/89246.pdf#page=13)
 
@@ -2178,6 +2188,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 280. [National-Zeitung, 16 I 1885](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIVQI5ECCTZW3V6LQU46F63TCSPQCLPB?issuepage=4) · DE  
    S. 4, zaręczyny: „Frl. Bertha Gamp mit Hrn. Erich Neidel (Marienhof–Hammerstein)”. — Odczyt ze skanu · XII 2026
+
+281. [„Głos Koszaliński”, młodzież wiejska przed żniwami](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70546) · PL  
+   28 VII 1970, nr 208, s. 3. Czyny społeczne kół Związku Młodzieży Wiejskiej. — Tekst rozpoznany maszynowo · XII 2026
+
+282. [„Dziennik Człuchowski”, Na śpiew sołtysa…](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81625) · PL  
+   21 VII 2006, nr 29, s. 4. Turniej wsi w Domisławiu. — Tekst rozpoznany maszynowo · XII 2026
+
+283. [„Dziennik Człuchowski”, Na ukraińską nutę](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) · PL  
+   13 VII 2007, s. 13. Zapowiedź otwarcia Centrum i turnieju wsi w Sokolu. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
