@@ -378,7 +378,7 @@ Latem 1888 roku gospodarz Mockernitz zbankrutował. Prasa ukryła go pod literą
 
 ### Obok poligonu
 
-Pod Czarnem był poligon artylerii. Dawał się we znaki mieszkańcom okolicy. 15 lipca 1899 roku 36. pułk artylerii polowej strzelał ostrą amunicją między Trabehn, Hammerstein, Falkenwalde a Marienhof. Od szóstej do dziewiątej rano drogi i pola w tej okolicy były zamknięte. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
+Pod Czarnem był poligon artylerii. Dawał się we znaki mieszkańcom okolicy. Na 15 lipca 1899 roku gazeta zapowiedziała ostre strzelanie 36. pułku artylerii polowej między Trabehn, Hammerstein, Falkenwalde a Marienhof. Od szóstej do dziewiątej rano drogi i pola w tej okolicy miały być zamknięte. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
 
 Latem 1902 roku o Mokrzenicy przeczytano nawet w Ameryce. Niemiecka gazeta ze Scranton w Pensylwanii doniosła o wypadku parobka Molkenthina. Znalazł w miejskim lesie pocisk, który przyleciał z poligonu artylerii. Zabrał go do domu i próbował rozbroić. Wybuch ciężko go poranił. [82](https://archive.org/details/per_scranton-wochenblatt_scranton-wochenblatt_1902-07-10_1/page/n6/mode/1up)
 
@@ -984,7 +984,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 VI 1897** — Zapowiedziany pogrzeb inspektora szkolnego Ericha Neidla, w Hammerstein lub Falkenwalde. [126](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_144_160074/page/n3/mode/1up)
 
-**15 VII 1899** — Ostre strzelanie między Falkenwalde a Marienhof. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
+**15 VII 1899** — Zapowiedziane ostre strzelanie między Falkenwalde a Marienhof. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_160_259405/page/n4/mode/1up)
 
 **XII 1899** — Posada nauczyciela w Falkenwalde jest wolna. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463401/page/n1/mode/1up)
 
