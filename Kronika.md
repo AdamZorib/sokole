@@ -778,6 +778,10 @@ W 2007 roku w Bińczu wieniec z Sokola znów uznano za najładniejszy. [238](htt
 
 We wrześniu 2010 roku w Wyczechach Sokole wygrało konkurs wieńców jeszcze raz. Tym razem wieniec miał kształt pojazdu. [247](https://bibliotekacyfrowa.eu/Content/82645/89815.pdf#page=8)
 
+### Najdłuższe pięć minut
+
+Wiosną 2001 roku dziewczyna z Sokola wybrała się na zawody lotnicze do Bornego Sulinowa. Goście mogli tam polecieć motolotnią, czyli lotnią z silnikiem. Długo się wahała. Przykład dał jej starszy brat, który sam latał na paralotni. „To było najdłuższe 5 minut w moim życiu”, powiedziała po wylądowaniu. Następnego dnia chciała lecieć znowu, ale nie było już okazji. [293](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590)
+
 ### Dwie godziny w środku wakacji
 
 Latem 2001 roku dzieci w Sokolu i Sierpowie miały podobny tydzień. W środę, czwartek i piątek świetlice zapraszały od drugiej do czwartej po południu. W Wyczechach zabawy zaczynały się o godzinę wcześniej. Ośrodek w Czarnem proponował także wtorkowe spotkania w mieście. Ten krótki rozkład z gazety pokazuje, że już sześć lat przed zaproszeniem do nowego budynku planowano w Sokolu zajęcia na wakacje. [75](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8) [57](https://old.cerkiew.net.pl/index.php?glowna=wiadomosci_archiwalne_2007&limit=390)
@@ -1123,6 +1127,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1995** — Prasa donosi o podziale sołectwa na Sokole i Kijno. [78](https://bibliotekacyfrowa.eu/Content/29495/29578-0001.pdf#page=6)
 
 **21 XII 1998** — Powstaje rezerwat „Dolina Gwdy”. [141](https://eli.gov.pl/eli/DU/1998/1086/ogl/pol/pdf)
+
+**11 V 2001** — Gazeta opisuje pierwszy lot dziewczyny z Sokola motolotnią. [293](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590)
 
 **10 VIII 2001** — Wakacyjny program w trzech wiejskich świetlicach. [75](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
 
@@ -2240,6 +2246,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 292. [Arkadiusz Kamiński, Starostowie czarneńscy (1466–1772)](https://web.archive.org/web/20160809193254/http://bibliotekawczluchowie.pl/zalaczniki/Starostwoie-czarne%C5%84scy.pdf) · PL  
    Szkic o rodzinach starostów, wersja bez przypisów. Franciszek Karol Ernest Weyher starostą od 1748 roku do śmierci 11 czerwca 1763 roku. — Opracowanie wtórne · odczyt XII 2026
+
+293. [„Dziennik Człuchowski”, relacja z zawodów lotniczych w Bornem Sulinowie](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67590) · PL  
+   11 V 2001, nr 19, s. 7. Autor tekstu i zdjęć Piotr Furtak. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
