@@ -30,7 +30,7 @@ Sołtys i jego spadkobiercy mieli zatrzymać osiem włók wolnych od czynszu. P
 
 ### Po czym poznać zamiar założenia miasta?
 
-Sołtys miał dostawać trzecią część wpływów sądowych oraz opłat z karczem i ław handlowych. Piekarze, szewcy i rzeźnicy podsunęli wydawcy dokumentu, Paulowi Panskemu, myśl, że zakon rozważał tu założenie miasta. To jego interpretacja. Zapis o podziale czynszów nie mówi, ile takich ław rzeczywiście powstało. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Sołtys miał dostawać trzecią część wpływów sądowych oraz opłat z karczem i ław handlowych. W dokumencie są szewcy, rzeźnicy i najpewniej przekupnie. Tych ostatnich wydawca, Paul Panske, rozumiał jako ławy z chlebem. Ta lista podsunęła mu myśl, że zakon rozważał tu założenie miasta. To jego interpretacja. Zapis o podziale czynszów nie mówi, ile takich ław rzeczywiście powstało. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ![Tu kończy się dokument](assets/p114.jpg)
 
