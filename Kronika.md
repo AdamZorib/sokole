@@ -20,6 +20,8 @@ Ewidencja gminna, s. 49, pozycje 24 i 25. Dwie różne funkcje przypisane jedne
 
 W Człuchowie 21 marca 1363 roku, w dzień świętego Benedykta, komtur Henryk von Thaba wystawił przywilej dla Johannesa, sołtysa w *Valkenwalde*. Powierzył mu zagospodarowanie osiemdziesięciu włók. Gmina wspomina też o karczowaniu lasu w XVI wieku. Daty tej nie można przyjąć za początek wsi, skoro zachował się tekst o blisko dwa stulecia wcześniejszy. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [5](https://dlibra.bibliotekaelblaska.pl/Content/49831/Heft66.pdf#page=60) [1](https://czarne.pl/solectwo-sokole.html)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-82)
+
 ![Johannes i osiemdziesiąt włók](assets/p113.jpg)
 
 Paul Panske, wydanie z 1921 roku, s. 95. Dokument nr 82 zaczyna się w połowie strony. Przy nazwie Valkenwalde stoi liczba LXXX. [4](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -1145,7 +1147,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1890 | 398 | Spis 1 grudnia. 393 ewangelików, czworo katolików, jedna osoba wyznania mojżeszowego. [220](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
 | 1895 | 425 | Spis 2 grudnia, razem z Kijnem (77) i Mokrzenicą (56). [257](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 417 | Według omówienia leksykonu gmin, w tym 411 ewangelików. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sokole-cmentarz.html) |
-| 1910 | 408 | Spis 1 grudnia. Obszar 1941,3 ha. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
+| 1910 | 408 | Spis 1 grudnia. Cała gmina, najpewniej razem z Kijnem i Mokrzenicą. Obszar 1941,3 ha. [30](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 440 | Gmina wiejska z Marienhof i Mockernitz. [32](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) |
 | 1933 | 419 | Zestawienie dla gminy wiejskiej. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 376 | Zestawienie dla gminy wiejskiej. [35](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
@@ -2210,4 +2212,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie drugie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Okładka to współczesna ilustracja wykonana z pomocą AI. Inspiracją były staw i mleczarnia na mapie z 1935 roku. Wygląd budynków, postać i wóz są wyobrażone. W czytelni pokazano skany dokumentów, w tym późniejsze wydania dawnych tekstów. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie drugie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Okładka to współczesna ilustracja wykonana z pomocą AI. Inspiracją były staw i mleczarnia na mapie z 1935 roku. Wygląd budynków, postać i wóz są wyobrażone. W czytelni pokazano skany dokumentów, w tym późniejsze wydania dawnych tekstów. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Sokola, w: Ziemia Czarne, https://adamzorib.github.io/sokole/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
